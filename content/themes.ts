@@ -50,6 +50,10 @@ export const THEMES: Record<string, Theme[]> = {
     { id: "safety", name: "LD50と安全域", emoji: "☠️", description: "ED50・LD50・安全域" },
     { id: "dependence", name: "依存性・耐性", emoji: "💊", description: "精神的依存・身体的依存・耐性・依存性薬物の分類" },
     { id: "sensitivity", name: "受容体の感受性", emoji: "🔁", description: "脱感受性・過感受性・除神経性感受性増大" },
+    { id: "nervous", name: "末梢神経系", emoji: "🧭", description: "体性・自律神経の分類・脳神経・伝達物質・自律神経の特徴" },
+    { id: "autonomic", name: "自律神経の臓器支配", emoji: "❤️", description: "心臓・瞳孔・臓器ごとの受容体と効果" },
+    { id: "adrenaline", name: "アドレナリン", emoji: "🔥", description: "カテコールアミン・生合成・受容体ごとの作用・血管" },
+    { id: "homeostasis", name: "ホメオスタシス", emoji: "🌡️", description: "ネガティブフィードバック・圧受容器反射・体温調節・反射" },
   ],
 };
 

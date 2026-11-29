@@ -51,6 +51,9 @@ import preventive_nutrition_09b from "./preventive-nutrition-09b.json";
 import basic_pharmacology_02a from "./basic-pharmacology-02a.json";
 import basic_pharmacology_02b from "./basic-pharmacology-02b.json";
 import basic_pharmacology_02c from "./basic-pharmacology-02c.json";
+import basic_pharmacology_03a from "./basic-pharmacology-03a.json";
+import basic_pharmacology_03b from "./basic-pharmacology-03b.json";
+import basic_pharmacology_03c from "./basic-pharmacology-03c.json";
 export const NOTE_FILES: unknown[] = [
   natural_products_2024_q2,
   natural_products_2024_q3,
@@ -98,5 +101,8 @@ export const NOTE_FILES: unknown[] = [
   basic_pharmacology_02a,
   basic_pharmacology_02b,
   basic_pharmacology_02c,
+  basic_pharmacology_03a,
+  basic_pharmacology_03b,
+  basic_pharmacology_03c,
   // ↑ ここに新しいまとめを追加
 ];

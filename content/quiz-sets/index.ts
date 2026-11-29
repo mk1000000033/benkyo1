@@ -52,8 +52,14 @@ import analytical_chemistry_3_mid_4_v1 from "./analytical-chemistry-3-mid-4.v1.j
 import preventive_nutrition_09a_v1 from "./preventive-nutrition-09a.v1.json";
 import preventive_nutrition_09b_v1 from "./preventive-nutrition-09b.v1.json";
 import basic_pharmacology_02a_v1 from "./basic-pharmacology-02a.v1.json";
+import basic_pharmacology_02a_v2 from "./basic-pharmacology-02a.v2.json";
 import basic_pharmacology_02b_v1 from "./basic-pharmacology-02b.v1.json";
+import basic_pharmacology_02b_v2 from "./basic-pharmacology-02b.v2.json";
 import basic_pharmacology_02c_v1 from "./basic-pharmacology-02c.v1.json";
+import basic_pharmacology_02c_v2 from "./basic-pharmacology-02c.v2.json";
+import basic_pharmacology_03a_v1 from "./basic-pharmacology-03a.v1.json";
+import basic_pharmacology_03b_v1 from "./basic-pharmacology-03b.v1.json";
+import basic_pharmacology_03c_v1 from "./basic-pharmacology-03c.v1.json";
 
 export const QUIZ_SET_FILES: unknown[] = [
   natural_products_2024_q2_v1,
@@ -102,7 +108,13 @@ export const QUIZ_SET_FILES: unknown[] = [
   preventive_nutrition_09a_v1,
   preventive_nutrition_09b_v1,
   basic_pharmacology_02a_v1,
+  basic_pharmacology_02a_v2,
   basic_pharmacology_02b_v1,
+  basic_pharmacology_02b_v2,
   basic_pharmacology_02c_v1,
+  basic_pharmacology_02c_v2,
+  basic_pharmacology_03a_v1,
+  basic_pharmacology_03b_v1,
+  basic_pharmacology_03c_v1,
   // ↑ ここに新しい問題セットを追加
 ];

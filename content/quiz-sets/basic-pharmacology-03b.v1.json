@@ -1,0 +1,371 @@
+{
+  "id": "basic-pharmacology-03b",
+  "version": 1,
+  "subjectId": "basic-pharmacology",
+  "title": "第3回② 自律神経による臓器の支配",
+  "lectureDate": "2026-10-09",
+  "group": "第3回 自律神経系とアドレナリン",
+  "published": true,
+  "sourceMaterial": "基礎薬理学 第3回（10/9・10/16）授業資料：末梢神経系／自律神経系とその働き／アドレナリンとその働き／ホメオスタシスとその調節機構",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "交感神経が心臓に作用するときの神経伝達物質と受容体の組み合わせはどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "ノルアドレナリン・α1受容体"
+        },
+        {
+          "id": "b",
+          "text": "アセチルコリン・β1受容体"
+        },
+        {
+          "id": "c",
+          "text": "アセチルコリン・M2受容体"
+        },
+        {
+          "id": "d",
+          "text": "ノルアドレナリン・β1受容体"
+        }
+      ],
+      "answer": "d",
+      "explanation": "交感神経：**NAd・β1**／副交感神経：**ACh・M2**。",
+      "sourcePage": "p.6–7"
+    },
+    {
+      "id": "q02",
+      "type": "choice",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "副交感神経が心臓（洞結節）に作用するときの受容体はどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "β1受容体"
+        },
+        {
+          "id": "b",
+          "text": "α1受容体"
+        },
+        {
+          "id": "c",
+          "text": "M3受容体"
+        },
+        {
+          "id": "d",
+          "text": "M2受容体"
+        }
+      ],
+      "answer": "d",
+      "explanation": "心臓のムスカリン受容体は**M2**。M3は平滑筋や腺。",
+      "sourcePage": "p.6"
+    },
+    {
+      "id": "q03",
+      "type": "fill",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "心筋β1受容体の刺激 → [[blank]] 活性化 → アデニル酸シクラーゼ活性化 → cAMP上昇 → PKA活性化 → 収縮力増大",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gq"
+        },
+        {
+          "id": "b",
+          "text": "Gs"
+        },
+        {
+          "id": "c",
+          "text": "Gi"
+        }
+      ],
+      "answer": "b",
+      "explanation": "β受容体は**Gs**と共役し、AC活性化 → cAMP↑ → PKA → L型Ca²⁺チャネルのリン酸化 → Ca²⁺流入↑。",
+      "sourcePage": "p.6"
+    },
+    {
+      "id": "q04",
+      "type": "truefalse",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "交感神経が興奮すると、PKAが心筋のL型Ca²⁺チャネルをリン酸化し、Ca²⁺流入が増えて心筋収縮力が増大する。",
+      "answer": true,
+      "explanation": "NAd → β1 → Gs → AC → cAMP↑ → **PKA** → L型Ca²⁺チャネルのリン酸化 → Ca²⁺流入↑ → 細胞内Ca²⁺↑ → 収縮力↑。",
+      "sourcePage": "p.6"
+    },
+    {
+      "id": "q05",
+      "type": "choice",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "副交感神経の興奮で心拍数が減少するしくみとして正しいのはどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "M2受容体 → Gs活性化 → cAMP上昇 → Ca²⁺流入増大"
+        },
+        {
+          "id": "b",
+          "text": "M3受容体 → Gq活性化 → Ca²⁺上昇 → 脱分極"
+        },
+        {
+          "id": "c",
+          "text": "M2受容体 → Gi活性化 → K⁺チャネル開口 → K⁺流出 → 過分極"
+        },
+        {
+          "id": "d",
+          "text": "β1受容体 → Gi活性化 → Na⁺流入 → 過分極"
+        }
+      ],
+      "answer": "c",
+      "explanation": "ACh → M2 → **Gi** → Gタンパク質制御性**K⁺チャネル開口** → K⁺流出 → 過分極 → ペースメーカー電位の立ち上がりが遅れ → 活動電位の頻度↓ → 心拍数↓。",
+      "sourcePage": "p.6"
+    },
+    {
+      "id": "q06",
+      "type": "truefalse",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "副交感神経は、ヒス束とプルキンエ線維の伝導速度を強く抑制する。",
+      "answer": false,
+      "explanation": "副交感神経はヒス束・プルキンエ線維には**ほとんど作用しない**。交感神経は伝導速度↑・自動能↑。",
+      "sourcePage": "p.7"
+    },
+    {
+      "id": "q07",
+      "type": "choice",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "縮瞳が起こるしくみとして正しいのはどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "副交感神経 → M3受容体 → 瞳孔散大筋の弛緩"
+        },
+        {
+          "id": "b",
+          "text": "交感神経 → β2受容体 → 瞳孔括約筋の収縮"
+        },
+        {
+          "id": "c",
+          "text": "副交感神経 → M3受容体 → 瞳孔括約筋の収縮"
+        },
+        {
+          "id": "d",
+          "text": "交感神経 → α1受容体 → 瞳孔散大筋の収縮"
+        }
+      ],
+      "answer": "c",
+      "explanation": "縮瞳＝副交感・**M3**・瞳孔**括約筋**の収縮。散瞳＝交感・**α1**・瞳孔**散大筋**の収縮。",
+      "sourcePage": "p.8"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "散瞳に関わる受容体はどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "M2受容体"
+        },
+        {
+          "id": "b",
+          "text": "M3受容体"
+        },
+        {
+          "id": "c",
+          "text": "β1受容体"
+        },
+        {
+          "id": "d",
+          "text": "α1受容体"
+        }
+      ],
+      "answer": "d",
+      "explanation": "交感神経興奮 → **α1**刺激 → 瞳孔散大筋収縮 → 散瞳。",
+      "sourcePage": "p.8"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "交感神経（アドレナリン作動性神経）が興奮したときの気管支平滑筋の受容体と反応はどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "β2・収縮"
+        },
+        {
+          "id": "b",
+          "text": "M3・弛緩"
+        },
+        {
+          "id": "c",
+          "text": "β2・弛緩"
+        },
+        {
+          "id": "d",
+          "text": "α1・収縮"
+        }
+      ],
+      "answer": "c",
+      "explanation": "気管支平滑筋：交感 **β2で弛緩**（気管支拡張）、副交感 M3で収縮。",
+      "sourcePage": "p.9"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "交感神経が興奮したときの膀胱の反応として正しいのはどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "排尿筋は収縮（M3）し、括約筋は弛緩（M3）する"
+        },
+        {
+          "id": "b",
+          "text": "排尿筋は弛緩（β3）し、括約筋は収縮（α1）する"
+        },
+        {
+          "id": "c",
+          "text": "排尿筋も括約筋も収縮する"
+        },
+        {
+          "id": "d",
+          "text": "排尿筋は収縮（α1）し、括約筋は弛緩（β2）する"
+        }
+      ],
+      "answer": "b",
+      "explanation": "交感：排尿筋 **β3（β2）で弛緩**・括約筋 **α1で収縮** → 尿をためる。副交感は排尿筋収縮・括約筋弛緩（M3）。",
+      "sourcePage": "p.9"
+    },
+    {
+      "id": "q11",
+      "type": "truefalse",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "唾液腺は、交感神経（α1）で粘稠性の分泌、副交感神経（M3）で漿液性の分泌が起こる。",
+      "answer": true,
+      "explanation": "交感 α1：**粘稠性**分泌、副交感 M3：**漿液性**分泌。",
+      "sourcePage": "p.9"
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "副交感神経が興奮したときの毛様体筋について正しいのはどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "β2受容体で弛緩し、遠視の状態になる"
+        },
+        {
+          "id": "b",
+          "text": "M3受容体で弛緩し、遠視の状態になる"
+        },
+        {
+          "id": "c",
+          "text": "α1受容体で収縮し、散瞳する"
+        },
+        {
+          "id": "d",
+          "text": "M3受容体で収縮し、近視の状態になる"
+        }
+      ],
+      "answer": "d",
+      "explanation": "毛様体筋：副交感 **M3で収縮（→近視）**、交感 β2で弛緩（→遠視）。",
+      "sourcePage": "p.9"
+    },
+    {
+      "id": "q13",
+      "type": "choice",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "腎臓の傍糸球体細胞で、β1受容体の刺激により起こる反応はどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "アルドステロン分泌促進"
+        },
+        {
+          "id": "b",
+          "text": "レニン分泌抑制"
+        },
+        {
+          "id": "c",
+          "text": "グリコーゲン分解促進"
+        },
+        {
+          "id": "d",
+          "text": "レニン分泌促進"
+        }
+      ],
+      "answer": "d",
+      "explanation": "腎臓傍糸球体細胞：**β1 → レニン分泌促進**。",
+      "sourcePage": "p.9"
+    },
+    {
+      "id": "q14",
+      "type": "choice",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "骨格筋のβ2受容体が刺激されたときに起こる反応はどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "振戦"
+        },
+        {
+          "id": "b",
+          "text": "立毛"
+        },
+        {
+          "id": "c",
+          "text": "弛緩"
+        },
+        {
+          "id": "d",
+          "text": "収縮力低下"
+        }
+      ],
+      "answer": "a",
+      "explanation": "骨格筋：**β2 → 振戦**（ふるえ）。",
+      "sourcePage": "p.9"
+    },
+    {
+      "id": "q15",
+      "type": "truefalse",
+      "tags": [
+        "autonomic"
+      ],
+      "prompt": "汗腺の全身的な分泌促進は、コリン作動性神経によるM3受容体の刺激で起こる。",
+      "answer": true,
+      "explanation": "汗腺：α1は**局所的**分泌、M3は**全身的**分泌の促進。",
+      "sourcePage": "p.9"
+    }
+  ]
+}
