@@ -1,0 +1,290 @@
+{
+  "id": "natural-products-2025-final-q6",
+  "version": 1,
+  "subjectId": "natural-products",
+  "title": "2025年度 本試験 問6 黄芩・甘草・大麻・麻黄・ジャガイモ",
+  "lectureDate": null,
+  "group": "2025年度 本試験",
+  "published": true,
+  "sourceMaterial": "2025年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "シソ科植物コガネバナの根由来の生薬・黄芩の主活性成分はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "グリチルリチン酸"
+        },
+        {
+          "id": "b",
+          "text": "ベルベリン"
+        },
+        {
+          "id": "c",
+          "text": "センノシド"
+        },
+        {
+          "id": "d",
+          "text": "バイカリン"
+        }
+      ],
+      "answer": "d",
+      "explanation": "[A] は ==バイカリン== です（問6 1)）。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q02",
+      "type": "fill",
+      "prompt": "バイカリンをもとに、抗アレルギー薬の [[blank]] が創薬された。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ワルファリン"
+        },
+        {
+          "id": "b",
+          "text": "アンレキサノクス"
+        },
+        {
+          "id": "c",
+          "text": "イリノテカン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==アンレキサノクス== です（問6 1)）。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q03",
+      "type": "truefalse",
+      "prompt": "バイカリンは、緩下・利尿・抗炎症作用を有する。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問6 1)）。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "生薬カンゾウ（甘草）に含有され、抗炎症・抗アレルギー活性を有する化合物はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "グリチルリチン酸"
+        },
+        {
+          "id": "b",
+          "text": "バイカリン"
+        },
+        {
+          "id": "c",
+          "text": "エフェドリン"
+        },
+        {
+          "id": "d",
+          "text": "ソラニン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[B] は ==グリチルリチン酸== です（問6 2)）。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "prompt": "グリチルリチン酸のカリウム塩・カルシウム塩は、[[blank]] として食品添加物に用いられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "保存料"
+        },
+        {
+          "id": "b",
+          "text": "甘味料"
+        },
+        {
+          "id": "c",
+          "text": "着色料"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==甘味料== です（問6 2)）。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "大麻の主活性成分で、時間や空間感覚の変調・記憶障害・多幸感・鎮痛・幻覚などを引き起こす化合物はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "LSD"
+        },
+        {
+          "id": "b",
+          "text": "アコニチン"
+        },
+        {
+          "id": "c",
+          "text": "テトラヒドロカンナビノール"
+        },
+        {
+          "id": "d",
+          "text": "ストリキニーネ"
+        }
+      ],
+      "answer": "c",
+      "explanation": "[C] は ==テトラヒドロカンナビノール（THC）== です（問6 3)）。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q07",
+      "type": "choice",
+      "prompt": "マオウ（麻黄）の主薬効成分で、交感神経興奮作用を示すので気管支喘息治療薬などに用いられる化合物はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "フィゾスチグミン"
+        },
+        {
+          "id": "b",
+          "text": "エフェドリン"
+        },
+        {
+          "id": "c",
+          "text": "バイカリン"
+        },
+        {
+          "id": "d",
+          "text": "キニーネ"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[D] は ==エフェドリン== です（問6 4)）。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q08",
+      "type": "fill",
+      "prompt": "エフェドリンを発見したのは、徳島出身の薬学者 [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "北里柴三郎"
+        },
+        {
+          "id": "b",
+          "text": "長井長義"
+        },
+        {
+          "id": "c",
+          "text": "高峰譲吉"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==長井長義== です（問6 4)）。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "prompt": "学名 Solanum tuberosum のナス科植物はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "タマネギ"
+        },
+        {
+          "id": "b",
+          "text": "トリカブト"
+        },
+        {
+          "id": "c",
+          "text": "ケシ"
+        },
+        {
+          "id": "d",
+          "text": "ジャガイモ"
+        }
+      ],
+      "answer": "d",
+      "explanation": "[E] は ==ジャガイモ== です（問6 5)）。2021・2023年度 本試験では「タマネギ」が誤りとして出題されました。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "prompt": "ジャガイモの新芽や緑化した皮に含まれ、チャコニンとともに食中毒の原因となる化合物は [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "アミグダリン"
+        },
+        {
+          "id": "b",
+          "text": "ソラニン"
+        },
+        {
+          "id": "c",
+          "text": "テトロドトキシン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[F] は ==ソラニン== です（問6 5)）。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q11",
+      "type": "truefalse",
+      "prompt": "ジャガイモには、食品衛生法により発芽防止目的に限り放射線照射が認められている。",
+      "tags": [
+        "basics"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問6 5)）。",
+      "sourcePage": "2025本試験 問6"
+    },
+    {
+      "id": "q12",
+      "type": "truefalse",
+      "prompt": "エフェドリンは、副交感神経興奮作用を示すので気管支喘息治療薬に用いられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": false,
+      "explanation": "×。エフェドリンは ==交感神経== 興奮作用です。副交感神経興奮はフィゾスチグミン（問5）です。",
+      "sourcePage": "2025本試験 問6"
+    }
+  ]
+}

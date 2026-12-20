@@ -1,0 +1,294 @@
+{
+  "id": "natural-products-2025-final-q2",
+  "version": 1,
+  "subjectId": "natural-products",
+  "title": "2025年度 本試験 問2 糖のエピマー・DHA/EPA・液々分配",
+  "lectureDate": null,
+  "group": "2025年度 本試験",
+  "published": true,
+  "sourceMaterial": "2025年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "β-D-マンノースは、β-D-グルコースの何位のエピマーか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "3位"
+        },
+        {
+          "id": "b",
+          "text": "4位"
+        },
+        {
+          "id": "c",
+          "text": "6位"
+        },
+        {
+          "id": "d",
+          "text": "2位"
+        }
+      ],
+      "answer": "d",
+      "explanation": "β-D-マンノースは β-D-グルコースの ==2位エピマー== です（問2 A）。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q02",
+      "type": "choice",
+      "prompt": "β-D-ガラクトースは、β-D-グルコースの何位のエピマーか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "2位"
+        },
+        {
+          "id": "b",
+          "text": "3位"
+        },
+        {
+          "id": "c",
+          "text": "4位"
+        },
+        {
+          "id": "d",
+          "text": "1位"
+        }
+      ],
+      "answer": "c",
+      "explanation": "β-D-ガラクトースは β-D-グルコースの ==4位エピマー== です（問2 A）。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q03",
+      "type": "fill",
+      "prompt": "β-D-グルコースの安定な [[blank]] 型（C1型）いす形配座では、すべての OH 基がエクアトリアルに位置する。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "⁴C₁"
+        },
+        {
+          "id": "b",
+          "text": "¹C₄"
+        },
+        {
+          "id": "c",
+          "text": "フラノース"
+        }
+      ],
+      "answer": "a",
+      "explanation": "安定ないす形配座は ==⁴C₁ 型（C1型）== です。模範解答の β-D-グルコースでは、OH 基がすべて横向き（エクアトリアル）に描かれています。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "⁴C₁ 型で描いた β-D-マンノースで、β-D-グルコースと向きがちがう（アキシアル＝縦向きになる）OH 基はどこか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "2位の OH"
+        },
+        {
+          "id": "b",
+          "text": "4位の OH"
+        },
+        {
+          "id": "c",
+          "text": "1位の OH"
+        },
+        {
+          "id": "d",
+          "text": "6位の CH₂OH"
+        }
+      ],
+      "answer": "a",
+      "explanation": "マンノースは ==2位エピマー== なので、**2位の OH** だけが縦向き（アキシアル）になります。ガラクトースなら **4位の OH** です（模範解答の構造式）。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "β-D-ガラクトースを ⁴C₁ 型で描くと、4位の OH 基がアキシアル（縦向き）になる。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。==4位エピマー== なので 4位の OH だけがグルコースと逆向きになります。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "DHA（docosa-4,7,10,13,16,19-hexaenoic acid）の炭素数と二重結合の数の組み合わせはどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "炭素数 20・二重結合 5 個"
+        },
+        {
+          "id": "b",
+          "text": "炭素数 22・二重結合 5 個"
+        },
+        {
+          "id": "c",
+          "text": "炭素数 22・二重結合 6 個"
+        },
+        {
+          "id": "d",
+          "text": "炭素数 20・二重結合 6 個"
+        }
+      ],
+      "answer": "c",
+      "explanation": "docosa＝==22==、hexaene＝二重結合 ==6== 個です。EPA は icosa＝20、pentaene＝5 個です（問2 B）。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q07",
+      "type": "fill",
+      "prompt": "EPA の IUPAC 名は (5Z,8Z,11Z,14Z,17Z)-icosa-5,8,11,14,17-[[blank]] acid である。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "pentaenoic"
+        },
+        {
+          "id": "b",
+          "text": "hexaenoic"
+        },
+        {
+          "id": "c",
+          "text": "tetraenoic"
+        }
+      ],
+      "answer": "a",
+      "explanation": "EPA は二重結合 5 個なので ==pentaenoic== acid です（問2 B）。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q08",
+      "type": "truefalse",
+      "prompt": "DHA と EPA の二重結合は、すべて Z（シス）配置である。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。IUPAC 名の (4Z,7Z,…) のように ==すべて Z== です（問2 B）。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "prompt": "アスピリン・サリチル酸メチル・エフェドリンの混液に、酢酸エチルなどの有機溶媒と希塩酸を加えて分配したとき、水層に移るのはどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "アスピリン"
+        },
+        {
+          "id": "b",
+          "text": "サリチル酸メチル"
+        },
+        {
+          "id": "c",
+          "text": "3つとも有機層に残る"
+        },
+        {
+          "id": "d",
+          "text": "エフェドリン"
+        }
+      ],
+      "answer": "d",
+      "explanation": "塩基性の ==エフェドリン（アルカロイド）== が酸と塩をつくって ==水層== に移ります（問2 C の分離図）。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "prompt": "問の続き：残った有機層に炭酸水素ナトリウム水溶液を加えて分配したとき、水層に移るのはどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "サリチル酸メチル"
+        },
+        {
+          "id": "b",
+          "text": "エフェドリン"
+        },
+        {
+          "id": "c",
+          "text": "アスピリン（アセチルサリチル酸）"
+        },
+        {
+          "id": "d",
+          "text": "どれも移らない"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==カルボン酸== をもつ ==アスピリン== が炭酸水素ナトリウムと塩をつくって水層に移ります。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q11",
+      "type": "fill",
+      "prompt": "炭酸水素ナトリウム水溶液と分配したあと、有機層に残るのは [[blank]] である。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "サリチル酸メチル"
+        },
+        {
+          "id": "b",
+          "text": "アスピリン"
+        },
+        {
+          "id": "c",
+          "text": "エフェドリン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==サリチル酸メチル（フェノール性物質）== は炭酸水素ナトリウムでは塩にならず、==有機層== に残ります。",
+      "sourcePage": "2025本試験 問2"
+    },
+    {
+      "id": "q12",
+      "type": "truefalse",
+      "prompt": "液々分配の分離図で、アスピリンは「カルボン酸」、サリチル酸メチルは「フェノール性物質」として分けられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。**カルボン酸 ＞ フェノール** の順に酸性が強いので、弱い塩基（炭酸水素ナトリウム）ではカルボン酸だけが水層に移ります。",
+      "sourcePage": "2025本試験 問2"
+    }
+  ]
+}

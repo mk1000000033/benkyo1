@@ -1,0 +1,366 @@
+{
+  "id": "natural-products-2025-final-q4",
+  "version": 1,
+  "subjectId": "natural-products",
+  "title": "2025年度 本試験 問4 麦角アルカロイドとトリカブト",
+  "lectureDate": null,
+  "group": "2025年度 本試験",
+  "published": true,
+  "sourceMaterial": "2025年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "麦角アルカロイドの基本骨格であるリゼルグ酸の、生合成の元となるアミノ酸はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "チロシン"
+        },
+        {
+          "id": "b",
+          "text": "トリプトファン"
+        },
+        {
+          "id": "c",
+          "text": "フェニルアラニン"
+        },
+        {
+          "id": "d",
+          "text": "オルニチン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "リゼルグ酸は ==トリプトファン== から生合成されます（問4【1】(ア)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q02",
+      "type": "choice",
+      "prompt": "リゼルグ酸に D-Ala・D-Phe・D-Pro からなる環状トリペプチドがアミド結合した化合物 I はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "エルゴタミン"
+        },
+        {
+          "id": "b",
+          "text": "エルゴメトリン"
+        },
+        {
+          "id": "c",
+          "text": "LSD"
+        },
+        {
+          "id": "d",
+          "text": "カンプトテシン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "化合物 I は ==エルゴタミン== です（問4【1】(イ)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q03",
+      "type": "fill",
+      "prompt": "エルゴタミンの薬効用途は [[blank]] である。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "子宮収縮薬"
+        },
+        {
+          "id": "b",
+          "text": "抗マラリア薬"
+        },
+        {
+          "id": "c",
+          "text": "片頭痛治療薬"
+        }
+      ],
+      "answer": "c",
+      "explanation": "エルゴタミン ＝ ==片頭痛治療薬== です（問4【1】(ウ)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "リゼルグ酸に (2S)-aminopropan-1-ol（アミノアルコール）がアミド結合した化合物 II はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "エルゴタミン"
+        },
+        {
+          "id": "b",
+          "text": "LSD"
+        },
+        {
+          "id": "c",
+          "text": "エルゴメトリン"
+        },
+        {
+          "id": "d",
+          "text": "アコニチン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "化合物 II は ==エルゴメトリン== です（問4【1】(エ)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "prompt": "エルゴメトリンの薬効用途は [[blank]] である。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "片頭痛治療薬"
+        },
+        {
+          "id": "b",
+          "text": "抗がん剤"
+        },
+        {
+          "id": "c",
+          "text": "子宮収縮薬"
+        }
+      ],
+      "answer": "c",
+      "explanation": "エルゴメトリン ＝ ==子宮収縮薬== です（問4【1】(オ)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "リゼルグ酸に人為的にジエチルアミンをアミド結合させた化合物 III の略称はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "LSD"
+        },
+        {
+          "id": "b",
+          "text": "THC"
+        },
+        {
+          "id": "c",
+          "text": "DHA"
+        },
+        {
+          "id": "d",
+          "text": "IPP"
+        }
+      ],
+      "answer": "a",
+      "explanation": "化合物 III は ==LSD== です（問4【1】(カ)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q07",
+      "type": "truefalse",
+      "prompt": "麦角アルカロイドは、リゼルグ酸のカルボキシ基が各種アミン類とエステル結合したものである。",
+      "tags": [
+        "structure"
+      ],
+      "answer": false,
+      "explanation": "×。==アミド結合== です（問4【1】本文）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "芽吹きの頃にはセリ・ニリンソウ・ゲンノショウコ・ヨモギなどと似ているため、誤食による中毒事故が起こる有毒植物 A はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ジャガイモ"
+        },
+        {
+          "id": "b",
+          "text": "ケシ"
+        },
+        {
+          "id": "c",
+          "text": "トリカブト"
+        },
+        {
+          "id": "d",
+          "text": "マオウ"
+        }
+      ],
+      "answer": "c",
+      "explanation": "有毒植物 A は ==トリカブト== です（問4【2】(ア)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q09",
+      "type": "fill",
+      "prompt": "トリカブトの主毒成分である化合物 I は [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "エフェドリン"
+        },
+        {
+          "id": "b",
+          "text": "ストリキニーネ"
+        },
+        {
+          "id": "c",
+          "text": "アコニチン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "主毒成分は ==アコニチン== です（問4【2】(イ)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "prompt": "アコニチンの母骨格の生合成経路はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "イソプレノイド経路"
+        },
+        {
+          "id": "b",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "c",
+          "text": "酢酸–マロン酸経路"
+        },
+        {
+          "id": "d",
+          "text": "アミノ酸経路（トリプトファン由来）"
+        }
+      ],
+      "answer": "a",
+      "explanation": "母骨格は ==イソプレノイド経路== でつくられ、あとから窒素原子が導入されます（問4【2】(ウ)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q11",
+      "type": "truefalse",
+      "prompt": "アコニチンは、母骨格に後から窒素原子が導入されて生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。アミノ酸から骨格ができるのではないので、==プソイドアルカロイド== に分類されます（2022年度 本試験 問7：B群 4・C群 ト）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "prompt": "アコニチンで、安息香酸がエステル結合した不斉炭素の絶対立体配置はどれか。",
+      "tags": [
+        "stereo"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "S"
+        },
+        {
+          "id": "b",
+          "text": "不斉炭素ではない"
+        },
+        {
+          "id": "c",
+          "text": "R"
+        },
+        {
+          "id": "d",
+          "text": "ラセミ体"
+        }
+      ],
+      "answer": "c",
+      "explanation": "模範解答は ==R== です（問4【2】(エ)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q13",
+      "type": "fill",
+      "prompt": "トリカブトの塊根を基原とし、塩水・加熱・石灰処理などの修治を施した生薬 B は [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "麻黄（マオウ）"
+        },
+        {
+          "id": "b",
+          "text": "黄芩（オウゴン）"
+        },
+        {
+          "id": "c",
+          "text": "附子（ブシ）"
+        }
+      ],
+      "answer": "c",
+      "explanation": "生薬 B は ==附子（ブシ）== です（問4【2】(オ)）。",
+      "sourcePage": "2025本試験 問4"
+    },
+    {
+      "id": "q14",
+      "type": "choice",
+      "prompt": "附子に修治を施したとき、アコニチンに起きる変化はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "エステル結合の加水分解"
+        },
+        {
+          "id": "b",
+          "text": "二重結合の還元"
+        },
+        {
+          "id": "c",
+          "text": "窒素原子のメチル化"
+        },
+        {
+          "id": "d",
+          "text": "糖の結合"
+        }
+      ],
+      "answer": "a",
+      "explanation": "修治で ==エステル結合が加水分解== されて減毒されます（問4【2】(カ)）。2022年度 本試験 問6 では「還元反応」が誤りとして出題されました。",
+      "sourcePage": "2025本試験 問4"
+    }
+  ]
+}

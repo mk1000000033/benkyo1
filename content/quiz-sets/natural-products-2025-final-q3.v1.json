@@ -1,0 +1,352 @@
+{
+  "id": "natural-products-2025-final-q3",
+  "version": 1,
+  "subjectId": "natural-products",
+  "title": "2025年度 本試験 問3 生合成前駆体と経路",
+  "lectureDate": null,
+  "group": "2025年度 本試験",
+  "published": true,
+  "sourceMaterial": "2025年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "生合成前駆体のうち、酢酸の CoA エステルで、ピルビン酸や脂肪酸の β-酸化から供給されるものはどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "アセチル CoA"
+        },
+        {
+          "id": "b",
+          "text": "マロニル CoA"
+        },
+        {
+          "id": "c",
+          "text": "メバロン酸"
+        },
+        {
+          "id": "d",
+          "text": "シキミ酸"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[1] は ==アセチル CoA== です。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q02",
+      "type": "fill",
+      "prompt": "アセチル CoA は、より反応性の高い [[blank]] に変換されたのち、C₂ 単位の複数個組み合わせに使われる。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "HMG-CoA"
+        },
+        {
+          "id": "b",
+          "text": "マロニル CoA"
+        },
+        {
+          "id": "c",
+          "text": "メバロン酸"
+        }
+      ],
+      "answer": "b",
+      "explanation": "アセチル CoA → ==マロニル CoA== → C₂ 単位を組み合わせて伸ばしていきます。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "prompt": "C₂ 単位の組み合わせで生成した、長鎖アルキル基や芳香族化合物の一部となる化合物群を何とよぶか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "テルペノイド"
+        },
+        {
+          "id": "b",
+          "text": "アルカロイド"
+        },
+        {
+          "id": "c",
+          "text": "ポリケチド（ポリケタイド）"
+        },
+        {
+          "id": "d",
+          "text": "フェニルプロパノイド"
+        }
+      ],
+      "answer": "c",
+      "explanation": "[4] は ==ポリケチド（ポリケタイド）== です。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "3 分子のアセチル CoA に由来する C₅ の化合物はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "シキミ酸"
+        },
+        {
+          "id": "b",
+          "text": "メバロン酸"
+        },
+        {
+          "id": "c",
+          "text": "マロニル CoA"
+        },
+        {
+          "id": "d",
+          "text": "イソプレン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[2] は ==メバロン酸== です。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "prompt": "アセチル CoA からメバロン酸に至る経路の律速酵素は [[blank]] 還元酵素で、その阻害剤は高脂血症の治療薬として用いられる。",
+      "tags": [
+        "pathway",
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "マロニル CoA"
+        },
+        {
+          "id": "b",
+          "text": "HMG-CoA"
+        },
+        {
+          "id": "c",
+          "text": "アセチル CoA"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[5] は ==HMG-CoA== です。阻害剤（スタチン系）は高脂血症の治療薬です。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "メバロン酸がリン酸化と脱炭酸を受けて変換される、分枝した炭素 5 個からなる単位を何とよぶか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "C₂ 単位"
+        },
+        {
+          "id": "b",
+          "text": "C₆–C₃ 単位"
+        },
+        {
+          "id": "c",
+          "text": "アミノ酸単位"
+        },
+        {
+          "id": "d",
+          "text": "イソプレン単位"
+        }
+      ],
+      "answer": "d",
+      "explanation": "[6] は ==イソプレン== です。イソペンテニル二リン酸（==IPP==）になり、異性化酵素でジメチルアリル二リン酸（DMAPP）に異性化します。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q07",
+      "type": "fill",
+      "prompt": "IPP は縮合反応と閉環反応によって、膨大な数の [[blank]] やステロイドへと変換される。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ポリケチド"
+        },
+        {
+          "id": "b",
+          "text": "テルペノイド"
+        },
+        {
+          "id": "c",
+          "text": "アルカロイド"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[7] は ==テルペノイド== です。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "ピルビン酸と D-グリセルアルデヒド 3-リン酸から 2-C-メチルエリスリトール 4-リン酸（MEP）を経て IPP をつくる経路の別名はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "b",
+          "text": "非メバロン酸経路"
+        },
+        {
+          "id": "c",
+          "text": "酢酸–マロン酸経路"
+        },
+        {
+          "id": "d",
+          "text": "アミノ酸経路"
+        }
+      ],
+      "answer": "b",
+      "explanation": "中間体の名前から ==MEP 経路==、メバロン酸を経る経路との対比で ==非メバロン酸経路== とよばれます。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q09",
+      "type": "fill",
+      "prompt": "メバロン酸経路と非メバロン酸経路を合わせて [[blank]] 経路と総称する。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ポリケチド"
+        },
+        {
+          "id": "b",
+          "text": "イソプレノイド"
+        },
+        {
+          "id": "c",
+          "text": "フェニルプロパノイド"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[8] は ==イソプレノイド== 経路です。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "prompt": "ペントースリン酸回路のエリスロース 4-リン酸と、解糖系のホスホエノールピルビン酸から生成する前駆体はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "メバロン酸"
+        },
+        {
+          "id": "b",
+          "text": "アセチル CoA"
+        },
+        {
+          "id": "c",
+          "text": "マロニル CoA"
+        },
+        {
+          "id": "d",
+          "text": "シキミ酸"
+        }
+      ],
+      "answer": "d",
+      "explanation": "[3] は ==シキミ酸== です。フェニルプロパノイドなどフェノール類の原料になります。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q11",
+      "type": "fill",
+      "prompt": "シキミ酸は、芳香族アミノ酸であるフェニルアラニン・[[blank]]・トリプトファンの生合成前駆体となる。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "オルニチン"
+        },
+        {
+          "id": "b",
+          "text": "チロシン"
+        },
+        {
+          "id": "c",
+          "text": "リシン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[9] は ==チロシン== です。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "prompt": "アミノ酸を生合成前駆体とすることが多い含窒素天然有機化合物はどれか（問3 [10]）。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "テルペノイド"
+        },
+        {
+          "id": "b",
+          "text": "アルカロイド"
+        },
+        {
+          "id": "c",
+          "text": "ポリケチド"
+        },
+        {
+          "id": "d",
+          "text": "フラボノイド"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[10] は ==アルカロイド== です（ペプチドなども同様）。",
+      "sourcePage": "2025本試験 問3"
+    },
+    {
+      "id": "q13",
+      "type": "truefalse",
+      "prompt": "天然物（天然有機化合物）と二次代謝産物は、通常ほぼ同意語として用いられる。",
+      "tags": [
+        "basics"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問3 本文）。二次代謝は、自然界で限られた分布を示す化合物にかかわる代謝経路です。",
+      "sourcePage": "2025本試験 問3"
+    }
+  ]
+}
