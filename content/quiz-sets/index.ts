@@ -67,6 +67,7 @@ import natural_products_2025_final_q5_v1 from "./natural-products-2025-final-q5.
 import natural_products_2025_final_q6_v1 from "./natural-products-2025-final-q6.v1.json";
 import natural_products_2025_final_q7_v1 from "./natural-products-2025-final-q7.v1.json";
 import natural_products_2025_final_q8_v1 from "./natural-products-2025-final-q8.v1.json";
+import natural_products_2025_final_structure_v1 from "./natural-products-2025-final-structure.v1.json";
 
 export const QUIZ_SET_FILES: unknown[] = [
   natural_products_2024_q2_v1,
@@ -130,5 +131,6 @@ export const QUIZ_SET_FILES: unknown[] = [
   natural_products_2025_final_q6_v1,
   natural_products_2025_final_q7_v1,
   natural_products_2025_final_q8_v1,
+  natural_products_2025_final_structure_v1,
   // ↑ ここに新しい問題セットを追加
 ];
