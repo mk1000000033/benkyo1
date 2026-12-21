@@ -1,0 +1,240 @@
+{
+  "id": "natural-products-2023-final-q5",
+  "version": 1,
+  "subjectId": "natural-products",
+  "title": "2023年度 本試験 問5 アカルボース・グリチルリチン酸・センノシド ほか",
+  "lectureDate": null,
+  "group": "2023年度 本試験",
+  "published": true,
+  "sourceMaterial": "2023年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "アカルボースが阻害する酵素 [A] はどれか（2023年度の模範解答の表記）。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "β-グルコシダーゼ"
+        },
+        {
+          "id": "b",
+          "text": "HMG-CoA 還元酵素"
+        },
+        {
+          "id": "c",
+          "text": "α-グルコシダーゼ"
+        },
+        {
+          "id": "d",
+          "text": "ノイラミニダーゼ"
+        }
+      ],
+      "answer": "c",
+      "explanation": "[A] は ==α-グルコシダーゼ== です。2025年度は「α-グリコシダーゼ」と表記されています。",
+      "sourcePage": "2023本試験 問5"
+    },
+    {
+      "id": "q02",
+      "type": "fill",
+      "prompt": "アカルボースは食直前の服用で食後の過血糖を改善するので、[[blank]] として用いられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "2 型糖尿病治療薬（経口血糖降下薬）"
+        },
+        {
+          "id": "b",
+          "text": "高脂血症治療薬"
+        },
+        {
+          "id": "c",
+          "text": "抗凝固薬"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[B] は ==2 型糖尿病治療薬（経口血糖降下薬）== です。",
+      "sourcePage": "2023本試験 問5"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "prompt": "生薬カンゾウに含有され、抗炎症・抗アレルギー活性を有し、K 塩・Ca 塩が甘味料に使われる化合物 [C] はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "グリチルリチン酸"
+        },
+        {
+          "id": "b",
+          "text": "バイカリン"
+        },
+        {
+          "id": "c",
+          "text": "センノシド"
+        },
+        {
+          "id": "d",
+          "text": "ノスカピン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[C] は ==グリチルリチン酸== です。",
+      "sourcePage": "2023本試験 問5"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "ダイオウ・センナに含まれるエモジンは作用が弱く、その活性本態は二量体型の [D] 類である。[D] はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "アミグダリン"
+        },
+        {
+          "id": "b",
+          "text": "バイカリン"
+        },
+        {
+          "id": "c",
+          "text": "ジクマロール"
+        },
+        {
+          "id": "d",
+          "text": "センノシド"
+        }
+      ],
+      "answer": "d",
+      "explanation": "[D] は ==センノシド== 類です。腸内細菌によりアントロン（アンスロン）型となり作用します。",
+      "sourcePage": "2023本試験 問5"
+    },
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "ダイオウ・センナは瀉下薬に分類される。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問5 3)）。2021年度 本試験では「止瀉薬」が誤りとして出題されました。",
+      "sourcePage": "2023本試験 問5"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "フタリドイソキノリンアルカロイドで、アヘンアルカロイドの一種であり、中枢性非麻薬性鎮咳薬として用いられる化合物 [E] はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "モルヒネ"
+        },
+        {
+          "id": "b",
+          "text": "ノスカピン"
+        },
+        {
+          "id": "c",
+          "text": "ベルベリン"
+        },
+        {
+          "id": "d",
+          "text": "コデイン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[E] は ==ノスカピン== です。",
+      "sourcePage": "2023本試験 問5"
+    },
+    {
+      "id": "q07",
+      "type": "fill",
+      "prompt": "ジクマロールは、スイートクローバーなどの牧草が腐敗したときに生成し、[[blank]] 作用を示すので、ワーファリンが創製された。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "血液凝固阻害"
+        },
+        {
+          "id": "b",
+          "text": "血液凝固"
+        },
+        {
+          "id": "c",
+          "text": "抗マラリア"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[F] は ==血液凝固阻害== です。",
+      "sourcePage": "2023本試験 問5"
+    },
+    {
+      "id": "q08",
+      "type": "truefalse",
+      "prompt": "ノスカピンは麻薬性の鎮咳薬である。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": false,
+      "explanation": "×。==中枢性非麻薬性== 鎮咳薬です（問5 4)）。",
+      "sourcePage": "2023本試験 問5"
+    },
+    {
+      "id": "q09",
+      "type": "truefalse",
+      "prompt": "センノシドは、腸内細菌によりアントロン（アンスロン）型となって作用する。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問5 3)）。",
+      "sourcePage": "2023本試験 問5"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "prompt": "アカルボース〈1〉の構造式（A群 D）の特徴として正しいものはどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トロパン骨格をもつ"
+        },
+        {
+          "id": "b",
+          "text": "糖のような 6 員環が 4 つ並び、NH でつながる部分がある"
+        },
+        {
+          "id": "c",
+          "text": "ペルオキシド結合をもつ"
+        },
+        {
+          "id": "d",
+          "text": "ステロイド骨格をもつ"
+        }
+      ],
+      "answer": "b",
+      "explanation": "アカルボースは ==オリゴ糖構造== をもちます（2025年度 本試験 問7）。",
+      "sourcePage": "2023本試験 問5"
+    }
+  ]
+}

@@ -69,6 +69,13 @@ import natural_products_2024_final_q5 from "./natural-products-2024-final-q5.jso
 import natural_products_2024_final_q6 from "./natural-products-2024-final-q6.json";
 import natural_products_2024_final_q7 from "./natural-products-2024-final-q7.json";
 import natural_products_2024_final_structure from "./natural-products-2024-final-structure.json";
+import natural_products_2023_final_q2 from "./natural-products-2023-final-q2.json";
+import natural_products_2023_final_q3 from "./natural-products-2023-final-q3.json";
+import natural_products_2023_final_q4 from "./natural-products-2023-final-q4.json";
+import natural_products_2023_final_q5 from "./natural-products-2023-final-q5.json";
+import natural_products_2023_final_q6 from "./natural-products-2023-final-q6.json";
+import natural_products_2023_final_q7 from "./natural-products-2023-final-q7.json";
+import natural_products_2023_final_structure from "./natural-products-2023-final-structure.json";
 export const NOTE_FILES: unknown[] = [
   natural_products_2024_q2,
   natural_products_2024_q3,
@@ -134,5 +141,12 @@ export const NOTE_FILES: unknown[] = [
   natural_products_2024_final_q6,
   natural_products_2024_final_q7,
   natural_products_2024_final_structure,
+  natural_products_2023_final_q2,
+  natural_products_2023_final_q3,
+  natural_products_2023_final_q4,
+  natural_products_2023_final_q5,
+  natural_products_2023_final_q6,
+  natural_products_2023_final_q7,
+  natural_products_2023_final_structure,
   // ↑ ここに新しいまとめを追加
 ];

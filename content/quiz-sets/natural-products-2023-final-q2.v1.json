@@ -1,0 +1,327 @@
+{
+  "id": "natural-products-2023-final-q2",
+  "version": 1,
+  "subjectId": "natural-products",
+  "title": "2023年度 本試験 問2 生合成前駆体と経路",
+  "lectureDate": null,
+  "group": "2023年度 本試験",
+  "published": true,
+  "sourceMaterial": "2023年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "酢酸の CoA エステルで、ピルビン酸や脂肪酸の β 酸化から供給される生合成前駆体 [1] はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "マロニル CoA"
+        },
+        {
+          "id": "b",
+          "text": "HMG-CoA"
+        },
+        {
+          "id": "c",
+          "text": "4-クマロイル CoA"
+        },
+        {
+          "id": "d",
+          "text": "アセチル CoA"
+        }
+      ],
+      "answer": "d",
+      "explanation": "[1] は ==アセチル CoA== です。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q02",
+      "type": "fill",
+      "prompt": "アセチル CoA は、より反応性の高い [[blank]] へと変換されたのち、C₂ 単位の組み合わせに使われる。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "マロニル CoA"
+        },
+        {
+          "id": "b",
+          "text": "HMG-CoA"
+        },
+        {
+          "id": "c",
+          "text": "ゲラニル二リン酸"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[5] は ==マロニル CoA== です。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "prompt": "C₂ 単位の組み合わせで生成した化合物群 [6] はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "テルペノイド"
+        },
+        {
+          "id": "b",
+          "text": "ポリケチド"
+        },
+        {
+          "id": "c",
+          "text": "リグナン"
+        },
+        {
+          "id": "d",
+          "text": "マクロライド"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[6] は ==ポリケチド== です。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "3 分子のアセチル CoA を由来とする C₆ の化合物 [2] はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "メバロン酸"
+        },
+        {
+          "id": "b",
+          "text": "シキミ酸"
+        },
+        {
+          "id": "c",
+          "text": "イソプレン"
+        },
+        {
+          "id": "d",
+          "text": "HMG-CoA"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[2] は ==メバロン酸== です（2023年度の問題文は ==C₆==）。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "prompt": "アセチル CoA からメバロン酸に至る経路の律速酵素は [[blank]] 還元酵素で、その阻害剤は高脂血症の治療薬である。",
+      "tags": [
+        "pathway",
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "HMG-CoA"
+        },
+        {
+          "id": "b",
+          "text": "マロニル CoA"
+        },
+        {
+          "id": "c",
+          "text": "4-クマロイル CoA"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[7] は ==HMG-CoA== です。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "メバロン酸がリン酸化・脱炭酸されてできる、分枝した炭素 5 個の単位 [8] はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ゲラニル二リン酸"
+        },
+        {
+          "id": "b",
+          "text": "アセチル CoA"
+        },
+        {
+          "id": "c",
+          "text": "イソプレン"
+        },
+        {
+          "id": "d",
+          "text": "シキミ酸"
+        }
+      ],
+      "answer": "c",
+      "explanation": "[8] は ==イソプレン== 単位（IPP）です。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q07",
+      "type": "fill",
+      "prompt": "IPP は縮合反応と閉環反応によって、膨大な数の [[blank]] やステロイドへと変換される。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "テルペノイド"
+        },
+        {
+          "id": "b",
+          "text": "ポリケチド"
+        },
+        {
+          "id": "c",
+          "text": "リグナン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[9] は ==テルペノイド== です。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "メバロン酸経路と非メバロン酸（MEP）経路を合わせた総称 [10] はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "イソプレノイド経路"
+        },
+        {
+          "id": "b",
+          "text": "ポリケチド経路"
+        },
+        {
+          "id": "c",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "d",
+          "text": "アミノ酸経路"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[10] は ==イソプレノイド== 経路です。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "prompt": "エリスロース 4-リン酸とホスホエノールピルビン酸から生成し、フェニルプロパノイドなどの原料となる [3] はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "メバロン酸"
+        },
+        {
+          "id": "b",
+          "text": "シアル酸"
+        },
+        {
+          "id": "c",
+          "text": "アラキドン酸"
+        },
+        {
+          "id": "d",
+          "text": "シキミ酸"
+        }
+      ],
+      "answer": "d",
+      "explanation": "[3] は ==シキミ酸== です。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "prompt": "シキミ酸は、芳香族アミノ酸であるフェニルアラニン・トリプトファン・[[blank]] の生合成前駆体となる。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "チロシン"
+        },
+        {
+          "id": "b",
+          "text": "オルニチン"
+        },
+        {
+          "id": "c",
+          "text": "リシン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[11] は ==チロシン== です。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "prompt": "アルカロイドやペプチドなど含窒素天然有機化合物の多くの生合成前駆体 [4] はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "シキミ酸"
+        },
+        {
+          "id": "b",
+          "text": "アミノ酸"
+        },
+        {
+          "id": "c",
+          "text": "アセチル CoA"
+        },
+        {
+          "id": "d",
+          "text": "メバロン酸"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[4] は ==アミノ酸== です。",
+      "sourcePage": "2023本試験 問2"
+    },
+    {
+      "id": "q12",
+      "type": "truefalse",
+      "prompt": "非メバロン酸経路は、中間体 2-C-メチルエリスリトール 4-リン酸の名前から MEP 経路ともよばれる。",
+      "tags": [
+        "pathway"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問2）。",
+      "sourcePage": "2023本試験 問2"
+    }
+  ]
+}

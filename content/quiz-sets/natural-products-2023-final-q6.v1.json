@@ -1,0 +1,208 @@
+{
+  "id": "natural-products-2023-final-q6",
+  "version": 1,
+  "subjectId": "natural-products",
+  "title": "2023年度 本試験 問6 ソラニン・セサミン・ストリキニーネ ほか",
+  "lectureDate": null,
+  "group": "2023年度 本試験",
+  "published": true,
+  "sourceMaterial": "2023年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "問6 1)「ナス科【タマネギ】の新芽や緑化した皮に含まれるソラニン類…」の誤りの訂正はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ナス科 → ユリ科"
+        },
+        {
+          "id": "b",
+          "text": "放射線照射 → 加熱"
+        },
+        {
+          "id": "c",
+          "text": "食中毒 → 下痢"
+        },
+        {
+          "id": "d",
+          "text": "タマネギ → ジャガイモ"
+        }
+      ],
+      "answer": "d",
+      "explanation": "ソラニンは ==ジャガイモ== です。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q02",
+      "type": "truefalse",
+      "prompt": "ジャガイモには、食品衛生法により発芽防止目的に限り放射線照射が認められている。",
+      "tags": [
+        "basics"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問6 1)）。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q03",
+      "type": "fill",
+      "prompt": "ゴマの種子油に含まれるセサミンは [[blank]] であり、過酸化脂質の生成を抑制する。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "イソフラボン"
+        },
+        {
+          "id": "b",
+          "text": "リグナン"
+        },
+        {
+          "id": "c",
+          "text": "クマリン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "誤り：イソフラボン → ==リグナン== です。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "ホミカに含まれるストリキニーネの作用はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "中枢神経興奮作用（硬直性痙攣）"
+        },
+        {
+          "id": "b",
+          "text": "中枢神経抑制作用"
+        },
+        {
+          "id": "c",
+          "text": "副交感神経遮断作用"
+        },
+        {
+          "id": "d",
+          "text": "血液凝固阻害作用"
+        }
+      ],
+      "answer": "a",
+      "explanation": "誤り：中枢神経抑制作用 → ==中枢神経興奮作用== です。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "ストリキニーネは、モノテルペンインドールアルカロイドである。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問6 3)）。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "アミグダリンが酵素エムルシンで分解されてできるマンデロニトリルは、さらに何に分解されるか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ベンズアルデヒドとジアゾメタン"
+        },
+        {
+          "id": "b",
+          "text": "グルコースとジアゾメタン"
+        },
+        {
+          "id": "c",
+          "text": "ベンズアルデヒドとシアン化水素（青酸）"
+        },
+        {
+          "id": "d",
+          "text": "安息香酸とアンモニア"
+        }
+      ],
+      "answer": "c",
+      "explanation": "誤り：ジアゾメタン → ==シアン化水素（青酸）== です。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q07",
+      "type": "truefalse",
+      "prompt": "アミグダリンは、バラ科 Prunus 属植物の種子に含まれている。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問6 4)）。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "コカノキ科植物コカの葉に含まれるコカインがもつ骨格はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トロパン骨格"
+        },
+        {
+          "id": "b",
+          "text": "キノリン骨格"
+        },
+        {
+          "id": "c",
+          "text": "イソキノリン骨格"
+        },
+        {
+          "id": "d",
+          "text": "インドール骨格"
+        }
+      ],
+      "answer": "a",
+      "explanation": "誤り：キノリン骨格 → ==トロパン骨格== です。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q09",
+      "type": "truefalse",
+      "prompt": "コカインは疲労感消失作用を有するが、幻覚作用や中枢作用の依存性があるため麻薬に指定されている。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問6 5)）。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "prompt": "問6の 5 つの誤りのうち 4 つは、2025年度 本試験の問6・問7にも同じ形で出ている。",
+      "tags": [
+        "basics"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。==タマネギ→ジャガイモ==、==イソフラボン→リグナン==、==抑制→興奮==、==ジアゾメタン→青酸== は 2025年度にも出題されています。",
+      "sourcePage": "2023本試験 問6"
+    }
+  ]
+}
