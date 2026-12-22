@@ -1,0 +1,359 @@
+{
+  "id": "natural-products-2022-final-q7",
+  "version": 1,
+  "subjectId": "natural-products",
+  "title": "2022年度 本試験 問7 母骨格の分類と生合成経路",
+  "lectureDate": null,
+  "group": "2022年度 本試験",
+  "published": true,
+  "sourceMaterial": "2022年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "ジベレリン〈2〉の構造分類名（B群）はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ジテルペン"
+        },
+        {
+          "id": "b",
+          "text": "セスキテルペン"
+        },
+        {
+          "id": "c",
+          "text": "トリテルペン"
+        },
+        {
+          "id": "d",
+          "text": "ステロイド"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==ジテルペン== です（B群 5）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q02",
+      "type": "fill",
+      "prompt": "ジベレリン〈2〉の母骨格は [[blank]] で生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "酢酸–マロン酸経路"
+        },
+        {
+          "id": "b",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "c",
+          "text": "イソプレノイド経路"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==イソプレノイド経路== です（C群 イ）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "prompt": "プラバスタチン〈3〉の構造分類名（B群）はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "芳香族ポリケチド"
+        },
+        {
+          "id": "b",
+          "text": "ステロイド"
+        },
+        {
+          "id": "c",
+          "text": "還元型ポリケチド"
+        },
+        {
+          "id": "d",
+          "text": "セスキテルペン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==還元型ポリケチド== です（B群 17）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "ブファリン〈4〉の構造分類名（B群）はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トリテルペン"
+        },
+        {
+          "id": "b",
+          "text": "ステロイド"
+        },
+        {
+          "id": "c",
+          "text": "ステロイドアルカロイド"
+        },
+        {
+          "id": "d",
+          "text": "ジテルペン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==ステロイド== です（B群 3）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "prompt": "ブファリン〈4〉の母骨格は [[blank]] で生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "酢酸–マロン酸経路"
+        },
+        {
+          "id": "b",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "c",
+          "text": "イソプレノイド経路"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==イソプレノイド経路== です（C群 イ）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "パクリタキセル〈6〉の構造分類名（B群）はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "セスキテルペン"
+        },
+        {
+          "id": "b",
+          "text": "トリテルペン"
+        },
+        {
+          "id": "c",
+          "text": "還元型ポリケチド"
+        },
+        {
+          "id": "d",
+          "text": "ジテルペン"
+        }
+      ],
+      "answer": "d",
+      "explanation": "==ジテルペン== です（B群 5）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q07",
+      "type": "fill",
+      "prompt": "パクリタキセル〈6〉の母骨格は [[blank]] で生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "酢酸–マロン酸経路"
+        },
+        {
+          "id": "b",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "c",
+          "text": "イソプレノイド経路"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==イソプレノイド経路== です（C群 イ）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "バイカリン〈7〉の構造分類名（B群）はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "クマリン"
+        },
+        {
+          "id": "b",
+          "text": "フラボノイド"
+        },
+        {
+          "id": "c",
+          "text": "リグナン"
+        },
+        {
+          "id": "d",
+          "text": "芳香族ポリケチド"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==フラボノイド== です（B群 15）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "prompt": "バイカリン〈7〉の母骨格の生合成経路（C群）はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "複合経路（シキミ酸経路＋酢酸–マロン酸経路）"
+        },
+        {
+          "id": "b",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "c",
+          "text": "酢酸–マロン酸経路"
+        },
+        {
+          "id": "d",
+          "text": "複合経路（シキミ酸経路＋イソプレノイド経路）"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==複合経路（シキミ酸経路＋酢酸–マロン酸経路）== です（C群 ク）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "prompt": "キニーネ〈8〉の母骨格の生合成経路（C群）はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "アミノ酸経路（トリプトファン由来＋アントラニル酸）"
+        },
+        {
+          "id": "b",
+          "text": "アミノ酸経路（チロシン由来）"
+        },
+        {
+          "id": "c",
+          "text": "アミノ酸経路（トリプトファン由来）"
+        },
+        {
+          "id": "d",
+          "text": "アミノ酸経路（トリプトファン由来＋イソプレノイド経路）"
+        }
+      ],
+      "answer": "d",
+      "explanation": "==トリプトファン由来＋イソプレノイド経路== です（C群 セ）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "prompt": "アコニチン〈10〉の構造分類名（B群）はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ジテルペン"
+        },
+        {
+          "id": "b",
+          "text": "インドールアルカロイド"
+        },
+        {
+          "id": "c",
+          "text": "プソイドアルカロイド"
+        },
+        {
+          "id": "d",
+          "text": "ステロイドアルカロイド"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==プソイドアルカロイド== です（B群 4）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "prompt": "アコニチン〈10〉の母骨格の生合成経路（C群）はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "フェニルアラニン由来（プソイドアルカロイド）"
+        },
+        {
+          "id": "b",
+          "text": "イソプレノイド経路由来（プソイドアルカロイド）"
+        },
+        {
+          "id": "c",
+          "text": "アミノ酸経路（チロシン由来＋イソプレノイド経路）"
+        },
+        {
+          "id": "d",
+          "text": "シキミ酸経路"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==イソプレノイド経路由来（プソイドアルカロイド）== です（C群 ト）。",
+      "sourcePage": "2022本試験 問7"
+    },
+    {
+      "id": "q13",
+      "type": "truefalse",
+      "prompt": "ジベレリンとパクリタキセルは、どちらもジテルペンである。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（B群 5）。C₂₀ のテルペノイドです。",
+      "sourcePage": "2022本試験 問7"
+    }
+  ]
+}
