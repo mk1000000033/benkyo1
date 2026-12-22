@@ -52,6 +52,12 @@ export const THEMES: Record<string, Theme[]> = {
     { id: "lipid", name: "脂質の消化吸収・代謝", emoji: "🚚", description: "リポタンパク質・ケトン体・コレステロール" },
     { id: "nutritive-value", name: "栄養価", emoji: "⚖️", description: "アミノ酸価・生物価・正味タンパク質利用率・NPC/N比" },
     { id: "food-component", name: "五大栄養素以外の成分", emoji: "🍅", description: "食物繊維・カロテノイド" },
+    { id: "dri", name: "食事摂取基準", emoji: "📊", description: "推奨量・目安量・耐容上限量などの指標と数値" },
+    { id: "intake-status", name: "栄養素摂取の現況", emoji: "🗾", description: "摂取量の移り変わり・肥満とやせ" },
+    { id: "food-law", name: "保健機能食品", emoji: "🏷️", description: "特別用途食品・トクホ・栄養機能食品・機能性表示食品" },
+    { id: "labeling", name: "食品表示", emoji: "📦", description: "栄養成分表示・アレルギー・遺伝子組換え" },
+    { id: "spoilage", name: "腐敗・褐変・油脂の変敗", emoji: "🍎", description: "腐敗アミン・水分活性・メイラード反応・自動酸化" },
+    { id: "lifestyle", name: "生活習慣病", emoji: "🏥", description: "がん・循環器疾患・糖尿病・特定健診・喫煙" },
   ],
   "basic-pharmacology": [
     { id: "receptor", name: "受容体と薬の結合", emoji: "🔑", description: "Kd・アゴニスト/アンタゴニスト・内活性・逆アゴニスト" },

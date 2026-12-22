@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 238" width="720" height="476" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="238" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<rect x="8" y="8" width="344" height="34" rx="11" fill="#f3f0f7"/><text x="180.0" y="29.68" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">🍽️ 食品</text>
+<text x="92" y="62" font-size="13" font-weight="900" fill="#2f9e7a" text-anchor="middle">保健機能食品</text>
+<text x="272" y="62" font-size="13" font-weight="900" fill="#8b6fd6" text-anchor="middle">特別用途食品</text>
+<rect x="6" y="70" width="236" height="160" rx="14" fill="none" stroke="#2f9e7a" stroke-width="2.5"/>
+<rect x="120" y="76" width="234" height="58" rx="14" fill="none" stroke="#8b6fd6" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="126" y="82" width="110" height="46" rx="11" fill="#e0558a"/><text x="181.0" y="102.0" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">トクホ</text><text x="181.0" y="119.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">国の許可</text>
+<rect x="246" y="82" width="102" height="46" rx="11" fill="#f3f0f7"/><text x="297.0" y="102.0" font-size="12.5" font-weight="900" fill="#3d3a50" text-anchor="middle">病者用など</text><text x="297.0" y="119.0" font-size="11" font-weight="700" fill="#3d3a50" text-anchor="middle">国の許可</text>
+<rect x="14" y="82" width="100" height="46" rx="11" fill="#5aa9e6"/><text x="64.0" y="102.0" font-size="12.5" font-weight="900" fill="#fff" text-anchor="middle">栄養機能食品</text><text x="64.0" y="119.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">届出いらない</text>
+<rect x="14" y="150" width="222" height="40" rx="11" fill="#f5b83d"/><text x="125.0" y="167.0" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">機能性表示食品</text><text x="125.0" y="184.0" font-size="10" font-weight="700" fill="#3d3a50" text-anchor="middle">消費者庁へ届出・国の審査なし</text>
+<text x="124" y="214" font-size="12" font-weight="900" fill="#e0558a" text-anchor="middle">トクホは両方の仲間！</text>
+</svg>

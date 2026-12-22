@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236" width="720" height="472" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="236" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<text x="180" y="18" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">摂取量と「不足・とりすぎ」のリスク</text>
+<path d="M34 36V170H350" stroke="#3d3a50" stroke-width="2" fill="none"/>
+<text x="8" y="32" font-size="10" font-weight="700" fill="#7a7392" text-anchor="start">リスク高</text>
+<text x="350" y="206" font-size="11" font-weight="700" fill="#7a7392" text-anchor="end">摂取量 →</text>
+<path d="M36 44C80 46 86 104 108 107S140 162 176 168" stroke="#e0558a" stroke-width="4" fill="none"/>
+<text x="66" y="150" font-size="13" font-weight="900" fill="#e0558a" text-anchor="middle">不足</text>
+<path d="M264 168C300 164 306 60 346 46" stroke="#8b6fd6" stroke-width="4" fill="none"/>
+<text x="332" y="132" font-size="13" font-weight="900" fill="#8b6fd6" text-anchor="middle">過剰</text>
+<path d="M108 107V174" stroke="#7a7392" stroke-width="2" stroke-dasharray="4 3"/><path d="M168 96V174" stroke="#7a7392" stroke-width="2" stroke-dasharray="4 3"/><path d="M210 122V174" stroke="#7a7392" stroke-width="2" stroke-dasharray="4 3"/><path d="M264 60V174" stroke="#7a7392" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="92" y="98" font-size="1" font-weight="900" fill="#3d3a50" text-anchor="middle"></text>
+<text x="74" y="196" font-size="10.5" font-weight="900" fill="#3d3a50" text-anchor="start">推定平均必要量</text>
+<text x="108" y="188" font-size="1" font-weight="900" fill="#3d3a50" text-anchor="middle"></text>
+<text x="168" y="78" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">推奨量</text>
+<text x="168" y="91" font-size="9" font-weight="700" fill="#7a7392" text-anchor="middle">ほとんどの人</text>
+<text x="214" y="116" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">目安量</text>
+<text x="254" y="52" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">耐容上限量</text>
+<text x="180" y="226" font-size="11" font-weight="700" fill="#7a7392" text-anchor="middle">目標量は「生活習慣病の予防」のための別の指標</text>
+</svg>

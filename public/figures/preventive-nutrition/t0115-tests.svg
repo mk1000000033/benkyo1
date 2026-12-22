@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 176" width="720" height="352" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="176" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<text x="180" y="18" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">油脂の変質と測定値の変化</text>
+<path d="M30 30V136H350M124 30V136M238 30V136" stroke="#d8d0e6" stroke-width="2" fill="none"/>
+<text x="77" y="154" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">開始</text>
+<text x="181" y="154" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">連鎖</text>
+<text x="294" y="154" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">停止</text>
+<path d="M32 132C120 130 150 60 214 44S290 100 348 122" stroke="#e0558a" stroke-width="4" fill="none"/>
+<text x="162" y="46" font-size="12" font-weight="900" fill="#e0558a" text-anchor="middle">過酸化物価</text>
+<path d="M32 134C140 134 210 128 262 90S320 48 348 44" stroke="#5aa9e6" stroke-width="4" fill="none"/>
+<text x="304" y="36" font-size="12" font-weight="900" fill="#5aa9e6" text-anchor="middle">カルボニル価</text>
+</svg>

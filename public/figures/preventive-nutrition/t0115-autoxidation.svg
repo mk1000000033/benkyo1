@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 264" width="720" height="528" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="264" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<rect x="60" y="8" width="240" height="38" rx="11" fill="#f3f0f7"/><text x="180.0" y="24.0" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">不飽和脂肪酸</text><text x="180.0" y="41.0" font-size="10" font-weight="700" fill="#3d3a50" text-anchor="middle">活性メチレン基をもつ</text>
+<path d="M180 46V72" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="188" y="64" font-size="11" font-weight="900" fill="#e0558a" text-anchor="start">水素（H）が引き抜かれる</text>
+<rect x="60" y="76" width="240" height="32" rx="11" fill="#f5b83d"/><text x="180.0" y="96.68" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">脂肪酸アルキルラジカル</text>
+<path d="M180 108V134" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="188" y="126" font-size="11" font-weight="900" fill="#5aa9e6" text-anchor="start">＋ 酸素 O₂</text>
+<rect x="60" y="138" width="240" height="38" rx="11" fill="#e0558a"/><text x="180.0" y="154.0" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">ペルオキシラジカル</text><text x="180.0" y="171.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">不安定</text>
+<path d="M180 176V206" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="188" y="196" font-size="11" font-weight="900" fill="#3d3a50" text-anchor="start">ほかの脂質から H を奪う</text>
+<rect x="60" y="210" width="240" height="40" rx="11" fill="#2f9e7a"/><text x="180.0" y="227.0" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">ヒドロペルオキシド</text><text x="180.0" y="244.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">過酸化物・比較的安定</text>
+<path d="M300 157H334V92H304" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="347" y="122" font-size="12" font-weight="900" fill="#8b6fd6" text-anchor="middle">連</text>
+<text x="347" y="138" font-size="12" font-weight="900" fill="#8b6fd6" text-anchor="middle">鎖</text>
+<text x="26" y="146" font-size="18" font-weight="900" fill="#3d3a50" text-anchor="middle">🛡️</text>
+<text x="28" y="166" font-size="10" font-weight="900" fill="#2f9e7a" text-anchor="middle">ビタミンE</text>
+<text x="28" y="179" font-size="10" font-weight="900" fill="#2f9e7a" text-anchor="middle">が止める</text>
+</svg>

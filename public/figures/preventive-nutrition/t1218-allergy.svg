@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 154" width="720" height="308" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="154" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<rect x="6" y="34" width="78" height="52" rx="11" fill="#f5b83d"/><text x="45.0" y="57.0" font-size="16" font-weight="900" fill="#3d3a50" text-anchor="middle">🥚</text><text x="45.0" y="74.0" font-size="10" font-weight="700" fill="#3d3a50" text-anchor="middle">アレルゲン</text>
+<path d="M84 60H96" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="100" y="34" width="70" height="52" rx="11" fill="#5aa9e6"/><text x="135.0" y="64.68" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">IgE抗体</text>
+<path d="M170 60H182" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="186" y="34" width="78" height="52" rx="11" fill="#8b6fd6"/><text x="225.0" y="57.0" font-size="12.5" font-weight="900" fill="#fff" text-anchor="middle">マスト細胞</text><text x="225.0" y="74.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">に結合</text>
+<path d="M264 60H276" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="280" y="34" width="74" height="52" rx="11" fill="#e0558a"/><text x="317.0" y="57.0" font-size="12" font-weight="900" fill="#fff" text-anchor="middle">ヒスタミン</text><text x="317.0" y="74.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">などを放出</text>
+<text x="180" y="20" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">食物アレルギーが起こるまで</text>
+<text x="180" y="112" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">→ 発疹・口唇の膨張・呼吸困難・血圧低下</text>
+<text x="180" y="136" font-size="13" font-weight="900" fill="#e0558a" text-anchor="middle">⚠️ 重度ではアナフィラキシーショック</text>
+</svg>
