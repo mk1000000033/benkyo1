@@ -89,6 +89,8 @@ export function SetListView({ subject, sets }: Props) {
             const key = g.name ?? OTHER;
             const isOpen = open.includes(key);
             const done = g.sets.filter((x) => (local?.[x.id]?.record?.attemptsCount ?? 0) > 0).length;
+            // フォルダに1つの「単元まとめ」（複数の年度で共通）
+            const unitNotes = [...new Map(g.sets.flatMap((x) => (x.unitNote ? [[x.unitNote.id, x.unitNote] as const] : []))).values()];
             const paused = g.sets.some((x) => local?.[x.id]?.progress?.version === x.version);
             return (
               <li key={key}>
@@ -114,6 +116,13 @@ export function SetListView({ subject, sets }: Props) {
                 </button>
                 {isOpen && (
                   <ul className={`mt-3 space-y-4 border-l-4 pl-3 ${c.ring}`}>
+                    {unitNotes.map((n) => (
+                      <li key={n.id}>
+                        <Link href={`/notes/${n.id}`} className="btn-pop pop-mint w-full">
+                          📖 {n.title}のまとめ
+                        </Link>
+                      </li>
+                    ))}
                     {g.sets.map((s) => (
                       <SetCard key={s.id} s={s} index={null} title={titleInGroup(s.title, s.group)} local={local} c={c} />
                     ))}
@@ -144,6 +153,8 @@ function SetCard({ s, index, title, local, c }: CardProps) {
   const resumable = progress && progress.version === s.version;
   const lastAt = lastCompletedAt(rec ?? null);
   const last = lastAt ? formatLastDate(lastAt) : null;
+  // 単元まとめはフォルダの上に1つだけ出すので、カードには出さない
+  const ownNote = s.hasNote && !(s.unitNote && s.group);
   return (
     <li className="card p-5">
       <div className="flex items-start gap-3">
@@ -190,8 +201,8 @@ function SetCard({ s, index, title, local, c }: CardProps) {
         </p>
       )}
 
-      <div className={`mt-4 grid gap-3 ${s.hasNote ? "grid-cols-2" : "grid-cols-1"}`}>
-        {s.hasNote && (
+      <div className={`mt-4 grid gap-3 ${ownNote ? "grid-cols-2" : "grid-cols-1"}`}>
+        {ownNote && (
           <Link href={`/notes/${s.id}`} className="btn-pop pop-mint">
             📖 まとめ
           </Link>

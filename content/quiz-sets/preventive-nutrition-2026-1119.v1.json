@@ -1,0 +1,664 @@
+{
+  "id": "preventive-nutrition-2026-1119",
+  "version": 1,
+  "subjectId": "preventive-nutrition",
+  "title": "2026年度 栄養価・五大栄養素以外の食品成分（11/19）",
+  "lectureDate": null,
+  "group": "小テスト8 栄養価・五大栄養素以外の食品成分",
+  "published": true,
+  "sourceMaterial": "予防栄養学 2026年度 11/19 小テスト（模範解答つき）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "fill",
+      "tags": [
+        "nutritive-value"
+      ],
+      "prompt": "被験食品／評点パターン（mg/gタンパク質）\nHis 18/15　Ile 24/30　Leu 54/60\nLys 40/45　Met+Cys 25/20　Phe+Tyr 42/40\nThr 40/25　Trp 12/10　Val 38/40\n\n第一制限アミノ酸は[[blank]]、アミノ酸価は[[blank]]である。",
+      "options": [
+        {
+          "id": "1a",
+          "text": "Val"
+        },
+        {
+          "id": "1b",
+          "text": "Ile"
+        },
+        {
+          "id": "1c",
+          "text": "Leu"
+        },
+        {
+          "id": "1d",
+          "text": "Lys"
+        },
+        {
+          "id": "2a",
+          "text": "89"
+        },
+        {
+          "id": "2b",
+          "text": "80"
+        },
+        {
+          "id": "2c",
+          "text": "90"
+        },
+        {
+          "id": "2d",
+          "text": "95"
+        }
+      ],
+      "answer": "1b|2b",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "Val"
+            },
+            {
+              "id": "1b",
+              "text": "Ile"
+            },
+            {
+              "id": "1c",
+              "text": "Leu"
+            },
+            {
+              "id": "1d",
+              "text": "Lys"
+            }
+          ],
+          "answer": "1b"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "89"
+            },
+            {
+              "id": "2b",
+              "text": "80"
+            },
+            {
+              "id": "2c",
+              "text": "90"
+            },
+            {
+              "id": "2d",
+              "text": "95"
+            }
+          ],
+          "answer": "2b"
+        }
+      ],
+      "explanation": "100未満は Ile 80、Lys 89、Leu 90、Val 95。\n==いちばん低い Ile（24÷30×100＝80）==がアミノ酸価。",
+      "sourcePage": "11/19 テスト I 問1"
+    },
+    {
+      "id": "q02",
+      "type": "fill",
+      "tags": [
+        "nutritive-value"
+      ],
+      "prompt": "被験食品の窒素 5 g、糞中窒素 2.2 g（無タンパク質食では0.6 g）、尿中窒素 0.6 g（無タンパク質食では0.1 g）のとき\n\n吸収窒素量 ＝ [[blank]] g\n保留窒素量 ＝ [[blank]] g\n生物価 ≒ [[blank]]",
+      "options": [
+        {
+          "id": "1a",
+          "text": "1.6"
+        },
+        {
+          "id": "1b",
+          "text": "2.8"
+        },
+        {
+          "id": "1c",
+          "text": "3.4"
+        },
+        {
+          "id": "1d",
+          "text": "4.4"
+        },
+        {
+          "id": "2a",
+          "text": "2.2"
+        },
+        {
+          "id": "2b",
+          "text": "2.8"
+        },
+        {
+          "id": "2c",
+          "text": "2.9"
+        },
+        {
+          "id": "2d",
+          "text": "3.3"
+        },
+        {
+          "id": "3a",
+          "text": "58"
+        },
+        {
+          "id": "3b",
+          "text": "68"
+        },
+        {
+          "id": "3c",
+          "text": "79"
+        },
+        {
+          "id": "3d",
+          "text": "85"
+        }
+      ],
+      "answer": "1c|2c|3d",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "1.6"
+            },
+            {
+              "id": "1b",
+              "text": "2.8"
+            },
+            {
+              "id": "1c",
+              "text": "3.4"
+            },
+            {
+              "id": "1d",
+              "text": "4.4"
+            }
+          ],
+          "answer": "1c"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "2.2"
+            },
+            {
+              "id": "2b",
+              "text": "2.8"
+            },
+            {
+              "id": "2c",
+              "text": "2.9"
+            },
+            {
+              "id": "2d",
+              "text": "3.3"
+            }
+          ],
+          "answer": "2c"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "58"
+            },
+            {
+              "id": "3b",
+              "text": "68"
+            },
+            {
+              "id": "3c",
+              "text": "79"
+            },
+            {
+              "id": "3d",
+              "text": "85"
+            }
+          ],
+          "answer": "3d"
+        }
+      ],
+      "explanation": "吸収＝5−(2.2−0.6)＝==3.4==\n保留＝3.4−(0.6−0.1)＝==2.9==\n生物価＝2.9÷3.4×100≒==85==",
+      "sourcePage": "11/19 テスト I 問2"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "tags": [
+        "nutritive-value"
+      ],
+      "prompt": "摂取窒素が 5 g、体内保留窒素が 2.9 g のとき、正味タンパク質利用率は？",
+      "options": [
+        {
+          "id": "a",
+          "text": "58"
+        },
+        {
+          "id": "b",
+          "text": "68"
+        },
+        {
+          "id": "c",
+          "text": "85"
+        },
+        {
+          "id": "d",
+          "text": "92"
+        }
+      ],
+      "answer": "a",
+      "explanation": "正味タンパク質利用率＝保留窒素÷**摂取窒素**×100＝2.9÷5×100＝==58==。\n生物価は分母が「吸収」、こちらは「摂取」。",
+      "sourcePage": "11/19 テスト I 問2"
+    },
+    {
+      "id": "q04",
+      "type": "truefalse",
+      "tags": [
+        "nutritive-value"
+      ],
+      "prompt": "NPC/N比とは、摂取食品に含まれる糖質と脂質のエネルギー量の比率を表す。",
+      "answer": false,
+      "explanation": "×。==非タンパク質カロリー（糖質＋脂質）÷ 窒素量==。糖質と脂質の比ではない。",
+      "sourcePage": "11/19 テスト I 問3-1"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "tags": [
+        "nutritive-value"
+      ],
+      "prompt": "NPC/N比の目安は、重度の火傷患者では[[blank]]、腎不全の患者では[[blank]]である。",
+      "options": [
+        {
+          "id": "1a",
+          "text": "50〜100"
+        },
+        {
+          "id": "1b",
+          "text": "150〜200"
+        },
+        {
+          "id": "1c",
+          "text": "100〜150"
+        },
+        {
+          "id": "1d",
+          "text": "300〜500"
+        },
+        {
+          "id": "2a",
+          "text": "300〜500"
+        },
+        {
+          "id": "2b",
+          "text": "50〜100"
+        },
+        {
+          "id": "2c",
+          "text": "150〜200"
+        },
+        {
+          "id": "2d",
+          "text": "100〜150"
+        }
+      ],
+      "answer": "1c|2a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "50〜100"
+            },
+            {
+              "id": "1b",
+              "text": "150〜200"
+            },
+            {
+              "id": "1c",
+              "text": "100〜150"
+            },
+            {
+              "id": "1d",
+              "text": "300〜500"
+            }
+          ],
+          "answer": "1c"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "300〜500"
+            },
+            {
+              "id": "2b",
+              "text": "50〜100"
+            },
+            {
+              "id": "2c",
+              "text": "150〜200"
+            },
+            {
+              "id": "2d",
+              "text": "100〜150"
+            }
+          ],
+          "answer": "2a"
+        }
+      ],
+      "explanation": "==火傷・手術後＝低め（タンパク質を多く）、腎不全＝高め（タンパク質をひかえる）==。",
+      "sourcePage": "11/19 テスト I 問3-2・3"
+    },
+    {
+      "id": "q06",
+      "type": "fill",
+      "tags": [
+        "nutritive-value"
+      ],
+      "prompt": "フィッシャー比とは、[[blank]]アミノ酸と[[blank]]アミノ酸の比を表す。",
+      "options": [
+        {
+          "id": "1a",
+          "text": "分岐鎖"
+        },
+        {
+          "id": "1b",
+          "text": "塩基性"
+        },
+        {
+          "id": "1c",
+          "text": "含硫"
+        },
+        {
+          "id": "1d",
+          "text": "酸性"
+        },
+        {
+          "id": "2a",
+          "text": "芳香族"
+        },
+        {
+          "id": "2b",
+          "text": "塩基性"
+        },
+        {
+          "id": "2c",
+          "text": "含硫"
+        },
+        {
+          "id": "2d",
+          "text": "酸性"
+        }
+      ],
+      "answer": "1a|2a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "分岐鎖"
+            },
+            {
+              "id": "1b",
+              "text": "塩基性"
+            },
+            {
+              "id": "1c",
+              "text": "含硫"
+            },
+            {
+              "id": "1d",
+              "text": "酸性"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "芳香族"
+            },
+            {
+              "id": "2b",
+              "text": "塩基性"
+            },
+            {
+              "id": "2c",
+              "text": "含硫"
+            },
+            {
+              "id": "2d",
+              "text": "酸性"
+            }
+          ],
+          "answer": "2a"
+        }
+      ],
+      "explanation": "==フィッシャー比＝BCAA ÷ AAA==（分岐鎖÷芳香族）。",
+      "sourcePage": "11/19 テスト I 問3-4"
+    },
+    {
+      "id": "q07",
+      "type": "truefalse",
+      "tags": [
+        "nutritive-value"
+      ],
+      "prompt": "肝不全の患者では、フィッシャー比は低下する。",
+      "answer": true,
+      "explanation": "○。芳香族アミノ酸は==肝臓==で代謝されるので、肝不全だとたまる。BCAAは筋肉で使われて減る → 比が下がる。",
+      "sourcePage": "11/19 テスト I 問3-5"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "tags": [
+        "food-component"
+      ],
+      "prompt": "食物繊維の生理作用は？",
+      "options": [
+        {
+          "id": "a",
+          "text": "整腸作用"
+        },
+        {
+          "id": "b",
+          "text": "血糖値の上昇促進"
+        },
+        {
+          "id": "c",
+          "text": "血液凝固の促進"
+        },
+        {
+          "id": "d",
+          "text": "骨形成の促進"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==整腸作用（便通改善）==。ほかに血中コレステロールや血糖値の上昇抑制、生活習慣病や肥満の予防。",
+      "sourcePage": "11/19 テスト II 問1"
+    },
+    {
+      "id": "q09",
+      "type": "fill",
+      "tags": [
+        "food-component"
+      ],
+      "prompt": "当てはまる食物繊維は？\n動物性多糖：[[blank]]\n合成多糖：[[blank]]\n非多糖：[[blank]]",
+      "options": [
+        {
+          "id": "1a",
+          "text": "寒天"
+        },
+        {
+          "id": "1b",
+          "text": "キチン"
+        },
+        {
+          "id": "1c",
+          "text": "アルギン酸"
+        },
+        {
+          "id": "1d",
+          "text": "セルロース"
+        },
+        {
+          "id": "1e",
+          "text": "ペクチン"
+        },
+        {
+          "id": "2a",
+          "text": "難消化性デキストリン"
+        },
+        {
+          "id": "2b",
+          "text": "寒天"
+        },
+        {
+          "id": "2c",
+          "text": "セルロース"
+        },
+        {
+          "id": "2d",
+          "text": "キチン"
+        },
+        {
+          "id": "2e",
+          "text": "ペクチン"
+        },
+        {
+          "id": "3a",
+          "text": "セルロース"
+        },
+        {
+          "id": "3b",
+          "text": "アルギン酸"
+        },
+        {
+          "id": "3c",
+          "text": "リグニン"
+        },
+        {
+          "id": "3d",
+          "text": "ペクチン"
+        },
+        {
+          "id": "3e",
+          "text": "キチン"
+        }
+      ],
+      "answer": "1b|2a|3c",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "寒天"
+            },
+            {
+              "id": "1b",
+              "text": "キチン"
+            },
+            {
+              "id": "1c",
+              "text": "アルギン酸"
+            },
+            {
+              "id": "1d",
+              "text": "セルロース"
+            },
+            {
+              "id": "1e",
+              "text": "ペクチン"
+            }
+          ],
+          "answer": "1b"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "難消化性デキストリン"
+            },
+            {
+              "id": "2b",
+              "text": "寒天"
+            },
+            {
+              "id": "2c",
+              "text": "セルロース"
+            },
+            {
+              "id": "2d",
+              "text": "キチン"
+            },
+            {
+              "id": "2e",
+              "text": "ペクチン"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "セルロース"
+            },
+            {
+              "id": "3b",
+              "text": "アルギン酸"
+            },
+            {
+              "id": "3c",
+              "text": "リグニン"
+            },
+            {
+              "id": "3d",
+              "text": "ペクチン"
+            },
+            {
+              "id": "3e",
+              "text": "キチン"
+            }
+          ],
+          "answer": "3c"
+        }
+      ],
+      "explanation": "==キチン（動物性）・難消化性デキストリン（合成）・リグニン（非多糖）==。ペクチン・セルロース・寒天・アルギン酸は植物や海藻の多糖。",
+      "sourcePage": "11/19 テスト II 問2"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "tags": [
+        "food-component"
+      ],
+      "prompt": "ポリフェノールに分類されるのは？",
+      "options": [
+        {
+          "id": "a",
+          "text": "アスタキサンチン"
+        },
+        {
+          "id": "b",
+          "text": "β-カロテン"
+        },
+        {
+          "id": "c",
+          "text": "アントシアニン"
+        },
+        {
+          "id": "d",
+          "text": "リコペン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==アントシアニン==🫐。ほかの3つは**カロテノイド**。",
+      "sourcePage": "11/19 テスト II 問3"
+    }
+  ]
+}

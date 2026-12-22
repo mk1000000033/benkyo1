@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="720" height="600" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="300" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<text x="8" y="18" font-size="13" font-weight="900" fill="#e0558a" text-anchor="start">単糖</text>
+<rect x="8" y="26" width="82" height="34" rx="11" fill="#5aa9e6"/><text x="49.0" y="47.32" font-size="12" font-weight="900" fill="#fff" text-anchor="middle">グルコース</text>
+<rect x="96" y="26" width="82" height="34" rx="11" fill="#e0558a"/><text x="137.0" y="47.14" font-size="11.5" font-weight="900" fill="#fff" text-anchor="middle">フルクトース</text>
+<rect x="184" y="26" width="82" height="34" rx="11" fill="#2f9e7a"/><text x="225.0" y="47.14" font-size="11.5" font-weight="900" fill="#fff" text-anchor="middle">ガラクトース</text>
+<rect x="272" y="26" width="82" height="34" rx="11" fill="#f3f0f7"/><text x="313.0" y="46.42" font-size="9.5" font-weight="900" fill="#3d3a50" text-anchor="middle">デオキシリボース</text>
+<text x="8" y="88" font-size="13" font-weight="900" fill="#e0558a" text-anchor="start">二糖</text>
+<rect x="8" y="96" width="168" height="38" rx="11" fill="#f3f0f7"/><text x="92.0" y="112.0" font-size="12.5" font-weight="900" fill="#3d3a50" text-anchor="middle">マルトース</text><text x="92.0" y="129.0" font-size="9.5" font-weight="700" fill="#3d3a50" text-anchor="middle">グルコース＋グルコース（α1-4）</text>
+<rect x="186" y="96" width="168" height="38" rx="11" fill="#f3f0f7"/><text x="270.0" y="112.0" font-size="12.5" font-weight="900" fill="#3d3a50" text-anchor="middle">スクロース</text><text x="270.0" y="129.0" font-size="9.5" font-weight="700" fill="#3d3a50" text-anchor="middle">グルコース＋フルクトース</text>
+<rect x="8" y="140" width="168" height="38" rx="11" fill="#f3f0f7"/><text x="92.0" y="156.0" font-size="12.5" font-weight="900" fill="#3d3a50" text-anchor="middle">ラクトース</text><text x="92.0" y="173.0" font-size="9.5" font-weight="700" fill="#3d3a50" text-anchor="middle">ガラクトース＋グルコース</text>
+<rect x="186" y="140" width="168" height="38" rx="11" fill="#f3f0f7"/><text x="270.0" y="156.0" font-size="12.5" font-weight="900" fill="#3d3a50" text-anchor="middle">トレハロース</text><text x="270.0" y="173.0" font-size="9.5" font-weight="700" fill="#3d3a50" text-anchor="middle">グルコース＋グルコース（α1-1）</text>
+<text x="8" y="206" font-size="13" font-weight="900" fill="#e0558a" text-anchor="start">多糖（どれもグルコースの集まり）</text>
+<rect x="8" y="214" width="110" height="76" rx="11" fill="#f5b83d"/><text x="63.0" y="249.0" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">グリコーゲン</text><text x="63.0" y="266.0" font-size="10" font-weight="700" fill="#3d3a50" text-anchor="middle">動物の貯蔵多糖</text>
+<rect x="126" y="214" width="228" height="76" rx="12" fill="none" stroke="#2f9e7a" stroke-width="2.5"/>
+<text x="240" y="232" font-size="11.5" font-weight="900" fill="#2f9e7a" text-anchor="middle">デンプン（植物の貯蔵多糖）</text>
+<rect x="134" y="240" width="100" height="42" rx="11" fill="#5aa9e6"/><text x="184.0" y="258.0" font-size="12.5" font-weight="900" fill="#fff" text-anchor="middle">アミロース</text><text x="184.0" y="275.0" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">直鎖・らせん</text>
+<rect x="240" y="240" width="106" height="42" rx="11" fill="#5aa9e6"/><text x="293.0" y="258.0" font-size="12" font-weight="900" fill="#fff" text-anchor="middle">アミロペクチン</text><text x="293.0" y="275.0" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">枝分かれ</text>
+</svg>

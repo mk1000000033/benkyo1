@@ -42,6 +42,7 @@ export const THEMES: Record<string, Theme[]> = {
     { id: "bmr", name: "基礎代謝", emoji: "😴", description: "基礎代謝量・基礎代謝基準値・安静時代謝量" },
     { id: "activity", name: "活動とエネルギー必要量", emoji: "🏃", description: "身体活動レベル・推定エネルギー必要量・METs・エクササイズ" },
     { id: "bmi", name: "BMI", emoji: "📏", description: "体格の基準値" },
+    { id: "carb-lipid", name: "糖質・脂質の種類", emoji: "🍬", description: "単糖・二糖・多糖・脂肪酸・コレステロール" },
     { id: "protein", name: "タンパク質・アミノ酸", emoji: "🍖", description: "必須アミノ酸・BCAA・ケト原性・栄養失調" },
     { id: "fat-vitamin", name: "脂溶性ビタミン", emoji: "🧈", description: "ビタミンA・D・E・K" },
     { id: "water-vitamin", name: "水溶性ビタミン", emoji: "💧", description: "ビタミンB群・C・欠乏症・補酵素" },

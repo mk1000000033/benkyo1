@@ -33,10 +33,14 @@ export interface NoteSection {
 /** content/notes/<セットID>.json の形式 */
 export interface NoteFile {
   setId: string;
+  /** 単元まとめのタイトル。書くと「フォルダに1つのまとめ」として、フォルダのいちばん上に表示される */
+  title?: string;
+  /** このまとめを一緒に使う、ほかの問題セットのID（別の年度など） */
+  sharedSetIds?: string[];
   /** ひとことで言うとこの回は何？ */
   lead: string;
-  /** この回でわかること */
-  goals: string[];
+  /** この回でわかること（単元まとめでは省略できる） */
+  goals?: string[];
   sections: NoteSection[];
   /** キーワード集 */
   keywords?: { term: string; desc: string }[];

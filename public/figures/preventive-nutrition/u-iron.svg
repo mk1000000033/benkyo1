@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 264" width="720" height="528" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="264" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<text x="66" y="18" font-size="12.5" font-weight="900" fill="#e0558a" text-anchor="middle">🍖 ヘム鉄</text>
+<text x="262" y="18" font-size="12.5" font-weight="900" fill="#2f9e7a" text-anchor="middle">🥬 非ヘム鉄（三価鉄）</text>
+<path d="M66 26V58" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<path d="M262 26V58" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="270" y="46" font-size="10.5" font-weight="900" fill="#2f9e7a" text-anchor="start">ビタミンCが還元</text>
+<rect x="8" y="60" width="344" height="46" rx="12" fill="#eaf7f2" stroke="#2f9e7a" stroke-width="2"/>
+<text x="180" y="88" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">小腸上皮細胞の中では 二価鉄（Fe²⁺）</text>
+<path d="M180 106V142" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="188" y="120" font-size="10.5" font-weight="900" fill="#8b6fd6" text-anchor="start">セルロプラスミン（銅）が酸化</text>
+<text x="188" y="134" font-size="9" font-weight="700" fill="#7a7392" text-anchor="start">※ヘファエスチンも同じはたらき</text>
+<rect x="50" y="146" width="260" height="40" rx="11" fill="#8b6fd6"/><text x="180.0" y="163.0" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">三価鉄 ＋ トランスフェリン</text><text x="180.0" y="180.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">血液中を運ばれる</text>
+<path d="M180 186V214" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="188" y="204" font-size="10.5" font-weight="900" fill="#7a7392" text-anchor="start">骨髄へ</text>
+<rect x="50" y="218" width="260" height="38" rx="11" fill="#e0558a"/><text x="180.0" y="241.86" font-size="13.5" font-weight="900" fill="#fff" text-anchor="middle">二価鉄 → ヘモグロビン</text>
+</svg>

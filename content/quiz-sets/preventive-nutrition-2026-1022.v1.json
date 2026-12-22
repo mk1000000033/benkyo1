@@ -1,0 +1,397 @@
+{
+  "id": "preventive-nutrition-2026-1022",
+  "version": 1,
+  "subjectId": "preventive-nutrition",
+  "title": "2026年度 水・マクロミネラル（10/22）",
+  "lectureDate": null,
+  "group": "小テスト4 水・マクロミネラル",
+  "published": true,
+  "sourceMaterial": "予防栄養学 2026年度 10/22 小テスト（模範解答つき）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "tags": [
+        "water"
+      ],
+      "prompt": "水の主な生理作用に当てはまらないのは？",
+      "options": [
+        {
+          "id": "a",
+          "text": "エネルギーの産生源になる"
+        },
+        {
+          "id": "b",
+          "text": "体温調節"
+        },
+        {
+          "id": "c",
+          "text": "栄養素・老廃物の運搬"
+        },
+        {
+          "id": "d",
+          "text": "酵素反応の場になる"
+        }
+      ],
+      "answer": "a",
+      "explanation": "水の作用は==運搬・酵素反応の場・体温調節==の3つ。水は0 kcal。",
+      "sourcePage": "10/22 テスト 問1"
+    },
+    {
+      "id": "q02",
+      "type": "truefalse",
+      "tags": [
+        "water"
+      ],
+      "prompt": "健康な成人の場合、1日の水分出納は0.5〜1.0 Lである。",
+      "answer": false,
+      "explanation": "×。約==2.0〜2.5 L==。入る量と出る量がつり合っている。",
+      "sourcePage": "10/22 テスト 問2-1"
+    },
+    {
+      "id": "q03",
+      "type": "truefalse",
+      "tags": [
+        "water"
+      ],
+      "prompt": "水分の減少が体重の20%を超えると、生命維持が困難になる。",
+      "answer": true,
+      "explanation": "○。20%を超えると==生命にかかわる==。",
+      "sourcePage": "10/22 テスト 問2-2"
+    },
+    {
+      "id": "q04",
+      "type": "truefalse",
+      "tags": [
+        "water"
+      ],
+      "prompt": "水分を過剰に摂取しても、利尿により排泄されるため過剰症は起こらない。",
+      "answer": false,
+      "explanation": "×。排泄が追いつかないと==水毒（水中毒）==になる。",
+      "sourcePage": "10/22 テスト 問2-3"
+    },
+    {
+      "id": "q05",
+      "type": "choice",
+      "tags": [
+        "macro-mineral"
+      ],
+      "prompt": "カルシウムの吸収を促進する、乳タンパク質由来の成分は？",
+      "options": [
+        {
+          "id": "a",
+          "text": "フィチン酸"
+        },
+        {
+          "id": "b",
+          "text": "ラクトース"
+        },
+        {
+          "id": "c",
+          "text": "カゼインホスホペプチド"
+        },
+        {
+          "id": "d",
+          "text": "ラクトトリペプチド"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==カゼインホスホペプチド（CPP）==。ラクトトリペプチドも乳由来だが、こちらは**血圧**の成分。",
+      "sourcePage": "10/22 テスト 問3"
+    },
+    {
+      "id": "q06",
+      "type": "fill",
+      "tags": [
+        "macro-mineral"
+      ],
+      "prompt": "リフィーディング症候群は、長期間[[blank]]にあった人に、急速かつ大量の[[blank]]を中心とした栄養補給を行うと発症する。",
+      "options": [
+        {
+          "id": "1a",
+          "text": "高血糖状態"
+        },
+        {
+          "id": "1b",
+          "text": "脱水状態"
+        },
+        {
+          "id": "1c",
+          "text": "低栄養状態"
+        },
+        {
+          "id": "1d",
+          "text": "高血圧状態"
+        },
+        {
+          "id": "2a",
+          "text": "水分"
+        },
+        {
+          "id": "2b",
+          "text": "ビタミン"
+        },
+        {
+          "id": "2c",
+          "text": "食物繊維"
+        },
+        {
+          "id": "2d",
+          "text": "糖質"
+        }
+      ],
+      "answer": "1c|2d",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "高血糖状態"
+            },
+            {
+              "id": "1b",
+              "text": "脱水状態"
+            },
+            {
+              "id": "1c",
+              "text": "低栄養状態"
+            },
+            {
+              "id": "1d",
+              "text": "高血圧状態"
+            }
+          ],
+          "answer": "1c"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "水分"
+            },
+            {
+              "id": "2b",
+              "text": "ビタミン"
+            },
+            {
+              "id": "2c",
+              "text": "食物繊維"
+            },
+            {
+              "id": "2d",
+              "text": "糖質"
+            }
+          ],
+          "answer": "2d"
+        }
+      ],
+      "explanation": "==長期間の低栄養（飢餓）＋急速・大量の糖質==。各2点。",
+      "sourcePage": "10/22 テスト 問4-1・2"
+    },
+    {
+      "id": "q07",
+      "type": "fill",
+      "tags": [
+        "macro-mineral"
+      ],
+      "prompt": "リフィーディング症候群では、[[blank]]の分泌が促進され、リン・カリウム・マグネシウムが細胞[[blank]]へ移動し、[[blank]]などが起こる。",
+      "options": [
+        {
+          "id": "1a",
+          "text": "インスリン"
+        },
+        {
+          "id": "1b",
+          "text": "グルカゴン"
+        },
+        {
+          "id": "1c",
+          "text": "カルシトニン"
+        },
+        {
+          "id": "1d",
+          "text": "アドレナリン"
+        },
+        {
+          "id": "2a",
+          "text": "外"
+        },
+        {
+          "id": "2b",
+          "text": "内"
+        },
+        {
+          "id": "2c",
+          "text": "間"
+        },
+        {
+          "id": "3a",
+          "text": "高リン血症"
+        },
+        {
+          "id": "3b",
+          "text": "高カリウム血症"
+        },
+        {
+          "id": "3c",
+          "text": "高カルシウム血症"
+        },
+        {
+          "id": "3d",
+          "text": "低リン血症"
+        }
+      ],
+      "answer": "1a|2b|3d",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "インスリン"
+            },
+            {
+              "id": "1b",
+              "text": "グルカゴン"
+            },
+            {
+              "id": "1c",
+              "text": "カルシトニン"
+            },
+            {
+              "id": "1d",
+              "text": "アドレナリン"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "外"
+            },
+            {
+              "id": "2b",
+              "text": "内"
+            },
+            {
+              "id": "2c",
+              "text": "間"
+            }
+          ],
+          "answer": "2b"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "高リン血症"
+            },
+            {
+              "id": "3b",
+              "text": "高カリウム血症"
+            },
+            {
+              "id": "3c",
+              "text": "高カルシウム血症"
+            },
+            {
+              "id": "3d",
+              "text": "低リン血症"
+            }
+          ],
+          "answer": "3d"
+        }
+      ],
+      "explanation": "==インスリン⬆️ → P・K・Mgが細胞内へ → 血液中の濃度が下がる（低リン血症）==。",
+      "sourcePage": "10/22 テスト 問4-3"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "tags": [
+        "macro-mineral"
+      ],
+      "prompt": "リフィーディング症候群の結果として生じる症状の組合せは？",
+      "options": [
+        {
+          "id": "a",
+          "text": "味覚障害・創傷治癒遅延"
+        },
+        {
+          "id": "b",
+          "text": "くる病・骨軟化症"
+        },
+        {
+          "id": "c",
+          "text": "心不全・不整脈・呼吸不全"
+        },
+        {
+          "id": "d",
+          "text": "夜盲症・皮膚の乾燥"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==心不全・不整脈・呼吸不全==。重症化すると多臓器不全にいたる。",
+      "sourcePage": "10/22 テスト 問4-3"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "tags": [
+        "macro-mineral"
+      ],
+      "prompt": "100 gあたりで、カリウムを最も多く含むのは？",
+      "options": [
+        {
+          "id": "a",
+          "text": "乾燥わかめ"
+        },
+        {
+          "id": "b",
+          "text": "小麦粉"
+        },
+        {
+          "id": "c",
+          "text": "梅干し"
+        },
+        {
+          "id": "d",
+          "text": "牛乳"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==乾燥わかめ==。海藻や野菜、いも、果物に多い。梅干しに多いのは**ナトリウム**。",
+      "sourcePage": "10/22 テスト 問6"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "tags": [
+        "macro-mineral"
+      ],
+      "prompt": "健康な成人がマグネシウムを過剰に経口摂取したときに起こりやすいのは？",
+      "options": [
+        {
+          "id": "a",
+          "text": "高血圧"
+        },
+        {
+          "id": "b",
+          "text": "下痢"
+        },
+        {
+          "id": "c",
+          "text": "くる病"
+        },
+        {
+          "id": "d",
+          "text": "便秘"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==下痢==。腸管に水を引き込むため。",
+      "sourcePage": "10/22 テスト 問7"
+    }
+  ]
+}

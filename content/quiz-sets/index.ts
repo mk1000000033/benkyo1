@@ -110,6 +110,16 @@ import natural_products_2021_final_q5_v1 from "./natural-products-2021-final-q5.
 import natural_products_2021_final_q6_v1 from "./natural-products-2021-final-q6.v1.json";
 import natural_products_2021_final_q7_v1 from "./natural-products-2021-final-q7.v1.json";
 import natural_products_2021_final_structure_v1 from "./natural-products-2021-final-structure.v1.json";
+import preventive_nutrition_2026_0924_v1 from "./preventive-nutrition-2026-0924.v1.json";
+import preventive_nutrition_2026_1001_v1 from "./preventive-nutrition-2026-1001.v1.json";
+import preventive_nutrition_2026_1008_v1 from "./preventive-nutrition-2026-1008.v1.json";
+import preventive_nutrition_2026_1022_v1 from "./preventive-nutrition-2026-1022.v1.json";
+import preventive_nutrition_2026_1029_v1 from "./preventive-nutrition-2026-1029.v1.json";
+import preventive_nutrition_2026_1105_v1 from "./preventive-nutrition-2026-1105.v1.json";
+import preventive_nutrition_2026_1112_v1 from "./preventive-nutrition-2026-1112.v1.json";
+import preventive_nutrition_2026_1119_v1 from "./preventive-nutrition-2026-1119.v1.json";
+import preventive_nutrition_2026_1126_v1 from "./preventive-nutrition-2026-1126.v1.json";
+import preventive_nutrition_2026_1203_v1 from "./preventive-nutrition-2026-1203.v1.json";
 
 export const QUIZ_SET_FILES: unknown[] = [
   natural_products_2024_q2_v1,
@@ -216,5 +226,15 @@ export const QUIZ_SET_FILES: unknown[] = [
   natural_products_2021_final_q6_v1,
   natural_products_2021_final_q7_v1,
   natural_products_2021_final_structure_v1,
+  preventive_nutrition_2026_0924_v1,
+  preventive_nutrition_2026_1001_v1,
+  preventive_nutrition_2026_1008_v1,
+  preventive_nutrition_2026_1022_v1,
+  preventive_nutrition_2026_1029_v1,
+  preventive_nutrition_2026_1105_v1,
+  preventive_nutrition_2026_1112_v1,
+  preventive_nutrition_2026_1119_v1,
+  preventive_nutrition_2026_1126_v1,
+  preventive_nutrition_2026_1203_v1,
   // ↑ ここに新しい問題セットを追加
 ];

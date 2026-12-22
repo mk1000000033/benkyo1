@@ -1,0 +1,166 @@
+{
+  "setId": "preventive-nutrition-2026-0924",
+  "title": "糖質・脂質",
+  "lead": "エネルギーになる栄養素のうち、糖質と脂質の種類を整理しよう 🍚🧈",
+  "sections": [
+    {
+      "emoji": "🍱",
+      "title": "五大栄養素",
+      "color": "pink",
+      "sourcePage": null,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "はたらき",
+            "栄養素"
+          ],
+          "rows": [
+            [
+              "🔥 エネルギーになる",
+              "糖質・脂質・タンパク質"
+            ],
+            [
+              "⚙️ 調子を整える",
+              "ビタミン・ミネラル"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "emoji": "🍬",
+      "title": "糖の種類",
+      "color": "sky",
+      "sourcePage": null,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/figures/preventive-nutrition/u-sugars.svg",
+          "alt": "単糖、二糖、多糖の一覧図",
+          "size": "large"
+        }
+      ]
+    },
+    {
+      "emoji": "👀",
+      "title": "単糖の構造",
+      "color": "yellow",
+      "sourcePage": null,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/structures/preventive-nutrition/2026-0924-q2.png",
+          "alt": "Aフルクトース、Bグルコース、Cガラクトース、Dデオキシリボースの構造式",
+          "size": "large"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "図",
+            "名前",
+            "目印"
+          ],
+          "rows": [
+            [
+              "A",
+              "フルクトース",
+              "5員環、CH₂OHが2つ"
+            ],
+            [
+              "B",
+              "グルコース",
+              "6員環、左のOHが下"
+            ],
+            [
+              "C",
+              "ガラクトース",
+              "6員環、左のOHが上"
+            ],
+            [
+              "D",
+              "デオキシリボース",
+              "5員環、2位にOHがない"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "emoji": "🧈",
+      "title": "脂肪酸",
+      "color": "purple",
+      "sourcePage": null,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**C16:0** ＝「炭素16個、二重結合0個」"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "記号",
+            "名前",
+            "系列"
+          ],
+          "rows": [
+            [
+              "C16:0",
+              "パルミチン酸",
+              "飽和"
+            ],
+            [
+              "C18:1",
+              "オレイン酸",
+              "n-9"
+            ],
+            [
+              "C18:2",
+              "リノール酸",
+              "n-6 ⭐必須"
+            ],
+            [
+              "C18:3",
+              "α-リノレン酸",
+              "n-3 ⭐必須"
+            ],
+            [
+              "C20:5",
+              "EPA",
+              "n-3"
+            ],
+            [
+              "C22:6",
+              "DHA",
+              "n-3"
+            ]
+          ]
+        },
+        {
+          "type": "points",
+          "items": [
+            "⭐ **必須脂肪酸**は体内で作れない。オレイン酸は作れる",
+            "🐟 EPA・DHAはイワシなどの青魚に多い"
+          ]
+        }
+      ]
+    },
+    {
+      "emoji": "🧱",
+      "title": "コレステロール",
+      "color": "mint",
+      "sourcePage": null,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/structures/preventive-nutrition/2026-0924-q9.png",
+          "alt": "コレステロールの構造式"
+        },
+        {
+          "type": "text",
+          "text": "4つの環がつながった**ステロイド骨格**＋OH。"
+        }
+      ]
+    }
+  ]
+}

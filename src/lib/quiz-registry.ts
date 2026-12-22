@@ -47,13 +47,23 @@ function loadNotes(): Map<string, NoteFile> {
     const errors = validateNote(raw, ids);
     if (errors.length) throw new Error(`まとめデータにエラーがあります:\n${errors.join("\n")}`);
     const note = raw as NoteFile;
-    if (map.has(note.setId)) throw new Error(`同じ問題セットのまとめが重複しています: ${note.setId}`);
-    map.set(note.setId, note);
+    for (const id of [note.setId, ...(note.sharedSetIds ?? [])]) {
+      if (map.has(id)) throw new Error(`同じ問題セットのまとめが重複しています: ${id}`);
+      map.set(id, note);
+    }
   }
   return map;
 }
 
 const NOTES = loadNotes();
+
+/** まとめを使う公開中の問題セット（まとめの最後のクイズへのリンク用） */
+export function setsOfNote(note: NoteFile): { id: string; title: string }[] {
+  return [note.setId, ...(note.sharedSetIds ?? [])]
+    .map((id) => getActiveSet(id))
+    .filter((s): s is QuizSetFile => !!s)
+    .map((s) => ({ id: s.id, title: s.title }));
+}
 
 /** 公開中の問題セットのまとめ（なければ undefined） */
 export function getNote(setId: string): NoteFile | undefined {
@@ -77,6 +87,7 @@ export function getActiveSet(id: string): QuizSetFile | undefined {
 }
 
 export function toSummary(set: QuizSetFile): QuizSetSummary {
+  const note = NOTES.get(set.id);
   return {
     id: set.id,
     version: set.version,
@@ -86,7 +97,8 @@ export function toSummary(set: QuizSetFile): QuizSetSummary {
     group: set.group?.trim() || null,
     questionCount: set.questions.length,
     isSample: !!set.isSample,
-    hasNote: NOTES.has(set.id),
+    hasNote: !!note,
+    unitNote: note?.title ? { id: note.setId, title: note.title } : null,
   };
 }
 

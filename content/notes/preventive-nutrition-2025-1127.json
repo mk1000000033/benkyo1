@@ -1,158 +1,145 @@
 {
   "setId": "preventive-nutrition-2025-1127",
-  "lead": "計算問題だけで15点分！式を書けば途中点がもらえる回 🧮🔥",
-  "goals": [
-    "🧮 5つの計算の式を覚えて使える",
-    "👦👧 基礎代謝量が最大になる年齢を言える",
-    "📏 目標BMIを答えられる"
+  "title": "エネルギー代謝",
+  "sharedSetIds": [
+    "preventive-nutrition-2026-1126"
   ],
+  "lead": "使う式は6つ。単位を見ながら覚えよう 🧮🔥",
   "sections": [
     {
-      "emoji": "🔥",
-      "title": "利用エネルギー",
+      "emoji": "🧮",
+      "title": "6つの式",
       "color": "pink",
-      "sourcePage": "11/27 テスト 問1",
+      "sourcePage": null,
       "blocks": [
         {
-          "type": "image",
-          "src": "/figures/preventive-nutrition/01-energy-flow.svg",
-          "alt": "摂取したエネルギーから糞便と尿に出る分を除いたものが利用エネルギーになる流れ図"
+          "type": "formula",
+          "formula": "① 利用エネルギー ＝ 糖質×4 ＋ 脂質×9 ＋ タンパク質×4",
+          "note": "アトウォーター係数。食塩・ビタミン・ミネラルは0",
+          "example": "糖質40・脂質5・タンパク質20 g → 285 kcal"
         },
         {
           "type": "formula",
-          "formula": "利用エネルギー ＝ 糖質×4 ＋ 脂質×9 ＋ タンパク質×4",
-          "note": "アトウォーター係数を使う",
-          "example": "40×4 ＋ 5×9 ＋ 20×4 ＝ 285 kcal"
+          "formula": "② 呼吸商 ＝ 出したCO₂ ÷ 使ったO₂",
+          "note": "糖質1.0・脂質0.7・タンパク質0.8",
+          "example": "脂質だけでO₂ 2 L → CO₂ 1.4 L"
         },
         {
-          "type": "caution",
-          "text": "**食塩・ビタミン・ミネラルは0 kcal**。数字が書いてあっても足さない！"
+          "type": "formula",
+          "formula": "③ 燃えたタンパク質 ＝ 尿中窒素 × 6.25",
+          "example": "1.2 g → 7.5 g"
+        },
+        {
+          "type": "formula",
+          "formula": "④ 基礎代謝量 ＝ 基礎代謝基準値 × 体重",
+          "example": "25×70＝1,750 kcal/日"
+        },
+        {
+          "type": "formula",
+          "formula": "⑤ 推定エネルギー必要量 ＝ 基礎代謝量 × 身体活動レベル",
+          "example": "1,750×2.00＝3,500 kcal/日"
+        },
+        {
+          "type": "formula",
+          "formula": "⑥ 運動の消費カロリー ＝ 1.05 × メッツ × 時間 × 体重",
+          "note": "時間の単位は「時」。90分＝1.5、20分＝1/3",
+          "example": "1.05×7.0×1.5×70＝772 kcal"
         }
       ]
     },
     {
-      "emoji": "🫁",
-      "title": "呼吸商とタンパク質燃焼量",
+      "emoji": "🏃",
+      "title": "身体活動レベル",
       "color": "sky",
-      "sourcePage": "11/27 テスト 問2・3",
-      "blocks": [
-        {
-          "type": "image",
-          "src": "/figures/preventive-nutrition/02-rq-scale.svg",
-          "alt": "呼吸商。脂質0.7、タンパク質0.8、糖質1.0"
-        },
-        {
-          "type": "formula",
-          "formula": "呼吸商 ＝ CO₂ ÷ O₂",
-          "example": "脂質だけ・O₂ 2 L → CO₂＝2×0.7＝1.4 L"
-        },
-        {
-          "type": "formula",
-          "formula": "タンパク質燃焼量 ＝ 尿中窒素量 × 6.25",
-          "example": "1.2×6.25＝7.5 g"
-        }
-      ]
-    },
-    {
-      "emoji": "🍽️",
-      "title": "食事誘発性熱産生",
-      "color": "yellow",
-      "sourcePage": "11/27 テスト 問4",
-      "blocks": [
-        {
-          "type": "image",
-          "src": "/figures/preventive-nutrition/05-dit.svg",
-          "alt": "食事誘発性熱産生はタンパク質が20〜40%で最も多い"
-        },
-        {
-          "type": "text",
-          "text": "最も多いのは==タンパク質==。"
-        }
-      ]
-    },
-    {
-      "emoji": "😴",
-      "title": "基礎代謝量が最大の年齢",
-      "color": "mint",
-      "sourcePage": "11/27 テスト 問5",
+      "sourcePage": null,
       "blocks": [
         {
           "type": "table",
           "headers": [
-            "性別",
-            "最大になる年齢"
+            "レベル",
+            "値"
           ],
           "rows": [
             [
-              "👦 男性",
-              "==15〜17歳=="
+              "低い",
+              "1.50"
             ],
             [
-              "👧 女性",
-              "==12〜14歳=="
+              "ふつう",
+              "1.75"
+            ],
+            [
+              "高い",
+              "2.00"
             ]
           ]
         }
       ]
     },
     {
-      "emoji": "🏃",
-      "title": "必要量と運動の計算",
-      "color": "purple",
-      "sourcePage": "11/27 テスト 問6・7",
+      "emoji": "🫁",
+      "title": "糖質と脂質が両方燃えたとき",
+      "color": "yellow",
+      "sourcePage": null,
       "blocks": [
         {
-          "type": "formula",
-          "formula": "推定エネルギー必要量 ＝ 基礎代謝基準値 × 体重 × 身体活動レベル",
-          "note": "「低い」＝1.50",
-          "example": "22×55×1.50＝1,815 kcal/日"
+          "type": "steps",
+          "items": [
+            "使ったO₂を、比で分ける（合計3 L、2:1 → 糖質2 L・脂質1 L）",
+            "それぞれに呼吸商をかける（2×1.0＝2.0、1×0.7＝0.7）",
+            "足す → CO₂ 2.7 L"
+          ]
+        }
+      ]
+    },
+    {
+      "emoji": "😴",
+      "title": "基礎代謝量と食事誘発性熱産生",
+      "color": "purple",
+      "sourcePage": null,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "項目",
+            "答え"
+          ],
+          "rows": [
+            [
+              "基礎代謝量が最大の年齢",
+              "男性15〜17歳・女性12〜14歳"
+            ],
+            [
+              "食事誘発性熱産生が最大",
+              "タンパク質"
+            ]
+          ]
         },
         {
-          "type": "formula",
-          "formula": "活動時の消費カロリー ＝ 1.05 × メッツ × 時間 × 体重",
-          "note": "時間の単位は「時」",
-          "example": "1.05×7.0×1.5×70＝772 kcal"
-        },
-        {
-          "type": "caution",
-          "text": "90分 → **1.5時間**に直す。**1.05**も忘れない！"
+          "type": "image",
+          "src": "/figures/preventive-nutrition/05-dit.svg",
+          "alt": "食事誘発性熱産生の割合。タンパク質が最も多い",
+          "size": "large"
         }
       ]
     },
     {
       "emoji": "📏",
       "title": "目標とするBMI",
-      "color": "pink",
-      "sourcePage": "11/27 テスト 問8",
+      "color": "mint",
+      "sourcePage": null,
       "blocks": [
         {
           "type": "image",
           "src": "/figures/preventive-nutrition/07-bmi-scale.svg",
-          "alt": "BMI 18.5未満がやせ、18.5以上25未満がふつう、25以上が肥満"
+          "alt": "BMIの区分",
+          "size": "large"
         },
         {
           "type": "text",
-          "text": "18〜49歳の目標は==18.5以上25未満==。"
+          "text": "18〜49歳は **18.5以上25未満**。"
         }
       ]
-    }
-  ],
-  "keywords": [
-    {
-      "term": "アトウォーター係数",
-      "desc": "糖質4・脂質9・タンパク質4 kcal/g"
-    },
-    {
-      "term": "窒素係数",
-      "desc": "6.25。尿中窒素量に掛ける"
-    },
-    {
-      "term": "身体活動レベル",
-      "desc": "「低い」は1.50"
-    },
-    {
-      "term": "メッツ",
-      "desc": "運動の強さ。安静時の何倍か"
     }
   ]
 }

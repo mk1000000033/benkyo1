@@ -92,6 +92,8 @@ export interface QuizSetSummary {
   isSample: boolean;
   /** まとめ（学習ノート）があるか */
   hasNote: boolean;
+  /** フォルダに1つの「単元まとめ」を使うとき、そのまとめのID（setId）とタイトル */
+  unitNote?: { id: string; title: string } | null;
 }
 
 export const BLANK_TOKEN = "[[blank]]";

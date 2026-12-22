@@ -12,7 +12,12 @@ export function validateNote(data: unknown, knownSetIds: string[]): string[] {
 
   if (!str(n.setId) || !knownSetIds.includes(n.setId)) errors.push(`${label}: setId が問題セットのIDと一致しません`);
   if (!str(n.lead)) errors.push(`${label}: lead（ひとこと説明）がありません`);
-  if (!strArr(n.goals)) errors.push(`${label}: goals（この回でわかること）を1つ以上書いてください`);
+  if (n.title !== undefined && !str(n.title)) errors.push(`${label}: title は空にできません`);
+  if (n.sharedSetIds !== undefined) {
+    if (!strArr(n.sharedSetIds)) errors.push(`${label}: sharedSetIds は問題セットIDの配列にしてください`);
+    else for (const id of n.sharedSetIds) if (!knownSetIds.includes(id)) errors.push(`${label}: sharedSetIds の "${id}" という問題セットがありません`);
+  }
+  if (!(n.goals === undefined && str(n.title)) && !strArr(n.goals)) errors.push(`${label}: goals（この回でわかること）を1つ以上書いてください`);
   if (n.keywords !== undefined) {
     if (!Array.isArray(n.keywords) || !n.keywords.every((k) => k && str(k.term) && str(k.desc))) {
       errors.push(`${label}: keywords は { term, desc } の配列にしてください`);

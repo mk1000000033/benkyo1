@@ -1,0 +1,485 @@
+{
+  "id": "preventive-nutrition-2026-1126",
+  "version": 1,
+  "subjectId": "preventive-nutrition",
+  "title": "2026年度 エネルギー代謝（11/26）",
+  "lectureDate": null,
+  "group": "小テスト9 エネルギー代謝",
+  "published": true,
+  "sourceMaterial": "予防栄養学 2026年度 11/26 小テスト（模範解答つき）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "tags": [
+        "energy"
+      ],
+      "prompt": "糖質 10 g、タンパク質 2 g、脂質 3 g を含む食品の利用エネルギーは？",
+      "options": [
+        {
+          "id": "a",
+          "text": "60 kcal"
+        },
+        {
+          "id": "b",
+          "text": "75 kcal"
+        },
+        {
+          "id": "c",
+          "text": "85 kcal"
+        },
+        {
+          "id": "d",
+          "text": "135 kcal"
+        }
+      ],
+      "answer": "b",
+      "explanation": "10×4＋2×4＋3×9＝40＋8＋27＝==75 kcal==。",
+      "sourcePage": "11/26 テスト 問1"
+    },
+    {
+      "id": "q02",
+      "type": "fill",
+      "tags": [
+        "rq"
+      ],
+      "prompt": "糖質と脂質だけが燃焼し、消費した酸素量の比が 2:1、合計 3 L だった。\n糖質から出たCO₂ ＝ [[blank]] L\n脂質から出たCO₂ ＝ [[blank]] L\n合計 ＝ [[blank]] L",
+      "options": [
+        {
+          "id": "1a",
+          "text": "1.0"
+        },
+        {
+          "id": "1b",
+          "text": "1.4"
+        },
+        {
+          "id": "1c",
+          "text": "2.0"
+        },
+        {
+          "id": "1d",
+          "text": "3.0"
+        },
+        {
+          "id": "2a",
+          "text": "0.7"
+        },
+        {
+          "id": "2b",
+          "text": "0.8"
+        },
+        {
+          "id": "2c",
+          "text": "1.0"
+        },
+        {
+          "id": "2d",
+          "text": "1.4"
+        },
+        {
+          "id": "3a",
+          "text": "2.1"
+        },
+        {
+          "id": "3b",
+          "text": "2.7"
+        },
+        {
+          "id": "3c",
+          "text": "3.0"
+        },
+        {
+          "id": "3d",
+          "text": "3.4"
+        }
+      ],
+      "answer": "1c|2a|3b",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "1.0"
+            },
+            {
+              "id": "1b",
+              "text": "1.4"
+            },
+            {
+              "id": "1c",
+              "text": "2.0"
+            },
+            {
+              "id": "1d",
+              "text": "3.0"
+            }
+          ],
+          "answer": "1c"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "0.7"
+            },
+            {
+              "id": "2b",
+              "text": "0.8"
+            },
+            {
+              "id": "2c",
+              "text": "1.0"
+            },
+            {
+              "id": "2d",
+              "text": "1.4"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "2.1"
+            },
+            {
+              "id": "3b",
+              "text": "2.7"
+            },
+            {
+              "id": "3c",
+              "text": "3.0"
+            },
+            {
+              "id": "3d",
+              "text": "3.4"
+            }
+          ],
+          "answer": "3b"
+        }
+      ],
+      "explanation": "酸素は糖質 2 L・脂質 1 L。\n糖質 2×1.0＝==2.0==、脂質 1×0.7＝==0.7==、合計==2.7 L==。",
+      "sourcePage": "11/26 テスト 問2"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "tags": [
+        "rq"
+      ],
+      "prompt": "酸素の消費量の比が糖質：脂質＝2:1のとき、全体の呼吸商は？",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.70"
+        },
+        {
+          "id": "b",
+          "text": "0.80"
+        },
+        {
+          "id": "c",
+          "text": "0.85"
+        },
+        {
+          "id": "d",
+          "text": "0.90"
+        }
+      ],
+      "answer": "d",
+      "explanation": "(1.0×2＋0.7×1)÷3＝==0.90==。これに酸素 3 L をかけても 2.7 L が出せる。",
+      "sourcePage": "11/26 テスト 問2"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "tags": [
+        "rq"
+      ],
+      "prompt": "尿中窒素量が 0.08 g のとき、燃焼したタンパク質の量は？",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.013 g"
+        },
+        {
+          "id": "b",
+          "text": "0.5 g"
+        },
+        {
+          "id": "c",
+          "text": "0.8 g"
+        },
+        {
+          "id": "d",
+          "text": "5.0 g"
+        }
+      ],
+      "answer": "b",
+      "explanation": "0.08×==6.25==＝==0.5 g==。",
+      "sourcePage": "11/26 テスト 問3"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "tags": [
+        "bmr"
+      ],
+      "prompt": "基礎代謝量（kcal/日）＝ [[blank]] × [[blank]]",
+      "options": [
+        {
+          "id": "1a",
+          "text": "呼吸商"
+        },
+        {
+          "id": "1b",
+          "text": "身体活動レベル"
+        },
+        {
+          "id": "1c",
+          "text": "メッツ"
+        },
+        {
+          "id": "1d",
+          "text": "基礎代謝基準値"
+        },
+        {
+          "id": "2a",
+          "text": "年齢"
+        },
+        {
+          "id": "2b",
+          "text": "BMI"
+        },
+        {
+          "id": "2c",
+          "text": "体重"
+        },
+        {
+          "id": "2d",
+          "text": "身長"
+        }
+      ],
+      "answer": "1d|2c",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "呼吸商"
+            },
+            {
+              "id": "1b",
+              "text": "身体活動レベル"
+            },
+            {
+              "id": "1c",
+              "text": "メッツ"
+            },
+            {
+              "id": "1d",
+              "text": "基礎代謝基準値"
+            }
+          ],
+          "answer": "1d"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "年齢"
+            },
+            {
+              "id": "2b",
+              "text": "BMI"
+            },
+            {
+              "id": "2c",
+              "text": "体重"
+            },
+            {
+              "id": "2d",
+              "text": "身長"
+            }
+          ],
+          "answer": "2c"
+        }
+      ],
+      "explanation": "==基礎代謝基準値（kcal/kg体重/日）×体重==。単位を見れば式がわかる。",
+      "sourcePage": "11/26 テスト 問4"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "tags": [
+        "bmr"
+      ],
+      "prompt": "体重 70 kg、基礎代謝基準値 25 kcal/kg体重/日の人の基礎代謝量は？",
+      "options": [
+        {
+          "id": "a",
+          "text": "280 kcal/日"
+        },
+        {
+          "id": "b",
+          "text": "1,750 kcal/日"
+        },
+        {
+          "id": "c",
+          "text": "2,625 kcal/日"
+        },
+        {
+          "id": "d",
+          "text": "3,500 kcal/日"
+        }
+      ],
+      "answer": "b",
+      "explanation": "70×25＝==1,750 kcal/日==。",
+      "sourcePage": "11/26 テスト 問4"
+    },
+    {
+      "id": "q07",
+      "type": "fill",
+      "tags": [
+        "activity"
+      ],
+      "prompt": "基礎代謝量 1,750 kcal/日の20歳男性。身体活動レベル「高い」は[[blank]]なので、推定エネルギー必要量は[[blank]] kcal/日である。",
+      "options": [
+        {
+          "id": "1a",
+          "text": "1.50"
+        },
+        {
+          "id": "1b",
+          "text": "1.75"
+        },
+        {
+          "id": "1c",
+          "text": "2.00"
+        },
+        {
+          "id": "2a",
+          "text": "2625"
+        },
+        {
+          "id": "2b",
+          "text": "3063"
+        },
+        {
+          "id": "2c",
+          "text": "3500"
+        }
+      ],
+      "answer": "1c|2c",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "1.50"
+            },
+            {
+              "id": "1b",
+              "text": "1.75"
+            },
+            {
+              "id": "1c",
+              "text": "2.00"
+            }
+          ],
+          "answer": "1c"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "2625"
+            },
+            {
+              "id": "2b",
+              "text": "3063"
+            },
+            {
+              "id": "2c",
+              "text": "3500"
+            }
+          ],
+          "answer": "2c"
+        }
+      ],
+      "explanation": "「高い」＝==2.00==。1,750×2.00＝==3,500 kcal/日==。\n低い1.50・ふつう1.75・高い2.00。",
+      "sourcePage": "11/26 テスト 問5"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "tags": [
+        "activity"
+      ],
+      "prompt": "運動の消費カロリーを「1.05 × メッツ × 時間 × 体重」で計算するとき、20分は何時間？",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 時間"
+        },
+        {
+          "id": "b",
+          "text": "1/2 時間"
+        },
+        {
+          "id": "c",
+          "text": "0.2 時間"
+        },
+        {
+          "id": "d",
+          "text": "1/3 時間"
+        }
+      ],
+      "answer": "d",
+      "explanation": "20÷60＝==1/3 時間==。0.2ではない！",
+      "sourcePage": "11/26 テスト 問6"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "tags": [
+        "activity"
+      ],
+      "prompt": "体重 55 kg の人が、バレーボール（3.0 METs）を20分間したときの消費カロリーに最も近いのは？",
+      "options": [
+        {
+          "id": "a",
+          "text": "34.7 kcal"
+        },
+        {
+          "id": "b",
+          "text": "57.8 kcal"
+        },
+        {
+          "id": "c",
+          "text": "173 kcal"
+        },
+        {
+          "id": "d",
+          "text": "3,465 kcal"
+        }
+      ],
+      "answer": "b",
+      "explanation": "1.05×3.0×(20/60)×55＝57.75 → ==57.8 kcal==。",
+      "sourcePage": "11/26 テスト 問6"
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "tags": [
+        "activity"
+      ],
+      "prompt": "メッツを使った消費カロリーの計算には、身長も必要である。",
+      "answer": false,
+      "explanation": "×。使うのは==メッツ・時間・体重==だけ。問題文の「身長160 cm」は使わない数字。",
+      "sourcePage": "11/26 テスト 問6"
+    }
+  ]
+}

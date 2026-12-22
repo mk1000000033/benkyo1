@@ -141,13 +141,14 @@ export function NoteView({
   note,
   title,
   subjectName,
-  setId,
+  quizzes,
   subjectId,
 }: {
   note: NoteFile;
   title: string;
   subjectName: string;
-  setId: string;
+  /** このまとめで解けるクイズ（年度ごと） */
+  quizzes: { id: string; title: string }[];
   subjectId: string;
 }): ReactNode {
   return (
@@ -166,6 +167,7 @@ export function NoteView({
         <p className="relative mt-2 text-xs font-bold text-ink-soft">⏱️ 約{readingMinutes(note)}分で読めます</p>
       </header>
 
+      {note.goals && note.goals.length > 0 && (
       <section className="card p-5">
         <h2 className="font-extrabold">🎯 この回でわかること</h2>
         <ul className="mt-2 space-y-1.5">
@@ -179,6 +181,7 @@ export function NoteView({
           ))}
         </ul>
       </section>
+      )}
 
       <nav aria-label="もくじ" className="flex flex-wrap gap-2">
         {note.sections.map((s, i) => {
@@ -233,9 +236,11 @@ export function NoteView({
           ✏️
         </p>
         <p className="mt-1 font-extrabold">読み終わったら、クイズで確認しよう！</p>
-        <Link href={`/quiz/${setId}`} className="btn-pop pop-pink mt-3 w-full text-lg">
-          ▶ クイズに挑戦
-        </Link>
+        {quizzes.map((q) => (
+          <Link key={q.id} href={`/quiz/${q.id}`} className="btn-pop pop-pink mt-3 w-full text-lg">
+            ▶ {quizzes.length > 1 ? `${/^\d{4}年度/.exec(q.title)?.[0] ?? q.title}のクイズ` : "クイズに挑戦"}
+          </Link>
+        ))}
       </section>
     </article>
   );
