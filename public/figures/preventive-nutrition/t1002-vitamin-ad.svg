@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" width="720" height="660" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="330" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<text x="90" y="20" font-size="14" font-weight="900" fill="#e0558a" text-anchor="middle">👁️ ビタミンA</text>
+<text x="270" y="20" font-size="14" font-weight="900" fill="#8b6fd6" text-anchor="middle">🦴 ビタミンD₃</text>
+<rect x="12" y="32" width="156" height="38" rx="11" fill="#f3f0f7"/><text x="90.0" y="56.04" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">レチノール</text>
+<path d="M90 70V98" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="98" y="89" font-size="11" font-weight="700" fill="#7a7392" text-anchor="start">酸化</text>
+<rect x="12" y="102" width="156" height="38" rx="11" fill="#f5b83d"/><text x="90.0" y="126.04" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">11-cis-レチナール</text>
+<text x="90" y="160" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">＋ オプシン</text>
+<text x="90" y="177" font-size="11" font-weight="700" fill="#7a7392" text-anchor="middle">（シッフ塩基）</text>
+<path d="M90 184V206" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="12" y="210" width="156" height="46" rx="11" fill="#e0558a"/><text x="90.0" y="230.0" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">ロドプシン</text><text x="90.0" y="247.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">光を感知する</text>
+<text x="90" y="280" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">→ 視覚を正常に保つ</text>
+<path d="M180 14V316" stroke="#e3dcf0" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="192" y="32" width="156" height="38" rx="11" fill="#f3f0f7"/><text x="270.0" y="55.14" font-size="11.5" font-weight="900" fill="#3d3a50" text-anchor="middle">7-デヒドロコレステロール</text>
+<path d="M270 70V98" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="278" y="89" font-size="11" font-weight="700" fill="#7a7392" text-anchor="start">☀️ 紫外線</text>
+<rect x="192" y="102" width="156" height="38" rx="11" fill="#f5b83d"/><text x="270.0" y="126.04" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">ビタミンD₃</text>
+<path d="M270 140V168" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="278" y="159" font-size="10.5" font-weight="700" fill="#7a7392" text-anchor="start">肝・腎で水酸化</text>
+<rect x="192" y="172" width="156" height="38" rx="11" fill="#8b6fd6"/><text x="270.0" y="196.04" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">活性型ビタミンD₃</text>
+<path d="M270 210V238" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="278" y="229" font-size="11" font-weight="700" fill="#7a7392" text-anchor="start">発現を誘導</text>
+<rect x="192" y="242" width="156" height="46" rx="11" fill="#2f9e7a"/><text x="270.0" y="262.0" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">オステオカルシン</text><text x="270.0" y="279.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">リン酸カルシウムと結合</text>
+<text x="270" y="308" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">→ 骨形成</text>
+</svg>

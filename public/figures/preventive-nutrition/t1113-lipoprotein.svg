@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 232" width="720" height="464" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="232" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<rect x="6" y="14" width="96" height="50" rx="11" fill="#f5b83d"/><text x="54.0" y="36.0" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">🍽️ 小腸</text><text x="54.0" y="53.0" font-size="11" font-weight="700" fill="#3d3a50" text-anchor="middle">食事の脂質</text>
+<rect x="6" y="130" width="96" height="60" rx="11" fill="#e0558a"/><text x="54.0" y="157.0" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">肝臓</text><text x="54.0" y="174.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">脂質を合成</text>
+<rect x="246" y="60" width="108" height="90" rx="11" fill="#2f9e7a"/><text x="300.0" y="102.0" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">末梢組織</text><text x="300.0" y="119.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">筋肉・脂肪など</text>
+<path d="M102 36C170 30 200 50 242 78" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="178" y="32" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">キロミクロン</text>
+<path d="M102 142C150 118 200 112 242 110" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="168" y="108" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">VLDL→IDL→LDL</text>
+<text x="186" y="140" font-size="10" font-weight="700" fill="#7a7392" text-anchor="middle">脂質を末梢へ届ける</text>
+<path d="M280 150C250 214 150 214 104 178" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="196" y="190" font-size="14" font-weight="900" fill="#8b6fd6" text-anchor="middle">HDL</text>
+<text x="196" y="222" font-size="10.5" font-weight="700" fill="#7a7392" text-anchor="middle">余ったコレステロールを回収</text>
+</svg>

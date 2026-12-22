@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 176" width="720" height="352" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="176" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<text x="180" y="20" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">💧 体重の約60%が水</text>
+<rect x="10" y="32" width="204" height="40" rx="10" fill="#5aa9e6"/>
+<text x="112" y="57" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">水 約60%</text>
+<rect x="218" y="32" width="132" height="40" rx="10" fill="#f3f0f7"/>
+<text x="284" y="57" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">その他</text>
+<path d="M10 74L10 98M214 74L350 98" stroke="#5aa9e6" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="10" y="100" width="225" height="44" rx="10" fill="#2f9e7a"/>
+<text x="122" y="127" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">細胞内液 約2/3</text>
+<rect x="239" y="100" width="111" height="44" rx="10" fill="#f5b83d"/>
+<text x="294" y="127" font-size="12.5" font-weight="900" fill="#3d3a50" text-anchor="middle">細胞外液 約1/3</text>
+<text x="294" y="162" font-size="11" font-weight="700" fill="#7a7392" text-anchor="middle">血漿・組織間液</text>
+</svg>

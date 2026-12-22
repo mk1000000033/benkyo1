@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 122" width="720" height="244" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="122" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<rect x="4" y="30" width="76" height="48" rx="11" fill="#f5b83d"/><text x="42.0" y="51.0" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">亜鉛</text><text x="42.0" y="68.0" font-size="11" font-weight="700" fill="#3d3a50" text-anchor="middle">とりすぎ</text>
+<path d="M80 54H94" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="98" y="30" width="76" height="48" rx="11" fill="#e0558a"/><text x="136.0" y="51.0" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">銅</text><text x="136.0" y="68.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">吸収障害</text>
+<path d="M174 54H188" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="192" y="30" width="76" height="48" rx="11" fill="#8b6fd6"/><text x="230.0" y="51.0" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">セルロ</text><text x="230.0" y="68.0" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">プラスミン⬇️</text>
+<path d="M268 54H282" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="286" y="30" width="70" height="48" rx="11" fill="#fff" stroke="#3d3a50" stroke-width="2"/><text x="321.0" y="51.0" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">貧血</text><text x="321.0" y="68.0" font-size="11" font-weight="700" fill="#3d3a50" text-anchor="middle">鉄不応性</text>
+<text x="180" y="104" font-size="11.5" font-weight="700" fill="#7a7392" text-anchor="middle">鉄が足りていても、鉄をうまく使えない貧血になる</text>
+<text x="180" y="18" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">亜鉛のとりすぎが貧血になるまで</text>
+</svg>

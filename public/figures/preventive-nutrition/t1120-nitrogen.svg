@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="720" height="428" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="214" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<rect x="6" y="20" width="104" height="46" rx="11" fill="#f5b83d"/><text x="58.0" y="40.0" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">摂取N</text><text x="58.0" y="57.0" font-size="11" font-weight="700" fill="#3d3a50" text-anchor="middle">23 g</text>
+<path d="M110 43H126" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="130" y="20" width="104" height="46" rx="11" fill="#5aa9e6"/><text x="182.0" y="40.0" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">吸収N</text><text x="182.0" y="57.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">20 g</text>
+<path d="M234 43H250" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="254" y="20" width="100" height="46" rx="11" fill="#2f9e7a"/><text x="304.0" y="40.0" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">体内保留N</text><text x="304.0" y="57.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">15 g</text>
+<path d="M58 66V92" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="6" y="96" width="104" height="46" rx="11" fill="#f3f0f7"/><text x="58.0" y="116.0" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">💩 糞便</text><text x="58.0" y="133.0" font-size="11" font-weight="700" fill="#3d3a50" text-anchor="middle">4−1＝3 g</text>
+<path d="M182 66V92" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="130" y="96" width="104" height="46" rx="11" fill="#f3f0f7"/><text x="182.0" y="116.0" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">🚽 尿</text><text x="182.0" y="133.0" font-size="11" font-weight="700" fill="#3d3a50" text-anchor="middle">7−2＝5 g</text>
+<text x="180" y="168" font-size="14" font-weight="900" fill="#e0558a" text-anchor="middle">生物価 ＝ 15 ÷ 20 × 100 ＝ 75</text>
+<text x="180" y="190" font-size="11" font-weight="700" fill="#7a7392" text-anchor="middle">引く数字は「無タンパク質食のとき」の分</text>
+</svg>

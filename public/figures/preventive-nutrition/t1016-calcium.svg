@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 262" width="720" height="524" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="262" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<rect x="110" y="6" width="140" height="34" rx="11" fill="#fff" stroke="#3d3a50" stroke-width="2"/><text x="180.0" y="28.04" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">🥛 食品のCa</text>
+<path d="M180 40V104" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="8" y="52" width="150" height="46" rx="11" fill="#2f9e7a"/><text x="83.0" y="80.04" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">⬆️ 吸収を促進</text>
+<rect x="202" y="52" width="150" height="46" rx="11" fill="#e0558a"/><text x="277.0" y="80.04" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">⬇️ 吸収を阻害</text>
+<text x="8" y="118" font-size="12" font-weight="700" fill="#3d3a50" text-anchor="start">・ビタミンD</text>
+<text x="8" y="135" font-size="10" font-weight="700" fill="#7a7392" text-anchor="start">　（Ca結合タンパク質）</text>
+<text x="8" y="153" font-size="11" font-weight="700" fill="#3d3a50" text-anchor="start">・カゼインホスホペプチド</text>
+<text x="8" y="169" font-size="10" font-weight="700" fill="#7a7392" text-anchor="start">　（牛乳）</text>
+<text x="206" y="118" font-size="11" font-weight="700" fill="#3d3a50" text-anchor="start">・シュウ酸（ほうれん草）</text>
+<text x="206" y="136" font-size="9.6" font-weight="700" fill="#3d3a50" text-anchor="start">・フィチン酸（豆・トウモロコシ）</text>
+<text x="206" y="154" font-size="11" font-weight="700" fill="#3d3a50" text-anchor="start">・リン酸</text>
+<text x="206" y="171" font-size="10" font-weight="700" fill="#7a7392" text-anchor="start">→ 不溶性の塩になる</text>
+<rect x="20" y="190" width="130" height="34" rx="11" fill="#f3f0f7"/><text x="85.0" y="211.68" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">血清Ca 低下 ⬇️</text>
+<path d="M150 207H172" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="176" y="190" width="72" height="34" rx="11" fill="#8b6fd6"/><text x="212.0" y="212.04" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">PTH</text>
+<path d="M248 207H268" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="272" y="190" width="80" height="34" rx="11" fill="#f3f0f7"/><text x="312.0" y="211.68" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">骨吸収</text>
+<path d="M312 224V248H90V230" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="200" y="243" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">血清Ca 上昇 ⬆️</text>
+</svg>

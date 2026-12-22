@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" width="720" height="300" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="150" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<text x="100" y="20" font-size="14" font-weight="900" fill="#e0558a" text-anchor="middle">クワシオルコル</text>
+<text x="262" y="20" font-size="14" font-weight="900" fill="#5aa9e6" text-anchor="middle">マラスムス</text>
+<text x="8" y="59" font-size="10.5" font-weight="900" fill="#3d3a50" text-anchor="start">🍖 タンパク質</text>
+<text x="8" y="105" font-size="10.5" font-weight="900" fill="#3d3a50" text-anchor="start">🔥 エネルギー</text>
+<rect x="86" y="36" width="120" height="36" rx="11" fill="#e0558a"/><text x="146.0" y="59.04" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">❌ 不足</text>
+<rect x="218" y="36" width="130" height="36" rx="11" fill="#e0558a"/><text x="283.0" y="59.04" font-size="14" font-weight="900" fill="#fff" text-anchor="middle">❌ 不足</text>
+<rect x="86" y="82" width="120" height="36" rx="11" fill="#f3f0f7"/><text x="146.0" y="104.32" font-size="12" font-weight="900" fill="#3d3a50" text-anchor="middle">主な原因でない</text>
+<rect x="218" y="82" width="130" height="36" rx="11" fill="#e0558a"/><text x="283.0" y="104.5" font-size="12.5" font-weight="900" fill="#fff" text-anchor="middle">❌ 慢性的に不足</text>
+<text x="180" y="140" font-size="12" font-weight="700" fill="#7a7392" text-anchor="middle">マラスムスは「両方」足りない</text>
+</svg>

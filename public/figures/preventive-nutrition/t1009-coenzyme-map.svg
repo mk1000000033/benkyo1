@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 318" width="720" height="636" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',sans-serif">
+<rect width="360" height="318" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7392"/></marker></defs>
+<rect x="90" y="8" width="180" height="36" rx="11" fill="#f5b83d"/><text x="180.0" y="31.04" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">ピルビン酸</text>
+<path d="M130 44V92" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="122" y="64" font-size="15" font-weight="900" fill="#e0558a" text-anchor="end">B₁</text>
+<text x="122" y="80" font-size="9.5" font-weight="700" fill="#7a7392" text-anchor="end">ピルビン酸DH</text>
+<path d="M245 44V150" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="253" y="80" font-size="14" font-weight="900" fill="#8b6fd6" text-anchor="start">ビオチン</text>
+<text x="253" y="95" font-size="9" font-weight="700" fill="#7a7392" text-anchor="start">ピルビン酸</text>
+<text x="253" y="107" font-size="9" font-weight="700" fill="#7a7392" text-anchor="start">カルボキシラーゼ</text>
+<rect x="40" y="96" width="170" height="34" rx="11" fill="#f3f0f7"/><text x="125.0" y="118.04" font-size="14" font-weight="900" fill="#3d3a50" text-anchor="middle">アセチルCoA</text>
+<path d="M130 130V166" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="8" y="154" width="344" height="156" rx="16" fill="none" stroke="#2f9e7a" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="196" y="154" width="110" height="34" rx="11" fill="#f3f0f7"/>
+<text x="251" y="176" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">オキサロ酢酸</text>
+<rect x="50" y="170" width="130" height="30" rx="11" fill="#f3f0f7"/><text x="115.0" y="189.68" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">クエン酸</text>
+<path d="M196 178H183" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/><path d="M115 200V222" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="20" y="226" width="150" height="30" rx="11" fill="#f3f0f7"/><text x="95.0" y="245.68" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">α-ケトグルタル酸</text>
+<path d="M95 256V274" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="104" y="270" font-size="13" font-weight="900" fill="#e0558a" text-anchor="start">B₁</text>
+<rect x="20" y="276" width="150" height="28" rx="11" fill="#f3f0f7"/><text x="95.0" y="294.68" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">スクシニルCoA</text>
+<path d="M170 290H210" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="212" y="276" width="130" height="28" rx="11" fill="#f3f0f7"/><text x="277.0" y="294.68" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">コハク酸</text>
+<path d="M277 276V252" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="286" y="268" font-size="13" font-weight="900" fill="#5aa9e6" text-anchor="start">B₂</text>
+<rect x="212" y="222" width="130" height="28" rx="11" fill="#f3f0f7"/><text x="277.0" y="240.68" font-size="13" font-weight="900" fill="#3d3a50" text-anchor="middle">フマル酸</text>
+<path d="M277 222V192" stroke="#7a7392" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="190" y="216" font-size="11" font-weight="900" fill="#2f9e7a" text-anchor="middle">TCA回路</text>
+</svg>
