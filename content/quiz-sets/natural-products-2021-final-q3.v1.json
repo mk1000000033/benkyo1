@@ -1,0 +1,283 @@
+{
+  "id": "natural-products-2021-final-q3",
+  "version": 1,
+  "subjectId": "natural-products",
+  "title": "2021年度 本試験 問3 プラバスタチンと麦角アルカロイド",
+  "lectureDate": null,
+  "group": "2021年度 本試験",
+  "published": true,
+  "sourceMaterial": "2021年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "カビ Penicillium citrinum の中間体を原料に、放線菌で 6 位をヒドロキシル化して生産される医薬品（化合物 I）はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "プラバスタチンナトリウム"
+        },
+        {
+          "id": "b",
+          "text": "ロバスタチン"
+        },
+        {
+          "id": "c",
+          "text": "シンバスタチン"
+        },
+        {
+          "id": "d",
+          "text": "アトルバスタチン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "化合物 I は ==プラバスタチンナトリウム== です（問3【1】(ア)）。",
+      "sourcePage": "2021本試験 問3"
+    },
+    {
+      "id": "q02",
+      "type": "fill",
+      "prompt": "プラバスタチンの薬効用途は [[blank]] である。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "免疫抑制薬"
+        },
+        {
+          "id": "b",
+          "text": "脂質異常症治療薬（高脂血症治療薬）"
+        },
+        {
+          "id": "c",
+          "text": "片頭痛治療薬"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==脂質異常症治療薬（高脂血症治療薬）== です（問3【1】(イ)）。",
+      "sourcePage": "2021本試験 問3"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "prompt": "プラバスタチンの作用機序はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "α-グルコシダーゼを阻害"
+        },
+        {
+          "id": "b",
+          "text": "Na⁺ チャネルを遮断"
+        },
+        {
+          "id": "c",
+          "text": "コレステロールの生合成に関わる HMG-CoA 還元酵素を阻害"
+        },
+        {
+          "id": "d",
+          "text": "DNA トポイソメラーゼ I を阻害"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==HMG-CoA 還元酵素の阻害== です（問3【1】(ウ)）。",
+      "sourcePage": "2021本試験 問3"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "プラバスタチンの元となった化合物の生合成経路はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "メバロン酸経路"
+        },
+        {
+          "id": "b",
+          "text": "酢酸–マロン酸経路"
+        },
+        {
+          "id": "c",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "d",
+          "text": "アミノ酸経路"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==酢酸–マロン酸経路== です（問3【1】(エ)）。",
+      "sourcePage": "2021本試験 問3"
+    },
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "プラバスタチンの 6 位の不斉炭素の絶対立体配置は R である。",
+      "tags": [
+        "stereo"
+      ],
+      "answer": false,
+      "explanation": "×。==S== です（問3【1】(オ)）。",
+      "sourcePage": "2021本試験 問3"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "問3【1】本文に出てくるスタチンのうち、全く構造が異なる合成薬はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ロバスタチン"
+        },
+        {
+          "id": "b",
+          "text": "シンバスタチン"
+        },
+        {
+          "id": "c",
+          "text": "プラバスタチン"
+        },
+        {
+          "id": "d",
+          "text": "アトルバスタチン"
+        }
+      ],
+      "answer": "d",
+      "explanation": "==アトルバスタチン== は合成薬です。ロバスタチンは Aspergillus terreus が生産、シンバスタチンはロバスタチンの構造改変です。",
+      "sourcePage": "2021本試験 問3"
+    },
+    {
+      "id": "q07",
+      "type": "fill",
+      "prompt": "リゼルグ酸の生合成の元となるアミノ酸は [[blank]] である。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "チロシン"
+        },
+        {
+          "id": "b",
+          "text": "トリプトファン"
+        },
+        {
+          "id": "c",
+          "text": "オルニチン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==トリプトファン== です（問3【2】(ア)）。",
+      "sourcePage": "2021本試験 問3"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "リゼルグ酸に D-Ala・D-Phe・D-Pro からなる環状トリペプチドが結合した化合物 I と、その用途の組み合わせはどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "エルゴメトリン ― 片頭痛薬"
+        },
+        {
+          "id": "b",
+          "text": "エルゴタミン ― 片頭痛薬"
+        },
+        {
+          "id": "c",
+          "text": "エルゴタミン ― 子宮収縮薬"
+        },
+        {
+          "id": "d",
+          "text": "LSD ― 片頭痛薬"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==エルゴタミン（片頭痛薬）== です（問3【2】(イ)(ウ)）。",
+      "sourcePage": "2021本試験 問3"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "prompt": "リゼルグ酸に (2S)-aminopropan-1-ol が結合した化合物 II と、その用途の組み合わせはどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "エルゴメトリン ― 子宮収縮薬"
+        },
+        {
+          "id": "b",
+          "text": "エルゴタミン ― 子宮収縮薬"
+        },
+        {
+          "id": "c",
+          "text": "エルゴメトリン ― 片頭痛薬"
+        },
+        {
+          "id": "d",
+          "text": "LSD ― 子宮収縮薬"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==エルゴメトリン（子宮収縮薬）== です（問3【2】(エ)(オ)）。",
+      "sourcePage": "2021本試験 問3"
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "prompt": "リゼルグ酸に人為的にジエチルアミンを結合させた化合物 III の略称は [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "THC"
+        },
+        {
+          "id": "b",
+          "text": "LSD"
+        },
+        {
+          "id": "c",
+          "text": "DHA"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==LSD== です（問3【2】(カ)）。",
+      "sourcePage": "2021本試験 問3"
+    },
+    {
+      "id": "q11",
+      "type": "truefalse",
+      "prompt": "麦角アルカロイドは、リゼルグ酸のカルボキシ基が各種アミン類とアミド結合している。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問3【2】本文）。2025年度にも同じ文で出題されています。",
+      "sourcePage": "2021本試験 問3"
+    }
+  ]
+}

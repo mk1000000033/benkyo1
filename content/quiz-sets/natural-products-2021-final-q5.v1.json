@@ -1,0 +1,240 @@
+{
+  "id": "natural-products-2021-final-q5",
+  "version": 1,
+  "subjectId": "natural-products",
+  "title": "2021年度 本試験 問5 アントラサイクリン・テオフィリン・ノスカピン ほか",
+  "lectureDate": null,
+  "group": "2021年度 本試験",
+  "published": true,
+  "sourceMaterial": "2021年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "ドキソルビシンなどの抗悪性腫瘍薬として用いられる抗生物質の化合物群 [A] はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "テトラサイクリン"
+        },
+        {
+          "id": "b",
+          "text": "アミノグリコシド"
+        },
+        {
+          "id": "c",
+          "text": "アントラサイクリン"
+        },
+        {
+          "id": "d",
+          "text": "マクロライド"
+        }
+      ],
+      "answer": "c",
+      "explanation": "[A] は ==アントラサイクリン== 系です。",
+      "sourcePage": "2021本試験 問5"
+    },
+    {
+      "id": "q02",
+      "type": "truefalse",
+      "prompt": "ミノサイクリンなどのテトラサイクリン系抗生物質は、経口広域抗菌薬として用いられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問5 1)）。",
+      "sourcePage": "2021本試験 問5"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "prompt": "お茶に含まれ、筋弛緩作用が強いキサンチン類 [B] はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "テオフィリン"
+        },
+        {
+          "id": "b",
+          "text": "カフェイン"
+        },
+        {
+          "id": "c",
+          "text": "テオブロミン"
+        },
+        {
+          "id": "d",
+          "text": "ベルベリン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[B] は ==テオフィリン== です。",
+      "sourcePage": "2021本試験 問5"
+    },
+    {
+      "id": "q04",
+      "type": "fill",
+      "prompt": "ケシの未熟な蒴果（さくか）の乾燥乳液である生薬 [C] は [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "阿片"
+        },
+        {
+          "id": "b",
+          "text": "大黄"
+        },
+        {
+          "id": "c",
+          "text": "附子"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[C] は ==阿片（アヘン）== です。",
+      "sourcePage": "2021本試験 問5"
+    },
+    {
+      "id": "q05",
+      "type": "choice",
+      "prompt": "阿片に含まれ、フタリドイソキノリンアルカロイドに分類され、中枢性非麻薬性の鎮咳薬として用いられる化合物 [D] はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "モルヒネ"
+        },
+        {
+          "id": "b",
+          "text": "エメチン"
+        },
+        {
+          "id": "c",
+          "text": "ノスカピン"
+        },
+        {
+          "id": "d",
+          "text": "ベルベリン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "[D] は ==ノスカピン== です。",
+      "sourcePage": "2021本試験 問5"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "Aspergillus flavus などが生産するマイコトキシンで、汚染されたピーナッツやピスタチオの摂取で肝癌の危険性がある [E] はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "テトロドトキシン"
+        },
+        {
+          "id": "b",
+          "text": "アフラトキシン"
+        },
+        {
+          "id": "c",
+          "text": "ジクマロール"
+        },
+        {
+          "id": "d",
+          "text": "ソラニン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "[E] は ==アフラトキシン== 類です。",
+      "sourcePage": "2021本試験 問5"
+    },
+    {
+      "id": "q07",
+      "type": "fill",
+      "prompt": "オウバク（ミカン科）やオウレン（キンポウゲ科）に含まれ、殺菌性止瀉作用がある化合物 [F] は [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ベルベリン"
+        },
+        {
+          "id": "b",
+          "text": "ノスカピン"
+        },
+        {
+          "id": "c",
+          "text": "センノシド"
+        }
+      ],
+      "answer": "a",
+      "explanation": "[F] は ==ベルベリン== です。",
+      "sourcePage": "2021本試験 問5"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "キサンチン類とその強い作用の組み合わせとして正しいものはどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "カフェイン（コーヒー） ― 筋弛緩"
+        },
+        {
+          "id": "b",
+          "text": "テオフィリン（お茶） ― 中枢神経興奮"
+        },
+        {
+          "id": "c",
+          "text": "テオブロミン（ココア） ― 筋弛緩"
+        },
+        {
+          "id": "d",
+          "text": "テオブロミン（ココア） ― 利尿"
+        }
+      ],
+      "answer": "d",
+      "explanation": "==カフェイン＝中枢神経興奮==、==テオフィリン＝筋弛緩==、==テオブロミン＝利尿== です。",
+      "sourcePage": "2021本試験 問5"
+    },
+    {
+      "id": "q09",
+      "type": "truefalse",
+      "prompt": "ノスカピンは麻薬性の鎮痛薬として用いられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": false,
+      "explanation": "×。==中枢性非麻薬性の鎮咳薬== です。",
+      "sourcePage": "2021本試験 問5"
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "prompt": "アフラトキシンは、カビが生産するマイコトキシンである。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です（問5 4)）。",
+      "sourcePage": "2021本試験 問5"
+    }
+  ]
+}

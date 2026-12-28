@@ -97,6 +97,13 @@ import preventive_nutrition_2025_1218 from "./preventive-nutrition-2025-1218.jso
 import preventive_nutrition_2025_0108 from "./preventive-nutrition-2025-0108.json";
 import preventive_nutrition_2025_0115 from "./preventive-nutrition-2025-0115.json";
 import preventive_nutrition_2025_0122 from "./preventive-nutrition-2025-0122.json";
+import natural_products_2021_final_q2 from "./natural-products-2021-final-q2.json";
+import natural_products_2021_final_q3 from "./natural-products-2021-final-q3.json";
+import natural_products_2021_final_q4 from "./natural-products-2021-final-q4.json";
+import natural_products_2021_final_q5 from "./natural-products-2021-final-q5.json";
+import natural_products_2021_final_q6 from "./natural-products-2021-final-q6.json";
+import natural_products_2021_final_q7 from "./natural-products-2021-final-q7.json";
+import natural_products_2021_final_structure from "./natural-products-2021-final-structure.json";
 export const NOTE_FILES: unknown[] = [
   natural_products_2024_q2,
   natural_products_2024_q3,
@@ -190,5 +197,12 @@ export const NOTE_FILES: unknown[] = [
   preventive_nutrition_2025_0108,
   preventive_nutrition_2025_0115,
   preventive_nutrition_2025_0122,
+  natural_products_2021_final_q2,
+  natural_products_2021_final_q3,
+  natural_products_2021_final_q4,
+  natural_products_2021_final_q5,
+  natural_products_2021_final_q6,
+  natural_products_2021_final_q7,
+  natural_products_2021_final_structure,
   // ↑ ここに新しいまとめを追加
 ];
