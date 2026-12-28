@@ -17,6 +17,10 @@ const NO_PATH = "未確定・なし";
 /** 経路ごとの色（短い表示名つき） */
 function pathStyle(path: string): { short: string; cls: string } {
   if (!path) return { short: "—", cls: "bg-gray-100 text-ink-soft" };
+  if (path.includes("プソイドアルカロイド")) return { short: path.startsWith("イソプレノイド") ? "プソイド（イソプレノイド由来）" : "プソイド（フェニルアラニン由来）", cls: "bg-candy-pink-soft text-candy-pink-deep" };
+  if (path.startsWith("アミノ酸経路（トリプトファン由来＋")) return { short: "トリプトファン＋イソプレノイド", cls: "bg-candy-pink-soft text-candy-pink-deep" };
+  if (path.startsWith("アミノ酸経路（チロシン由来＋")) return { short: "チロシン＋イソプレノイド", cls: "bg-candy-pink-soft text-candy-pink-deep" };
+  if (path.startsWith("アミノ酸経路")) return { short: "アミノ酸（" + path.replace(/^アミノ酸経路（/, "").replace(/由来）$/, "") + "）", cls: "bg-candy-pink-soft text-candy-pink-deep" };
   if (path.startsWith("イソプレノイド経路＋")) return { short: "イソプレノイド＋酢酸－マロン酸", cls: "bg-candy-purple-soft text-candy-purple-deep" };
   if (path.startsWith("イソプレノイド")) return { short: "イソプレノイド", cls: "bg-candy-purple-soft text-candy-purple-deep" };
   if (path.startsWith("シキミ酸経路＋")) return { short: "シキミ酸＋酢酸－マロン酸", cls: "bg-candy-yellow-soft text-candy-yellow-deep" };
@@ -83,7 +87,7 @@ export function CompoundTable({ subject, file }: { subject: { id: string; name: 
         ◀ {subject.name}
       </Link>
       <header className="card p-5">
-        <h1 className="text-2xl font-extrabold">🧾 化合物いちらん</h1>
+        <h1 className="text-2xl font-extrabold">🧾 {file.title ?? "化合物いちらん"}</h1>
         <p className="mt-1 text-sm text-ink-soft">
           試験に出た化合物を、化合物群・生合成経路・何の薬かで一覧にしました。行をタップすると、構造式（🧪 マークのもの）と「分類の見分け方」が開きます。
         </p>

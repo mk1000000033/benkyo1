@@ -27,6 +27,8 @@ export interface Compound {
 
 export interface CompoundFile {
   subjectId: string;
+  /** 見出し（なければ「化合物いちらん」） */
+  title?: string;
   note: string;
   compounds: Compound[];
 }

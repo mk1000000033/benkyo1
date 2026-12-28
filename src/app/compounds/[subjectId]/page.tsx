@@ -9,8 +9,8 @@ export function generateStaticParams() {
 
 export default async function CompoundsPage({ params }: { params: Promise<{ subjectId: string }> }) {
   const { subjectId } = await params;
-  const subject = getSubject(subjectId);
   const file = COMPOUND_FILES[subjectId];
+  const subject = file ? getSubject(file.subjectId) : undefined;
   if (!subject || !file) notFound();
   return <CompoundTable subject={{ id: subject.id, name: subject.name }} file={file} />;
 }

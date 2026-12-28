@@ -120,6 +120,9 @@ import preventive_nutrition_2026_1112_v1 from "./preventive-nutrition-2026-1112.
 import preventive_nutrition_2026_1119_v1 from "./preventive-nutrition-2026-1119.v1.json";
 import preventive_nutrition_2026_1126_v1 from "./preventive-nutrition-2026-1126.v1.json";
 import preventive_nutrition_2026_1203_v1 from "./preventive-nutrition-2026-1203.v1.json";
+import natural_products_final_cross_pathway_v1 from "./natural-products-final-cross-pathway.v1.json";
+import natural_products_final_cross_errors_v1 from "./natural-products-final-cross-errors.v1.json";
+import natural_products_final_cross_drugs_v1 from "./natural-products-final-cross-drugs.v1.json";
 
 export const QUIZ_SET_FILES: unknown[] = [
   natural_products_2024_q2_v1,
@@ -236,5 +239,8 @@ export const QUIZ_SET_FILES: unknown[] = [
   preventive_nutrition_2026_1119_v1,
   preventive_nutrition_2026_1126_v1,
   preventive_nutrition_2026_1203_v1,
+  natural_products_final_cross_pathway_v1,
+  natural_products_final_cross_errors_v1,
+  natural_products_final_cross_drugs_v1,
   // ↑ ここに新しい問題セットを追加
 ];

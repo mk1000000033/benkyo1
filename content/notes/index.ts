@@ -105,6 +105,9 @@ import natural_products_2021_final_q6 from "./natural-products-2021-final-q6.jso
 import natural_products_2021_final_q7 from "./natural-products-2021-final-q7.json";
 import natural_products_2021_final_structure from "./natural-products-2021-final-structure.json";
 import preventive_nutrition_2026_0924 from "./preventive-nutrition-2026-0924.json";
+import natural_products_final_cross_pathway from "./natural-products-final-cross-pathway.json";
+import natural_products_final_cross_errors from "./natural-products-final-cross-errors.json";
+import natural_products_final_cross_drugs from "./natural-products-final-cross-drugs.json";
 export const NOTE_FILES: unknown[] = [
   natural_products_2024_q2,
   natural_products_2024_q3,
@@ -206,5 +209,8 @@ export const NOTE_FILES: unknown[] = [
   natural_products_2021_final_q7,
   natural_products_2021_final_structure,
   preventive_nutrition_2026_0924,
+  natural_products_final_cross_pathway,
+  natural_products_final_cross_errors,
+  natural_products_final_cross_drugs,
   // ↑ ここに新しいまとめを追加
 ];
