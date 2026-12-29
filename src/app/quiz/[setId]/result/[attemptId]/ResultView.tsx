@@ -3,7 +3,7 @@ import { RichText } from "@/components/RichText";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { FillBlank, QuestionImage, QuestionType, QuizOption, QuizSetFile, AnswerValue } from "@/lib/quiz-types";
-import { findAttempt, type AttemptRecord } from "@/lib/records";
+import { bestBefore, findAttempt, loadRecord, type AttemptRecord, type Best } from "@/lib/records";
 import { compareRates, formatDelta, formatPercent } from "@/lib/stats";
 import { Confetti, LoadingScreen } from "@/components/ui";
 import { ShareButtons } from "@/components/ShareButtons";
@@ -28,14 +28,11 @@ interface ReviewItem {
   sourcePage: string | null;
 }
 
-function buildResult(a: AttemptRecord, versions: QuizSetFile[]) {
+function buildResult(a: AttemptRecord, versions: QuizSetFile[], prevBest: Best | null) {
   const set = versions.find((v) => v.version === a.version);
-  const { attemptsCount: n0, totalCorrect: c0, totalQuestions: q0 } = a.prev;
-  const c1 = c0 + a.score;
-  const q1 = q0 + a.questionCount;
   let direction: Direction = "first";
-  if (n0 > 0) {
-    const cmp = compareRates(c1, q1, c0, q0);
+  if (prevBest) {
+    const cmp = compareRates(a.score, a.questionCount, prevBest.score, prevBest.questionCount);
     direction = cmp > 0 ? "up" : cmp < 0 ? "down" : "same";
   }
   const review: ReviewItem[] = a.answers.flatMap((ans) => {
@@ -61,19 +58,25 @@ function buildResult(a: AttemptRecord, versions: QuizSetFile[]) {
     score: a.score,
     questionCount: a.questionCount,
     thisPercentText: formatPercent(a.score, a.questionCount),
-    average: { percentText: formatPercent(c1, q1), attemptsCount: n0 + 1 },
-    previous: n0 > 0 ? { percentText: formatPercent(c0, q0) } : null,
-    deltaText: n0 > 0 ? formatDelta(c0, q0, c1, q1) : null,
+    attemptsCount: a.prev.attemptsCount + 1,
+    bestPercentText: prevBest && direction === "down" ? formatPercent(prevBest.score, prevBest.questionCount) : formatPercent(a.score, a.questionCount),
+    bestNote: !prevBest
+      ? null
+      : direction === "up"
+        ? `前の最高 ${formatPercent(prevBest.score, prevBest.questionCount)}% → ${formatDelta(prevBest.score, prevBest.questionCount, a.score, a.questionCount)}pt`
+        : direction === "same"
+          ? "最高記録とタイ"
+          : `最高まで あと${Math.ceil((prevBest.score * a.questionCount) / prevBest.questionCount) - a.score}問`,
     direction,
     review,
   };
 }
 
 const MESSAGES: Record<Direction, { emoji: string; title: string; body: string; cls: string }> = {
-  first: { emoji: "🎉", title: "初挑戦クリア！", body: "おつかれさま！何度も挑戦して平均正答率を上げていこう。", cls: "bg-candy-yellow-soft" },
-  up: { emoji: "🚀", title: "平均正答率アップ！", body: "復習の成果が出てるね！この調子でどんどん伸ばそう！", cls: "bg-candy-mint-soft" },
-  same: { emoji: "👍", title: "平均正答率キープ！", body: "安定した実力がついてきたね。苦手な問題を復習してさらに上へ！", cls: "bg-candy-sky-soft" },
-  down: { emoji: "🌱", title: "今回はちょっと苦戦…でも大丈夫！", body: "間違えた問題は伸びしろ。下の復習で解説を確認して、もう一度挑戦してみよう！", cls: "bg-candy-pink-soft" },
+  first: { emoji: "🎉", title: "初挑戦クリア！", body: "おつかれさま！これが最初の最高記録。次はこれを超えよう。", cls: "bg-candy-yellow-soft" },
+  up: { emoji: "🚀", title: "最高正答率を更新！", body: "復習の成果が出てるね！この調子でどんどん伸ばそう！", cls: "bg-candy-mint-soft" },
+  same: { emoji: "👍", title: "最高記録とタイ！", body: "実力がしっかり定着してきたね！", cls: "bg-candy-sky-soft" },
+  down: { emoji: "🌱", title: "最高記録はそのまま！", body: "間違えた問題は伸びしろ。下の復習で解説を確認して、もう一度挑戦してみよう！", cls: "bg-candy-pink-soft" },
 };
 
 export function ResultView({
@@ -109,7 +112,7 @@ export function ResultView({
       </div>
     );
   }
-  const data = buildResult(attempt, versions);
+  const data = buildResult(attempt, versions, bestBefore(loadRecord(attempt.setId), attempt));
   const setId = data.setId;
 
   const msg = MESSAGES[data.direction];
@@ -143,26 +146,26 @@ export function ResultView({
         return <IinchoSays mood={ic.mood} line={ic.line} title={`委員長の判定｜再試回避率 ${data.thisPercentText}%`} />;
       })()}
 
-      {/* 平均正答率（過去を含む） */}
+      {/* 最高正答率（今回を含む） */}
       <section className="card overflow-hidden">
         <div className="bg-candy-purple px-5 py-2 text-sm font-extrabold text-white">📊 これまでの成績</div>
         <div className="grid grid-cols-2 gap-3 p-5 text-center">
           <div className="rounded-2xl bg-candy-purple-soft p-3">
-            <p className="text-xs font-bold text-ink-soft">平均正答率</p>
-            <p className="text-3xl font-extrabold text-candy-purple-deep">{data.average.percentText}%</p>
-            {data.deltaText && (
+            <p className="text-xs font-bold text-ink-soft">👑 最高正答率</p>
+            <p className="text-3xl font-extrabold text-candy-purple-deep">{data.bestPercentText}%</p>
+            {data.bestNote && (
               <p
                 className={`mt-1 text-sm font-extrabold ${
-                  data.direction === "up" ? "text-candy-mint-deep" : data.direction === "down" ? "text-oops-deep" : "text-ink-soft"
+                  data.direction === "up" ? "text-candy-mint-deep" : "text-ink-soft"
                 }`}
               >
-                前回 {data.previous?.percentText}% → {data.deltaText}pt
+                {data.bestNote}
               </p>
             )}
           </div>
           <div className="rounded-2xl bg-candy-sky-soft p-3">
             <p className="text-xs font-bold text-ink-soft">完了回数（今回を含む）</p>
-            <p className="text-3xl font-extrabold text-candy-sky-deep">{data.average.attemptsCount}回</p>
+            <p className="text-3xl font-extrabold text-candy-sky-deep">{data.attemptsCount}回</p>
           </div>
         </div>
       </section>
@@ -181,7 +184,7 @@ export function ResultView({
       <section className="card space-y-3 p-4">
         <h2 className="font-extrabold">📣 結果をシェア</h2>
         <ShareButtons
-          text={`【再試回避委員会】\n${subjectName}｜${data.title}\n今回 ${data.score}/${data.questionCount}問（${data.thisPercentText}%）🎯\n平均正答率 ${data.average.percentText}%（${data.average.attemptsCount}回目）\n${siteUrl()}`}
+          text={`【再試回避委員会】\n${subjectName}｜${data.title}\n今回 ${data.score}/${data.questionCount}問（${data.thisPercentText}%）🎯\n最高正答率 ${data.bestPercentText}%（${data.attemptsCount}回目）\n${siteUrl()}`}
         />
         <Link href="/stats" className="block text-center text-sm font-bold text-candy-purple-deep">
           📊 日ごとの学習グラフを見る ▶

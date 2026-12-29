@@ -1,5 +1,5 @@
 // 正答率の計算と表示（純粋関数・テスト済み）
-//   平均正答率は「累計正解数 / 累計出題数」の整数のまま保存し、表示するときだけ丸めます。
+//   正答率は「正解数 / 出題数」の整数のまま保存し、表示するときだけ丸めます。
 
 /** 正答率 a と b を厳密に比較（a > b なら 1, 等しければ 0, a < b なら -1） */
 export function compareRates(aCorrect: number, aTotal: number, bCorrect: number, bTotal: number): -1 | 0 | 1 {
@@ -17,7 +17,7 @@ export function formatPercent(correct: number, total: number): string {
   return `${tenths / 10n}.${tenths % 10n}`;
 }
 
-/** 平均正答率の差（新 − 旧, ポイント）を小数第1位の符号付き文字列で返す */
+/** 正答率の差（新 − 旧, ポイント）を小数第1位の符号付き文字列で返す */
 export function formatDelta(prevCorrect: number, prevTotal: number, nextCorrect: number, nextTotal: number): string {
   const num = (BigInt(nextCorrect) * BigInt(prevTotal) - BigInt(prevCorrect) * BigInt(nextTotal)) * 1000n;
   const den = BigInt(prevTotal) * BigInt(nextTotal);

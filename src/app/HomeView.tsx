@@ -28,7 +28,7 @@ export function HomeView({ subjects }: { subjects: SubjectItem[] }) {
           再試<span className="text-candy-pink">回避</span>
           <span className="text-candy-purple">委員会</span>
         </h1>
-        <p className="relative mt-1 text-sm text-ink-soft">まとめを読んで、クイズを解いて、再試を回避しよう 🛡️ 何度でも挑戦して平均正答率を上げよう✨</p>
+        <p className="relative mt-1 text-sm text-ink-soft">まとめを読んで、クイズを解いて、再試を回避しよう 🛡️ 何度でも挑戦して最高正答率を更新しよう✨</p>
       </section>
 
       <HomeGreeting />

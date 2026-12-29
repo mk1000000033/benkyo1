@@ -101,7 +101,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
                 ↺ 最初からやり直す
               </button>
             </div>
-            <p className="mt-3 text-xs text-ink-soft">やり直した場合、途中の分は平均正答率に含まれません（完了済みの記録は消えません）</p>
+            <p className="mt-3 text-xs text-ink-soft">やり直した場合、途中の分は最高正答率に含まれません（完了済みの記録は消えません）</p>
           </>
         )}
         <Link href={`/subjects/${set.subjectId}`} className="mt-4 inline-block text-sm font-bold text-ink-soft">

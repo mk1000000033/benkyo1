@@ -291,3 +291,24 @@ test("すべての問題セットのIDは教科のIDで始まる（教科ごと�
     assert.equal(subjectOfSet(s.id), s.subjectId, f);
   }
 });
+
+import { bestBefore, bestOf } from "../src/lib/records";
+
+test("最高正答率：下がらない・古い記録や31回目以降でも残る", () => {
+  assert.equal(bestOf(null), null);
+  const a = play(null, "1", 9);
+  assert.equal(a.attempt.prevBest, null);
+  const b = play(a.record, "2", 13);
+  const c = play(b.record, "3", 6);
+  assert.deepEqual(b.attempt.prevBest, { score: 9, questionCount: 15 });
+  assert.deepEqual(bestOf(c.record), { score: 13, questionCount: 15 });
+  // best を保存していなかった古い記録
+  const old = { ...c.record, best: undefined, attempts: c.record.attempts.map(({ prevBest: _, ...x }) => x) };
+  assert.deepEqual(bestOf(old), { score: 13, questionCount: 15 });
+  assert.deepEqual(bestBefore(old, old.attempts[2]), { score: 13, questionCount: 15 });
+  assert.equal(bestBefore(old, old.attempts[0]), null);
+  // 詳細が消えても最高記録は残る
+  let r = c.record;
+  for (let i = 0; i < MAX_STORED_ATTEMPTS + 1; i++) r = play(r, `n${i}`, 5).record;
+  assert.deepEqual(bestOf(r), { score: 13, questionCount: 15 });
+});

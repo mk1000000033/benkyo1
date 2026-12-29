@@ -1,8 +1,9 @@
 // 学習記録（この端末のブラウザに保存）
 //   ・挑戦の完了ごとに累計正解数・累計出題数・挑戦回数を積み上げる（低い点も削除しない）
 //   ・同じ挑戦を2回完了させても1回分しか数えない（冪等）
-//   ・途中の挑戦は別に保存し、平均正答率には含めない
+//   ・途中の挑戦は別に保存し、最高正答率・回数には含めない
 import type { AnswerValue } from "./quiz-types";
+import { compareRates } from "./stats";
 
 export interface StoredAnswer {
   index: number;
@@ -16,6 +17,12 @@ export interface Totals {
   totalQuestions: number;
 }
 
+/** いちばん正答率が高かった挑戦の得点 */
+export interface Best {
+  score: number;
+  questionCount: number;
+}
+
 export interface AttemptRecord {
   id: string;
   setId: string;
@@ -27,11 +34,15 @@ export interface AttemptRecord {
   answers: StoredAnswer[];
   /** この挑戦を完了する直前の累計（結果画面の「前回との差」に使う） */
   prev: Totals;
+  /** この挑戦より前の最高記録（初回は null。古い記録にはない） */
+  prevBest?: Best | null;
 }
 
 export interface SetRecord extends Totals {
   /** 最後に挑戦を完了した日時（ISO文字列） */
   lastCompletedAt?: string;
+  /** 最高記録（古い記録にはないので bestOf で読む） */
+  best?: Best;
   /** 復習用に直近の挑戦の詳細を保存（古いものから削除。累計値は削除しない） */
   attempts: AttemptRecord[];
 }
@@ -51,6 +62,23 @@ export interface Progress {
 export const MAX_STORED_ATTEMPTS = 30;
 const EMPTY: SetRecord = { attemptsCount: 0, totalCorrect: 0, totalQuestions: 0, attempts: [] };
 
+function better(a: Best | null, b: Best): Best {
+  return a && compareRates(a.score, a.questionCount, b.score, b.questionCount) >= 0 ? a : b;
+}
+
+/** 最高記録。保存がない古い記録では、残っている挑戦から求める */
+export function bestOf(r: SetRecord | null | undefined): Best | null {
+  if (!r) return null;
+  return r.attempts.reduce<Best | null>((m, a) => better(m, { score: a.score, questionCount: a.questionCount }), r.best ?? null);
+}
+
+/** その挑戦より前の最高記録（初回は null） */
+export function bestBefore(r: SetRecord | null, attempt: AttemptRecord): Best | null {
+  if (attempt.prevBest !== undefined) return attempt.prevBest;
+  const i = r?.attempts.findIndex((a) => a.id === attempt.id) ?? -1;
+  return r && i > 0 ? bestOf({ ...r, best: undefined, attempts: r.attempts.slice(0, i) }) : null;
+}
+
 /** 完了した挑戦を記録に加える（純粋関数）。既に記録済みなら変更しない */
 export function addCompletedAttempt(
   record: SetRecord | null,
@@ -64,6 +92,7 @@ export function addCompletedAttempt(
 
   const answers = [...progress.answers].sort((a, b) => a.index - b.index);
   const score = answers.filter((a) => a.isCorrect).length;
+  const prevBest = bestOf(base);
   const attempt: AttemptRecord = {
     id: progress.attemptId,
     setId: progress.setId,
@@ -74,6 +103,7 @@ export function addCompletedAttempt(
     completedAt,
     answers,
     prev: { attemptsCount: base.attemptsCount, totalCorrect: base.totalCorrect, totalQuestions: base.totalQuestions },
+    prevBest,
   };
   return {
     added: true,
@@ -83,6 +113,7 @@ export function addCompletedAttempt(
       totalCorrect: base.totalCorrect + score,
       totalQuestions: base.totalQuestions + progress.questionCount,
       lastCompletedAt: completedAt,
+      best: better(prevBest, { score, questionCount: progress.questionCount }),
       attempts: [...base.attempts, attempt].slice(-MAX_STORED_ATTEMPTS),
     },
   };

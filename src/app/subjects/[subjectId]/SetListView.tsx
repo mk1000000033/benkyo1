@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { SubjectColor } from "@content/subjects";
 import type { QuizSetSummary } from "@/lib/quiz-types";
-import { lastCompletedAt, loadProgress, loadRecord, type Progress, type SetRecord } from "@/lib/records";
+import { bestOf, lastCompletedAt, loadProgress, loadRecord, type Progress, type SetRecord } from "@/lib/records";
 import { formatLastDate } from "@/lib/dates";
 import { formatPercent } from "@/lib/stats";
 import { COLOR } from "@/lib/colors";
@@ -153,6 +153,7 @@ interface CardProps {
 
 function SetCard({ s, index, title, local, c }: CardProps) {
   const rec = local?.[s.id]?.record;
+  const best = bestOf(rec);
   const progress = local?.[s.id]?.progress;
   const resumable = progress && progress.version === s.version;
   const lastAt = lastCompletedAt(rec ?? null);
@@ -177,9 +178,9 @@ function SetCard({ s, index, title, local, c }: CardProps) {
 
       <div className="mt-4 grid grid-cols-2 gap-2 text-center">
         <div className="rounded-2xl bg-candy-mint-soft p-2">
-          <p className="text-xs font-bold text-ink-soft">自分の平均正答率</p>
+          <p className="text-xs font-bold text-ink-soft">👑 最高正答率</p>
           <p className="text-xl font-extrabold text-candy-mint-deep">
-            {local ? (rec && rec.attemptsCount > 0 ? `${formatPercent(rec.totalCorrect, rec.totalQuestions)}%` : "未挑戦") : "…"}
+            {local ? (best ? `${formatPercent(best.score, best.questionCount)}%` : "未挑戦") : "…"}
           </p>
         </div>
         <div className="rounded-2xl bg-candy-sky-soft p-2">
