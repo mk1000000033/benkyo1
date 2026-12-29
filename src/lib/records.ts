@@ -102,8 +102,10 @@ export function lastCompletedAt(r: SetRecord | null): string | null {
 
 // ---------------- ブラウザ保存（localStorage） ----------------
 
-const recordKey = (setId: string) => `yq:v1:record:${setId}`;
-const progressKey = (setId: string) => `yq:v1:progress:${setId}`;
+export const RECORD_PREFIX = "yq:v1:record:";
+export const PROGRESS_PREFIX = "yq:v1:progress:";
+const recordKey = (setId: string) => `${RECORD_PREFIX}${setId}`;
+const progressKey = (setId: string) => `${PROGRESS_PREFIX}${setId}`;
 
 function read<T>(key: string): T | null {
   try {

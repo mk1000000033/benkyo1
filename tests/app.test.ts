@@ -248,3 +248,46 @@ test("化合物いちらん：構造式の画像ファイルが存在する", as
   const f = (await import("../content/compounds/natural-products.json")).default as { compounds: { name: string; images: { src: string }[] }[] };
   for (const c of f.compounds) for (const im of c.images) assert.ok(existsSync(`public${im.src}`), `${c.name}: ${im.src}`);
 });
+
+import { badges, conquered, currentCombo, longestStreak, rankOf, subjectLogFrom, subjectOfSet, subjectTotal, addToSubjectLog, totalAnswered } from "../src/lib/progress";
+
+test("教科ごとの記録：過去の挑戦・途中の挑戦から補完し、古い分も数える", () => {
+  let rec: SetRecord | null = null;
+  for (let i = 0; i < MAX_STORED_ATTEMPTS + 2; i++) rec = play(rec, `p${i}`, 10).record; // 詳細は30回分だけ残る
+  const inProgress = { ...finished("q", 2), setId: "immunology-x", startedAt: "2026-11-20T03:00:00Z", answers: finished("q", 2).answers.slice(0, 4) };
+  let log = subjectLogFrom([{ setId: "natural-products-2024-q2", record: rec! }, { setId: "unknown", record: rec! }], [inProgress]);
+  assert.deepEqual(subjectTotal(log, "natural-products"), { answered: 15 * 32, correct: 10 * 32 });
+  assert.deepEqual(subjectTotal(log, "immunology"), { answered: 4, correct: 2 });
+  log = addToSubjectLog(log, "immunology", "2026-12-29", true);
+  assert.deepEqual(subjectTotal(log, "immunology", ["2026-12-29"]), { answered: 1, correct: 1 });
+  assert.equal(totalAnswered(log, {}), 15 * 32 + 5);
+});
+
+test("制覇：公開中のバージョンで1回でも正解した問題を数える", () => {
+  const r = play(play(null, "1", 5).record, "2", 9).record;
+  const sets = [{ id: "s", version: 1, questionCount: 15 }, { id: "t", version: 1, questionCount: 10 }];
+  assert.deepEqual(conquered(sets, new Map([["s", r]])), { done: 9, total: 25 });
+  assert.deepEqual(conquered([{ ...sets[0], version: 2 }], new Map([["s", r]])), { done: 0, total: 15 });
+});
+
+test("連続正解・連続日数・役職・勲章", () => {
+  const a = (s: string) => [...s].map((c, index) => ({ index, answer: "a", isCorrect: c === "o" }));
+  assert.equal(currentCombo(a("oxooo")), 3);
+  assert.equal(currentCombo(a("oox")), 0);
+  const day = { answered: 1, correct: 1 };
+  assert.equal(longestStreak({ "2026-12-31": day, "2027-01-01": day, "2027-01-02": day, "2027-01-05": day }), 3);
+  assert.equal(rankOf(49).rank.name, "見習い委員");
+  assert.equal(rankOf(50).rank.name, "平委員");
+  assert.equal(rankOf(99999).next, null);
+  const rec = play(play(null, "1", 5).record, "2", 15).record;
+  const got = badges({ total: 30, daily: { "2026-12-29": day }, records: [rec], log: { base: {}, days: {} }, subjectIds: ["immunology"] }).filter((b) => b.got).map((b) => b.id);
+  assert.deepEqual(got, ["first", "perfect", "combo", "revenge"]);
+});
+
+test("すべての問題セットのIDは教科のIDで始まる（教科ごとの集計に必要）", async () => {
+  const fs = await import("node:fs");
+  for (const f of fs.readdirSync("content/quiz-sets").filter((x) => x.endsWith(".json"))) {
+    const s = JSON.parse(fs.readFileSync(`content/quiz-sets/${f}`, "utf8"));
+    assert.equal(subjectOfSet(s.id), s.subjectId, f);
+  }
+});

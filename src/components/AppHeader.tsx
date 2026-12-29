@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SoundToggle } from "@/components/SoundToggle";
 
 export function AppHeader() {
   return (
@@ -10,9 +11,12 @@ export function AppHeader() {
             再試<span className="text-candy-pink">回避</span>委員会
           </span>
         </Link>
+        <div className="flex items-center gap-2">
+        <SoundToggle />
         <Link href="/stats" className="rounded-full bg-candy-purple-soft px-3 py-1.5 text-sm font-bold text-candy-purple-deep" aria-label="学習記録のグラフ">
           📊 記録
         </Link>
+        </div>
       </div>
     </header>
   );

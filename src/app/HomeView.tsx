@@ -3,6 +3,9 @@ import type { SubjectColor } from "@content/subjects";
 import { COLOR } from "@/lib/colors";
 import { HomeGreeting } from "@/components/HomeGreeting";
 import { NewsPopup } from "@/components/NewsPopup";
+import { QuotaCard } from "@/components/QuotaCard";
+import { SubjectMeter } from "@/components/SubjectMeter";
+import type { SetRef } from "@/lib/progress";
 
 interface SubjectItem {
   id: string;
@@ -11,6 +14,7 @@ interface SubjectItem {
   color: SubjectColor;
   isSample: boolean;
   setCount: number;
+  sets: SetRef[];
 }
 
 export function HomeView({ subjects }: { subjects: SubjectItem[] }) {
@@ -31,6 +35,8 @@ export function HomeView({ subjects }: { subjects: SubjectItem[] }) {
 
       <NewsPopup />
 
+      <QuotaCard />
+
       <section>
         <h2 className="mb-3 flex items-center gap-2 text-lg font-extrabold">
           <span aria-hidden>📚</span>科目いちらん
@@ -49,6 +55,7 @@ export function HomeView({ subjects }: { subjects: SubjectItem[] }) {
                   <p className={`text-sm font-bold ${ready ? c.text : "text-ink-soft"}`}>
                     {ready ? `問題セット ${s.setCount}個` : "準備中…"}
                   </p>
+                  {ready && <SubjectMeter subjectId={s.id} sets={s.sets} />}
                   {s.isSample && <p className="text-xs text-ink-soft">動作確認用（本番の問題ではありません）</p>}
                 </div>
                 {ready ? (

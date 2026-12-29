@@ -6,8 +6,10 @@ import { useEffect, useRef, useState } from "react";
 import { SKIP_ANSWER, type AnswerValue, type QuizSetFile } from "@/lib/quiz-types";
 import { gradeAnswer } from "@/lib/grade";
 import { recordDailyAnswer } from "@/lib/daily";
+import { currentCombo, loadGoal, rankOf, recordSubjectAnswer, snapshot } from "@/lib/progress";
+import { sfx } from "@/lib/sound";
 import { addAnswer, completeAndSave, loadProgress, newAttemptId, saveProgress, type Progress } from "@/lib/records";
-import { LoadingScreen, ProgressBar, StarBurst } from "@/components/ui";
+import { Confetti, LoadingScreen, ProgressBar, StarBurst } from "@/components/ui";
 import { QuestionBody, TYPE_LABEL, answerLabel } from "@/components/QuestionBody";
 
 type Phase = "checking" | "choose" | "playing";
@@ -27,6 +29,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
   const [p, setP] = useState<Progress | null>(null);
   const [selected, setSelected] = useState<AnswerValue | null>(null);
   const [storageWarning, setStorageWarning] = useState(false);
+  const [bonus, setBonus] = useState<string[]>([]); // ノルマ達成・昇進のお祝い
   const finishing = useRef(false);
 
   function persist(next: Progress) {
@@ -50,6 +53,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
   }
 
   useEffect(() => {
+    snapshot(); // 回答を足す前に、これまでの分の補完をすませておく（二重に数えないため）
     const existing = loadProgress(set.id);
     if (existing && !forceNew) {
       setSaved(existing);
@@ -113,9 +117,27 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
   const mine = p.answers.find((a) => a.index === idx);
   const reveal = mine ? { answer: mine.answer, correctAnswer: q.answer } : null;
   const correctCount = p.answers.filter((a) => a.isCorrect).length;
+  const combo = currentCombo(p.answers);
   const isLast = idx >= p.questionCount - 1;
   const type = TYPE_LABEL[q.type];
   const qView = { type: q.type, prompt: q.prompt, options: q.type === "truefalse" ? null : q.options, image: q.image ?? null, blanks: q.type === "fill" ? q.blanks ?? null : null };
+
+  /** 日ごと・教科ごとの記録に足し、音を鳴らす */
+  function afterAnswer(next: Progress, isCorrect: boolean) {
+    const before = snapshot();
+    recordDailyAnswer(isCorrect);
+    recordSubjectAnswer(set.subjectId, isCorrect);
+    const after = snapshot();
+    const goal = loadGoal();
+    const news: string[] = [];
+    if (before.today < goal && after.today >= goal) news.push(`🎉 本日のノルマ ${goal}問 達成！`);
+    const rank = rankOf(after.total).rank;
+    if (rank !== rankOf(before.total).rank) news.push(`${rank.emoji} 「${rank.name}」に昇進！`);
+    setBonus(news);
+    if (isCorrect) sfx.correct(currentCombo(next.answers));
+    else sfx.wrong();
+    if (news.length) sfx.bonus();
+  }
 
   function submit() {
     if (!p || selected === null || mine) return; // 確定後は変更できない
@@ -124,7 +146,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
     const next = addAnswer(p, { index: idx, answer: selected, isCorrect });
     if (next === p) return; // 二重タップなど
     persist(next);
-    recordDailyAnswer(isCorrect); // 日ごとの学習記録（グラフ用）
+    afterAnswer(next, isCorrect);
   }
 
   /** わからないときは答えを見る（不正解として記録） */
@@ -133,7 +155,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
     const next = addAnswer(p, { index: idx, answer: SKIP_ANSWER, isCorrect: false });
     if (next === p) return;
     persist(next);
-    recordDailyAnswer(false);
+    afterAnswer(next, false);
   }
 
   function goNext() {
@@ -141,11 +163,13 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
     if (isLast) {
       finishing.current = true;
       const attempt = completeAndSave(p);
+      sfx.finish(attempt.score / attempt.questionCount);
       router.replace(`/quiz/${set.id}/result/${attempt.id}`);
       return;
     }
     persist({ ...p, currentIndex: idx + 1 });
     setSelected(null);
+    setBonus([]);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -177,7 +201,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
 
       <section key={idx} className="card relative animate-pop-in p-5">
         <span className={`mb-3 inline-block rounded-full px-3 py-0.5 text-xs font-extrabold ${type.cls}`}>{type.text}</span>
-        <QuestionBody q={qView} selected={selected} reveal={reveal} onSelect={reveal ? undefined : setSelected} />
+        <QuestionBody q={qView} selected={selected} reveal={reveal} onSelect={reveal ? undefined : (v) => { sfx.tap(); setSelected(v); }} />
       </section>
 
       {!mine ? (
@@ -202,6 +226,12 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
           <p className={`relative text-2xl font-extrabold ${mine.isCorrect ? "text-candy-mint-deep" : "text-oops-deep"}`}>
             {mine.isCorrect ? `⭕ ${PRAISE[idx % PRAISE.length]}` : `🌱 ${CHEER[idx % CHEER.length]}`}
           </p>
+          {mine.isCorrect && combo >= 3 && <p className="relative mt-1 font-extrabold text-candy-yellow-deep">🔥 {combo}問連続正解！</p>}
+          {bonus.map((b) => (
+            <p key={b} className="relative mt-2 animate-pop-in rounded-2xl bg-candy-yellow-soft px-4 py-2 text-center font-extrabold text-candy-yellow-deep">
+              {b}
+            </p>
+          ))}
           {mine.answer === SKIP_ANSWER && <p className="relative mt-1 text-sm font-bold text-ink-soft">答えを見たので、この問題は不正解として記録したよ。次はいける！</p>}
           {!mine.isCorrect && (
             <p className="relative mt-2 font-bold">
@@ -218,6 +248,8 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
           </button>
         </section>
       )}
+
+      {bonus.length > 0 && <Confetti count={28} />}
 
       {storageWarning && (
         <p role="alert" className="rounded-2xl bg-oops-soft px-4 py-2 text-center text-xs font-bold text-oops-deep">
