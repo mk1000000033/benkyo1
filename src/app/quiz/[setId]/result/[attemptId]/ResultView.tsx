@@ -6,9 +6,11 @@ import type { FillBlank, QuestionImage, QuestionType, QuizOption, QuizSetFile, A
 import { bestBefore, findAttempt, loadRecord, type AttemptRecord, type Best } from "@/lib/records";
 import { compareRates, formatDelta, formatPercent } from "@/lib/stats";
 import { Confetti, LoadingScreen } from "@/components/ui";
+import { AskAiButton } from "@/components/AskAiButton";
 import { ShareButtons } from "@/components/ShareButtons";
 import { IinchoSays } from "@/components/Iincho";
 import { resultComment } from "@/lib/iincho";
+import { askAiText } from "@/lib/ask-ai";
 import { siteUrl } from "@/lib/share";
 import { QuestionBody, TYPE_LABEL, answerLabel } from "@/components/QuestionBody";
 
@@ -117,7 +119,8 @@ export function ResultView({
 
   const msg = MESSAGES[data.direction];
   const celebrate = data.direction === "up" || data.direction === "first";
-  const wrongCount = data.review.filter((r) => !r.isCorrect).length;
+  const wrong = data.review.filter((r) => !r.isCorrect);
+  const wrongCount = wrong.length;
 
   return (
     <div className="mx-auto max-w-xl space-y-5">
@@ -180,6 +183,13 @@ export function ResultView({
           </Link>
         )}
       </section>
+
+      {wrongCount > 0 && (
+        <AskAiButton
+          count={wrongCount}
+          text={askAiText(subjectName, data.title, wrong.map((r) => ({ ...r, mine: answerLabel(r, r.answer), correct: answerLabel(r, r.correctAnswer) })))}
+        />
+      )}
 
       <section className="card space-y-3 p-4">
         <h2 className="font-extrabold">📣 結果をシェア</h2>
