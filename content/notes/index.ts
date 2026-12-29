@@ -18,7 +18,6 @@ import natural_products_2023_q6 from "./natural-products-2023-q6.json";
 import natural_products_2023_q7 from "./natural-products-2023-q7.json";
 import natural_products_2023_q8 from "./natural-products-2023-q8.json";
 import natural_products_2022_q3 from "./natural-products-2022-q3.json";
-import natural_products_2022_q4 from "./natural-products-2022-q4.json";
 import natural_products_2022_q5 from "./natural-products-2022-q5.json";
 import natural_products_2022_q6 from "./natural-products-2022-q6.json";
 import natural_products_2022_q7 from "./natural-products-2022-q7.json";
@@ -62,7 +61,6 @@ import natural_products_2025_final_q6 from "./natural-products-2025-final-q6.jso
 import natural_products_2025_final_q7 from "./natural-products-2025-final-q7.json";
 import natural_products_2025_final_q8 from "./natural-products-2025-final-q8.json";
 import natural_products_2025_final_structure from "./natural-products-2025-final-structure.json";
-import natural_products_2024_final_q2 from "./natural-products-2024-final-q2.json";
 import natural_products_2024_final_q3 from "./natural-products-2024-final-q3.json";
 import natural_products_2024_final_q4 from "./natural-products-2024-final-q4.json";
 import natural_products_2024_final_q5 from "./natural-products-2024-final-q5.json";
@@ -83,7 +81,6 @@ import preventive_nutrition_2025_1030 from "./preventive-nutrition-2025-1030.jso
 import preventive_nutrition_2025_1106 from "./preventive-nutrition-2025-1106.json";
 import preventive_nutrition_2025_1113 from "./preventive-nutrition-2025-1113.json";
 import preventive_nutrition_2025_1120 from "./preventive-nutrition-2025-1120.json";
-import natural_products_2022_final_q2 from "./natural-products-2022-final-q2.json";
 import natural_products_2022_final_q3 from "./natural-products-2022-final-q3.json";
 import natural_products_2022_final_q4 from "./natural-products-2022-final-q4.json";
 import natural_products_2022_final_q5 from "./natural-products-2022-final-q5.json";
@@ -123,7 +120,6 @@ export const NOTE_FILES: unknown[] = [
   natural_products_2023_q7,
   natural_products_2023_q8,
   natural_products_2022_q3,
-  natural_products_2022_q4,
   natural_products_2022_q5,
   natural_products_2022_q6,
   natural_products_2022_q7,
@@ -166,7 +162,6 @@ export const NOTE_FILES: unknown[] = [
   natural_products_2025_final_q7,
   natural_products_2025_final_q8,
   natural_products_2025_final_structure,
-  natural_products_2024_final_q2,
   natural_products_2024_final_q3,
   natural_products_2024_final_q4,
   natural_products_2024_final_q5,
@@ -187,7 +182,6 @@ export const NOTE_FILES: unknown[] = [
   preventive_nutrition_2025_1106,
   preventive_nutrition_2025_1113,
   preventive_nutrition_2025_1120,
-  natural_products_2022_final_q2,
   natural_products_2022_final_q3,
   natural_products_2022_final_q4,
   natural_products_2022_final_q5,

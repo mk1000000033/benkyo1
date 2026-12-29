@@ -22,7 +22,6 @@ import natural_products_2023_q7_v1 from "./natural-products-2023-q7.v1.json";
 import natural_products_2023_q8_v1 from "./natural-products-2023-q8.v1.json";
 import natural_products_2023_structure_v1 from "./natural-products-2023-structure.v1.json";
 import natural_products_2022_q3_v1 from "./natural-products-2022-q3.v1.json";
-import natural_products_2022_q4_v1 from "./natural-products-2022-q4.v1.json";
 import natural_products_2022_q5_v1 from "./natural-products-2022-q5.v1.json";
 import natural_products_2022_q6_v1 from "./natural-products-2022-q6.v1.json";
 import natural_products_2022_q7_v1 from "./natural-products-2022-q7.v1.json";
@@ -68,7 +67,6 @@ import natural_products_2025_final_q6_v1 from "./natural-products-2025-final-q6.
 import natural_products_2025_final_q7_v1 from "./natural-products-2025-final-q7.v1.json";
 import natural_products_2025_final_q8_v1 from "./natural-products-2025-final-q8.v1.json";
 import natural_products_2025_final_structure_v1 from "./natural-products-2025-final-structure.v1.json";
-import natural_products_2024_final_q2_v1 from "./natural-products-2024-final-q2.v1.json";
 import natural_products_2024_final_q3_v1 from "./natural-products-2024-final-q3.v1.json";
 import natural_products_2024_final_q4_v1 from "./natural-products-2024-final-q4.v1.json";
 import natural_products_2024_final_q5_v1 from "./natural-products-2024-final-q5.v1.json";
@@ -89,7 +87,6 @@ import preventive_nutrition_2025_1030_v1 from "./preventive-nutrition-2025-1030.
 import preventive_nutrition_2025_1106_v1 from "./preventive-nutrition-2025-1106.v1.json";
 import preventive_nutrition_2025_1113_v1 from "./preventive-nutrition-2025-1113.v1.json";
 import preventive_nutrition_2025_1120_v1 from "./preventive-nutrition-2025-1120.v1.json";
-import natural_products_2022_final_q2_v1 from "./natural-products-2022-final-q2.v1.json";
 import natural_products_2022_final_q3_v1 from "./natural-products-2022-final-q3.v1.json";
 import natural_products_2022_final_q4_v1 from "./natural-products-2022-final-q4.v1.json";
 import natural_products_2022_final_q5_v1 from "./natural-products-2022-final-q5.v1.json";
@@ -143,7 +140,6 @@ export const QUIZ_SET_FILES: unknown[] = [
   natural_products_2023_q8_v1,
   natural_products_2023_structure_v1,
   natural_products_2022_q3_v1,
-  natural_products_2022_q4_v1,
   natural_products_2022_q5_v1,
   natural_products_2022_q6_v1,
   natural_products_2022_q7_v1,
@@ -189,7 +185,6 @@ export const QUIZ_SET_FILES: unknown[] = [
   natural_products_2025_final_q7_v1,
   natural_products_2025_final_q8_v1,
   natural_products_2025_final_structure_v1,
-  natural_products_2024_final_q2_v1,
   natural_products_2024_final_q3_v1,
   natural_products_2024_final_q4_v1,
   natural_products_2024_final_q5_v1,
@@ -210,7 +205,6 @@ export const QUIZ_SET_FILES: unknown[] = [
   preventive_nutrition_2025_1106_v1,
   preventive_nutrition_2025_1113_v1,
   preventive_nutrition_2025_1120_v1,
-  natural_products_2022_final_q2_v1,
   natural_products_2022_final_q3_v1,
   natural_products_2022_final_q4_v1,
   natural_products_2022_final_q5_v1,
