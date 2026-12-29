@@ -8,6 +8,7 @@ import { formatLastDate } from "@/lib/dates";
 import { formatPercent } from "@/lib/stats";
 import { COLOR } from "@/lib/colors";
 import { formatDateJa } from "@/components/ui";
+import { ConquestMap } from "@/components/ConquestMap";
 import { ReviewCard } from "@/components/ReviewCard";
 import { groupSets, titleInGroup } from "@/lib/groups";
 
@@ -19,6 +20,7 @@ interface Props {
 type Local = Record<string, { record: SetRecord | null; progress: Progress | null }>;
 
 const OTHER = "__other__";
+const VIEW_KEY = "rk:view"; // 前に選んだ表示（一覧・マップ）
 
 export function SetListView({ subject, sets }: Props) {
   const c = COLOR[subject.color];
@@ -39,6 +41,40 @@ export function SetListView({ subject, sets }: Props) {
       /* 保存できない環境では最初のフォルダだけ開く */
     }
   }, [storageKey]);
+
+  const [view, setView] = useState<"list" | "map">("list");
+  const [jump, setJump] = useState<string | null>(null);
+
+  useEffect(() => {
+    try {
+      if (localStorage.getItem(VIEW_KEY) === "map") setView("map");
+    } catch {
+      /* noop */
+    }
+  }, []);
+
+  function changeView(v: "list" | "map") {
+    setView(v);
+    try {
+      localStorage.setItem(VIEW_KEY, v);
+    } catch {
+      /* noop */
+    }
+  }
+
+  // マップの地点をタップ → 一覧に切りかえて、そのフォルダを開いて見せる
+  function pick(folder: string | null) {
+    const key = folder ?? OTHER;
+    setView("list");
+    setOpen((prev) => (prev.includes(key) ? prev : [...prev, key]));
+    setJump(key);
+  }
+
+  useEffect(() => {
+    if (view !== "list" || jump === null) return;
+    document.getElementById(`folder-${jump}`)?.scrollIntoView({ block: "start" });
+    setJump(null);
+  }, [view, jump]);
 
   function toggle(key: string) {
     setOpen((prev) => {
@@ -90,7 +126,25 @@ export function SetListView({ subject, sets }: Props) {
 
       {sets.length === 0 && <p className="card p-6 text-center font-bold text-ink-soft">まだ問題セットがありません。お楽しみに！</p>}
 
-      <ul className="space-y-4">
+      {sets.length > 0 && (
+        <div className="flex gap-2" role="group" aria-label="表示の切りかえ">
+          {([["list", "📋 一覧"], ["map", "🗺️ 攻略マップ"]] as const).map(([v, label]) => (
+            <button
+              key={v}
+              type="button"
+              aria-pressed={view === v}
+              onClick={() => changeView(v)}
+              className={`min-h-[44px] flex-1 rounded-full text-sm font-extrabold ${view === v ? "bg-candy-purple text-white" : "bg-candy-purple-soft text-candy-purple-deep"}`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {view === "map" && <ConquestMap sets={sets} onPick={pick} />}
+
+      <ul className={view === "map" ? "hidden" : "space-y-4"}>
         {grouped ? (
           groups.map((g) => {
             const key = g.name ?? OTHER;
@@ -100,7 +154,7 @@ export function SetListView({ subject, sets }: Props) {
             const unitNotes = [...new Map(g.sets.flatMap((x) => (x.unitNote ? [[x.unitNote.id, x.unitNote] as const] : []))).values()];
             const paused = g.sets.some((x) => local?.[x.id]?.progress?.version === x.version);
             return (
-              <li key={key}>
+              <li key={key} id={`folder-${key}`} className="scroll-mt-20">
                 <button
                   type="button"
                   onClick={() => toggle(key)}

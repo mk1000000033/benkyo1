@@ -329,3 +329,15 @@ test("最高正答率：下がらない・古い記録や31回目以降でも残
   for (let i = 0; i < MAX_STORED_ATTEMPTS + 1; i++) r = play(r, `n${i}`, 5).record;
   assert.deepEqual(bestOf(r), { score: 13, questionCount: 15 });
 });
+
+import { mapSpots } from "../src/lib/map";
+
+test("攻略マップ：番号順・保管フォルダは除く・フォルダが少なければセット単位", () => {
+  const mk = (id: string, group: string | null) => ({ id, version: 1, subjectId: "x", title: id, lectureDate: null, group, questionCount: 2, isSample: false, hasNote: false });
+  const sets = [mk("a", "小テスト10 い"), mk("b", "小テスト2 ろ"), mk("c", "小テスト1 は"), mk("d", "小テスト3 に"), mk("e", "小テスト1 は"), mk("z", "📦 保管")];
+  const m = addMark(addMark({}, "c", 1, 0, true), "e", 1, 1, false);
+  const spots = mapSpots(sets, m);
+  assert.deepEqual(spots.map((s) => s.label), ["小テスト1 は", "小テスト2 ろ", "小テスト3 に", "小テスト10 い"]);
+  assert.deepEqual([spots[0].done, spots[0].total, spots[0].weak], [1, 4, 1]);
+  assert.deepEqual(mapSpots(sets.slice(0, 2), {}).map((s) => s.key), ["b", "a"]);
+});
