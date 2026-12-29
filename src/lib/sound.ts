@@ -7,6 +7,39 @@ const EVENT = "rk:sound-change";
 type Note = [number, number, number, number?];
 
 let ctx: AudioContext | null = null;
+let watching = false;
+
+/** 今の音の出口を捨てる（次に鳴らすとき、新しく作り直す） */
+function discard() {
+  const old = ctx;
+  ctx = null;
+  if (old && old.state !== "closed") void old.close().catch(() => {});
+}
+
+/**
+ * 音の出口を用意する。
+ *   iPhone では、アプリの切りかえ・画面ロック・電話などのあとに音の出口が止まり、
+ *   resume() しても戻らないことや、"running" と言いながら鳴らないことがある。
+ *   そのため、画面を離れたら捨てて作り直し、鳴らしたのに時計が進まないときも捨てる。
+ */
+function getContext(): AudioContext {
+  if (!watching) {
+    watching = true;
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") discard();
+    });
+    window.addEventListener("pagehide", discard);
+  }
+  // "interrupted" は Safari だけの状態（電話や Siri で止められた）
+  if (ctx && ["closed", "interrupted"].includes(ctx.state as string)) discard();
+  const c = (ctx ??= new AudioContext());
+  if (c.state !== "running") void c.resume().catch(() => {});
+  const before = c.currentTime;
+  setTimeout(() => {
+    if (ctx === c && (c.state !== "running" || c.currentTime === before)) discard();
+  }, 500);
+  return c;
+}
 
 export function isSoundOn(): boolean {
   try {
@@ -33,8 +66,7 @@ export function onSoundChange(fn: () => void): () => void {
 function play(notes: Note[], type: OscillatorType = "triangle") {
   if (typeof window === "undefined" || !isSoundOn()) return;
   try {
-    ctx ??= new AudioContext();
-    if (ctx.state !== "running") void ctx.resume();
+    const ctx = getContext();
     const t0 = ctx.currentTime + 0.01;
     for (const [freq, at, len, vol = 0.16] of notes) {
       const osc = ctx.createOscillator();
