@@ -31,12 +31,11 @@ function block(q: AskItem, i: number): string {
 
 export function askAiText(subject: string, title: string, items: AskItem[]): string {
   return [
-    `私は薬学部の学生です。「${subject}」の「${title}」の問題を解いて、次の${items.length}問を間違えました。`,
+    `「${subject}」の「${title}」の問題を解いて、次の${items.length}問を間違えました。`,
     `1問ずつ、次のことをわかりやすく教えてください。
 ・なぜその答えになるのか
 ・私の答えのどこが違うのか
 ・覚え方のコツ
-最後に、同じ知識を確認できる練習問題を3問出してください（答えは私が解いてから教えてください）。
 正解や解説がおかしいと思ったら、それも指摘してください。`,
     ...items.map(block),
   ].join("\n\n");
