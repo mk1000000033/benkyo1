@@ -74,3 +74,10 @@ export const sfx = {
     else play([[392, 0, 0.18, 0.12], [440, 0.16, 0.18, 0.12], [523, 0.32, 0.4, 0.12]], "sine");
   },
 };
+
+/** 回答したときの音（お祝いがあれば続けて鳴らす） */
+export function playAnswerSound(isCorrect: boolean, combo: number, celebrate: boolean) {
+  if (isCorrect) sfx.correct(combo);
+  else sfx.wrong();
+  if (celebrate) sfx.bonus();
+}

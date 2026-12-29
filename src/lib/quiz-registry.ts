@@ -141,3 +141,8 @@ export function getAllVersions(id: string): QuizSetFile[] {
   return ALL_SETS.filter((s) => s.id === id);
 }
 
+
+/** 記録の集計に使う最小限の情報 */
+export function toRefs(sets: QuizSetSummary[]) {
+  return sets.map(({ id, version, questionCount, group }) => ({ id, version, questionCount, group }));
+}

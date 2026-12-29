@@ -1,9 +1,11 @@
 import Link from "next/link";
 import type { SubjectColor } from "@content/subjects";
 import { COLOR } from "@/lib/colors";
+import { ExamCard } from "@/components/ExamCard";
 import { HomeGreeting } from "@/components/HomeGreeting";
 import { NewsPopup } from "@/components/NewsPopup";
 import { QuotaCard } from "@/components/QuotaCard";
+import { ReviewCard } from "@/components/ReviewCard";
 import { SubjectMeter } from "@/components/SubjectMeter";
 import type { SetRef } from "@/lib/progress";
 
@@ -17,7 +19,8 @@ interface SubjectItem {
   sets: SetRef[];
 }
 
-export function HomeView({ subjects }: { subjects: SubjectItem[] }) {
+export function HomeView({ subjects, allSets }: { subjects: SubjectItem[]; allSets: SetRef[] }) {
+  const ready = subjects.filter((s) => s.setCount > 0 && !s.isSample);
   return (
     <div className="space-y-6">
       <section className="card relative overflow-hidden p-6">
@@ -36,6 +39,10 @@ export function HomeView({ subjects }: { subjects: SubjectItem[] }) {
       <NewsPopup />
 
       <QuotaCard />
+
+      <ExamCard subjects={ready} />
+
+      <ReviewCard subjectId="all" sets={allSets} />
 
       <section>
         <h2 className="mb-3 flex items-center gap-2 text-lg font-extrabold">

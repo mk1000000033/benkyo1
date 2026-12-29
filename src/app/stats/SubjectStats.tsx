@@ -1,8 +1,7 @@
 "use client";
 import type { SubjectColor } from "@content/subjects";
 import { formatPercent } from "@/lib/stats";
-import { conquered, subjectTotal, type SetRef, type SubjectLog } from "@/lib/progress";
-import type { SetRecord } from "@/lib/records";
+import { conquered, subjectTotal, type Marks, type SetRef, type SubjectLog } from "@/lib/progress";
 
 export interface SubjectInfo {
   id: string;
@@ -21,8 +20,8 @@ const BAR: Record<SubjectColor, string> = {
 };
 
 /** 教科ごとの解いた問題数（選んだ期間と、これまでの合計） */
-export function SubjectStats({ subjects, log, records, dates, days }: { subjects: SubjectInfo[]; log: SubjectLog; records: Map<string, SetRecord>; dates: string[]; days: number }) {
-  const rows = subjects.map((s) => ({ ...s, period: subjectTotal(log, s.id, dates), all: subjectTotal(log, s.id), own: conquered(s.sets, records) }));
+export function SubjectStats({ subjects, log, marks, dates, days }: { subjects: SubjectInfo[]; log: SubjectLog; marks: Marks; dates: string[]; days: number }) {
+  const rows = subjects.map((s) => ({ ...s, period: subjectTotal(log, s.id, dates), all: subjectTotal(log, s.id), own: conquered(s.sets, marks) }));
   const max = Math.max(1, ...rows.map((r) => r.period.answered));
   return (
     <section className="card p-4">

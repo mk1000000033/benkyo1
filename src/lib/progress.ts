@@ -2,7 +2,7 @@
 //   教科は問題セットのID（"教科のID-…"）から判断します。
 //   この機能より前の分は、保存済みの挑戦から1回だけ補完します。
 import { SUBJECTS } from "@content/subjects";
-import { addToLog, dateKey, loadDailyLog, type DailyLog, type DayStat } from "./daily";
+import { addToLog, dateKey, loadDailyLog, recordDailyAnswer, type DailyLog, type DayStat } from "./daily";
 import { RECORD_PREFIX, PROGRESS_PREFIX, type Progress, type SetRecord, type StoredAnswer } from "./records";
 
 export interface SubjectLog {
@@ -16,6 +16,7 @@ export interface SetRef {
   id: string;
   version: number;
   questionCount: number;
+  group?: string | null;
 }
 
 const ZERO: DayStat = { answered: 0, correct: 0 };
@@ -71,19 +72,77 @@ export function totalAnswered(log: SubjectLog, daily: DailyLog): number {
   return Math.max(bySubject, byDay);
 }
 
+// ---------------- 問題ごとの印（制覇・苦手） ----------------
+
+/** 0：まちがえたまま　1：最後に解いたとき正解　2：前に正解したが、最後はまちがい */
+export type Mark = 0 | 1 | 2;
+/** "セットID@バージョン" → 問題番号（0始まり） → 印 */
+export type Marks = Record<string, Record<number, Mark>>;
+
+export interface WeakItem {
+  setId: string;
+  index: number;
+}
+
+const markKey = (setId: string, version: number) => `${setId}@${version}`;
+
+export function addMark(marks: Marks, setId: string, version: number, index: number, isCorrect: boolean): Marks {
+  const key = markKey(setId, version);
+  const prev = marks[key]?.[index];
+  return { ...marks, [key]: { ...marks[key], [index]: isCorrect ? 1 : prev ? 2 : 0 } };
+}
+
+export function marksFrom(records: SetRecord[], inProgress: Progress[]): Marks {
+  let marks: Marks = {};
+  // 途中の挑戦は、必ず完了した挑戦よりあとに始めたもの
+  for (const a of [...records.flatMap((r) => r.attempts), ...inProgress]) {
+    for (const x of a.answers) marks = addMark(marks, a.setId, a.version, x.index, x.isCorrect);
+  }
+  return marks;
+}
+
+function marksOf(set: SetRef, marks: Marks): [number, Mark][] {
+  return Object.entries(marks[markKey(set.id, set.version)] ?? {})
+    .map(([i, m]): [number, Mark] => [Number(i), m])
+    .filter(([i]) => i < set.questionCount);
+}
+
 /** 1回でも正解したことのある問題の数（いま公開中の問題だけ） */
-export function conquered(sets: SetRef[], records: Map<string, SetRecord>): { done: number; total: number } {
+export function conquered(sets: SetRef[], marks: Marks): { done: number; total: number } {
   let done = 0;
   let total = 0;
   for (const s of sets) {
     total += s.questionCount;
-    const ok = new Set<number>();
-    for (const a of records.get(s.id)?.attempts ?? []) {
-      if (a.version === s.version) for (const x of a.answers) if (x.isCorrect) ok.add(x.index);
-    }
-    done += ok.size;
+    done += marksOf(s, marks).filter(([, m]) => m > 0).length;
   }
   return { done, total };
+}
+
+/** 最後に解いたときにまちがえた問題（正解すると外れる） */
+export function weakItems(sets: SetRef[], marks: Marks): WeakItem[] {
+  return sets.flatMap((s) => marksOf(s, marks).filter(([, m]) => m !== 1).map(([index]) => ({ setId: s.id, index })));
+}
+
+// ---------------- 試験日のカウントダウン ----------------
+
+export interface Exam {
+  /** "YYYY-MM-DD" */
+  date: string;
+  /** 範囲に入れないフォルダ */
+  excluded: string[];
+}
+export type Exams = Record<string, Exam>;
+
+/** 試験日まであと何日か（当日は0、過ぎたらマイナス） */
+export function daysUntil(date: string, now: Date): number {
+  const [y, m, d] = date.split("-").map(Number);
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+  return Math.round((new Date(y, m - 1, d).getTime() - today) / 86_400_000);
+}
+
+/** 試験日までに全問制覇するには1日何問か（今日から前日まで） */
+export function pace(remaining: number, days: number): number {
+  return Math.ceil(remaining / Math.max(1, days));
 }
 
 // ---------------- 連続正解・ノルマ・役職・勲章 ----------------
@@ -215,6 +274,58 @@ export function recordSubjectAnswer(subjectId: string, isCorrect: boolean, now: 
   } catch {
     /* 保存できない環境では記録しない */
   }
+}
+
+const MARKS_KEY = "yq:v1:marks";
+const EXAMS_KEY = "rk:exams";
+
+/** 問題ごとの印を読む。まだなければ、これまでの挑戦から作って保存する */
+export function loadMarks(): Marks {
+  try {
+    const raw = localStorage.getItem(MARKS_KEY);
+    if (raw) return JSON.parse(raw) as Marks;
+    const inProgress = readAll<Progress>(PROGRESS_PREFIX).map((x) => x.value).filter((p) => Array.isArray(p.answers));
+    const marks = marksFrom([...loadAllRecords().values()], inProgress);
+    localStorage.setItem(MARKS_KEY, JSON.stringify(marks));
+    return marks;
+  } catch {
+    return {};
+  }
+}
+
+export function loadExams(): Exams {
+  try {
+    return (JSON.parse(localStorage.getItem(EXAMS_KEY) ?? "null") as Exams | null) ?? {};
+  } catch {
+    return {};
+  }
+}
+
+export function saveExams(exams: Exams): void {
+  try {
+    localStorage.setItem(EXAMS_KEY, JSON.stringify(exams));
+  } catch {
+    /* noop */
+  }
+}
+
+/** 1問の回答をすべての記録に足す。ノルマ達成・昇進があれば、お祝いの文を返す */
+export function recordAnswer(q: { subjectId: string; setId: string; version: number; index: number }, isCorrect: boolean): string[] {
+  const before = snapshot();
+  recordDailyAnswer(isCorrect);
+  recordSubjectAnswer(q.subjectId, isCorrect);
+  try {
+    localStorage.setItem(MARKS_KEY, JSON.stringify(addMark(loadMarks(), q.setId, q.version, q.index, isCorrect)));
+  } catch {
+    /* 保存できない環境では記録しない */
+  }
+  const after = snapshot();
+  const goal = loadGoal();
+  const news: string[] = [];
+  if (before.today < goal && after.today >= goal) news.push(`🎉 本日のノルマ ${goal}問 達成！`);
+  const rank = rankOf(after.total).rank;
+  if (rank !== rankOf(before.total).rank) news.push(`${rank.emoji} 「${rank.name}」に昇進！`);
+  return news;
 }
 
 export function loadGoal(): number {

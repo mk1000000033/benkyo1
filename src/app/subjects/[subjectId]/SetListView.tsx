@@ -8,6 +8,7 @@ import { formatLastDate } from "@/lib/dates";
 import { formatPercent } from "@/lib/stats";
 import { COLOR } from "@/lib/colors";
 import { formatDateJa } from "@/components/ui";
+import { ReviewCard } from "@/components/ReviewCard";
 import { groupSets, titleInGroup } from "@/lib/groups";
 
 interface Props {
@@ -84,6 +85,8 @@ export function SetListView({ subject, sets }: Props) {
             <span className="font-extrabold text-candy-purple" aria-hidden>▶</span>
           </Link>
         ))}
+
+      <ReviewCard subjectId={subject.id} sets={sets} />
 
       {sets.length === 0 && <p className="card p-6 text-center font-bold text-ink-soft">まだ問題セットがありません。お楽しみに！</p>}
 

@@ -8,14 +8,14 @@ import { canShareFile, shareVia, siteUrl } from "@/lib/share";
 import { StudyChart } from "@/components/StudyChart";
 import { ShareButtons } from "@/components/ShareButtons";
 import { LoadingScreen } from "@/components/ui";
-import { badges, loadAllRecords, loadSubjectLog, rankOf, totalAnswered, type SubjectLog } from "@/lib/progress";
+import { badges, loadAllRecords, loadMarks, loadSubjectLog, rankOf, totalAnswered, type Marks, type SubjectLog } from "@/lib/progress";
 import type { SetRecord } from "@/lib/records";
 import { SubjectStats, type SubjectInfo } from "./SubjectStats";
 
 const PERIODS = [7, 14, 30] as const;
 
 export function StatsView({ subjects }: { subjects: SubjectInfo[] }) {
-  const [own, setOwn] = useState<{ log: SubjectLog; records: Map<string, SetRecord> } | null>(null);
+  const [own, setOwn] = useState<{ log: SubjectLog; records: Map<string, SetRecord>; marks: Marks } | null>(null);
   const [log, setLog] = useState<DailyLog | null>(null);
   const [days, setDays] = useState<(typeof PERIODS)[number]>(7);
   const [imageUrl, setImageUrl] = useState<string | null>(null);
@@ -23,7 +23,7 @@ export function StatsView({ subjects }: { subjects: SubjectInfo[] }) {
   const [now] = useState(() => new Date());
 
   useEffect(() => {
-    setOwn({ log: loadSubjectLog(), records: loadAllRecords() });
+    setOwn({ log: loadSubjectLog(), records: loadAllRecords(), marks: loadMarks() });
     setLog(loadDailyLog());
   }, []);
   useEffect(() => () => void (imageUrl && URL.revokeObjectURL(imageUrl)), [imageUrl]);
@@ -159,7 +159,7 @@ export function StatsView({ subjects }: { subjects: SubjectInfo[] }) {
         </details>
       </section>
 
-      <SubjectStats subjects={subjects} log={own.log} records={own.records} dates={points.map((p) => p.date)} days={days} />
+      <SubjectStats subjects={subjects} log={own.log} marks={own.marks} dates={points.map((p) => p.date)} days={days} />
 
       <section className="card p-4">
         <h2 className="font-extrabold">

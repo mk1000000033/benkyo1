@@ -1,4 +1,4 @@
-import { listActiveSummaries, listSubjectsWithCounts } from "@/lib/quiz-registry";
+import { listActiveSummaries, listSubjectsWithCounts, toRefs } from "@/lib/quiz-registry";
 import { HomeView } from "./HomeView";
 
 export default function HomePage() {
@@ -11,7 +11,7 @@ export default function HomePage() {
     color,
     isSample: !!isSample,
     setCount,
-    sets: summaries.filter((x) => x.subjectId === id).map((x) => ({ id: x.id, version: x.version, questionCount: x.questionCount })),
+    sets: toRefs(summaries.filter((x) => x.subjectId === id)),
   }));
-  return <HomeView subjects={subjects} />;
+  return <HomeView subjects={subjects} allSets={toRefs(summaries)} />;
 }

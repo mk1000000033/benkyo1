@@ -1,12 +1,12 @@
 "use client";
 // ホームの科目カード：解いた問題数と「制覇」（1回でも正解した問題）の割合
 import { useEffect, useState } from "react";
-import { conquered, loadAllRecords, loadSubjectLog, subjectTotal, type SetRef } from "@/lib/progress";
+import { conquered, loadMarks, loadSubjectLog, subjectTotal, type SetRef } from "@/lib/progress";
 
 export function SubjectMeter({ subjectId, sets }: { subjectId: string; sets: SetRef[] }) {
   const [d, setD] = useState<{ answered: number; done: number; total: number } | null>(null);
   useEffect(() => {
-    setD({ answered: subjectTotal(loadSubjectLog(), subjectId).answered, ...conquered(sets, loadAllRecords()) });
+    setD({ answered: subjectTotal(loadSubjectLog(), subjectId).answered, ...conquered(sets, loadMarks()) });
   }, [subjectId, sets]);
   const pct = d?.total ? (d.done / d.total) * 100 : 0;
   return (

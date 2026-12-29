@@ -1,26 +1,17 @@
 "use client";
-import { RichText } from "@/components/RichText";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { SKIP_ANSWER, type AnswerValue, type QuizSetFile } from "@/lib/quiz-types";
 import { gradeAnswer } from "@/lib/grade";
-import { recordDailyAnswer } from "@/lib/daily";
-import { currentCombo, loadGoal, rankOf, recordSubjectAnswer, snapshot } from "@/lib/progress";
-import { sfx } from "@/lib/sound";
+import { currentCombo, loadMarks, recordAnswer, snapshot } from "@/lib/progress";
+import { playAnswerSound, sfx } from "@/lib/sound";
 import { addAnswer, completeAndSave, loadProgress, newAttemptId, saveProgress, type Progress } from "@/lib/records";
-import { Confetti, LoadingScreen, ProgressBar, StarBurst } from "@/components/ui";
-import { QuestionBody, TYPE_LABEL, answerLabel } from "@/components/QuestionBody";
+import { AnswerPanel, toView } from "@/components/AnswerPanel";
+import { Confetti, LoadingScreen, ProgressBar } from "@/components/ui";
+import { QuestionBody, TYPE_LABEL } from "@/components/QuestionBody";
 
 type Phase = "checking" | "choose" | "playing";
-
-const PRAISE = ["せいかい！すごい！", "ナイス！その調子✨", "かんぺき！", "やったね！正解！", "さすが！🎉"];
-const CHEER = [
-  "おしい！解説でしっかり確認しよう",
-  "ドンマイ！ここで覚えれば本番はバッチリ",
-  "惜しい！次はきっと正解できるよ",
-  "大丈夫！まちがえた問題こそ伸びしろ🌱",
-];
 
 export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; subjectName: string; forceNew: boolean }) {
   const router = useRouter();
@@ -53,6 +44,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
   }
 
   useEffect(() => {
+    loadMarks();
     snapshot(); // 回答を足す前に、これまでの分の補完をすませておく（二重に数えないため）
     const existing = loadProgress(set.id);
     if (existing && !forceNew) {
@@ -120,23 +112,13 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
   const combo = currentCombo(p.answers);
   const isLast = idx >= p.questionCount - 1;
   const type = TYPE_LABEL[q.type];
-  const qView = { type: q.type, prompt: q.prompt, options: q.type === "truefalse" ? null : q.options, image: q.image ?? null, blanks: q.type === "fill" ? q.blanks ?? null : null };
+  const qView = toView(q);
 
-  /** 日ごと・教科ごとの記録に足し、音を鳴らす */
+  /** 記録に足し、音を鳴らす */
   function afterAnswer(next: Progress, isCorrect: boolean) {
-    const before = snapshot();
-    recordDailyAnswer(isCorrect);
-    recordSubjectAnswer(set.subjectId, isCorrect);
-    const after = snapshot();
-    const goal = loadGoal();
-    const news: string[] = [];
-    if (before.today < goal && after.today >= goal) news.push(`🎉 本日のノルマ ${goal}問 達成！`);
-    const rank = rankOf(after.total).rank;
-    if (rank !== rankOf(before.total).rank) news.push(`${rank.emoji} 「${rank.name}」に昇進！`);
+    const news = recordAnswer({ subjectId: set.subjectId, setId: set.id, version: set.version, index: idx }, isCorrect);
     setBonus(news);
-    if (isCorrect) sfx.correct(currentCombo(next.answers));
-    else sfx.wrong();
-    if (news.length) sfx.bonus();
+    playAnswerSound(isCorrect, currentCombo(next.answers), news.length > 0);
   }
 
   function submit() {
@@ -218,35 +200,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
           </button>
         </div>
       ) : (
-        <section
-          className={`card relative overflow-hidden p-5 ${mine.isCorrect ? "animate-pop-in border-candy-mint bg-candy-mint-soft/50" : "animate-wiggle border-oops/50 bg-oops-soft"}`}
-          aria-live="polite"
-        >
-          {mine.isCorrect && <StarBurst />}
-          <p className={`relative text-2xl font-extrabold ${mine.isCorrect ? "text-candy-mint-deep" : "text-oops-deep"}`}>
-            {mine.isCorrect ? `⭕ ${PRAISE[idx % PRAISE.length]}` : `🌱 ${CHEER[idx % CHEER.length]}`}
-          </p>
-          {mine.isCorrect && combo >= 3 && <p className="relative mt-1 font-extrabold text-candy-yellow-deep">🔥 {combo}問連続正解！</p>}
-          {bonus.map((b) => (
-            <p key={b} className="relative mt-2 animate-pop-in rounded-2xl bg-candy-yellow-soft px-4 py-2 text-center font-extrabold text-candy-yellow-deep">
-              {b}
-            </p>
-          ))}
-          {mine.answer === SKIP_ANSWER && <p className="relative mt-1 text-sm font-bold text-ink-soft">答えを見たので、この問題は不正解として記録したよ。次はいける！</p>}
-          {!mine.isCorrect && (
-            <p className="relative mt-2 font-bold">
-              正解は <span className="rounded-lg bg-white px-2 py-0.5 text-candy-mint-deep">{answerLabel(qView, q.answer)}</span>
-            </p>
-          )}
-          <div className="relative mt-4 rounded-2xl bg-white p-4">
-            <p className="text-sm font-extrabold text-candy-purple-deep">💡 解説</p>
-            <p className="mt-1 whitespace-pre-wrap leading-relaxed"><RichText text={q.explanation} /></p>
-            {q.sourcePage && <p className="mt-2 text-xs font-bold text-ink-soft">📄 授業資料：{q.sourcePage}</p>}
-          </div>
-          <button className={`btn-pop ${isLast ? "pop-purple" : "pop-sky"} relative mt-4 w-full text-lg`} onClick={goNext}>
-            {isLast ? "🏆 結果を見る" : "次の問題へ ▶"}
-          </button>
-        </section>
+        <AnswerPanel q={q} mine={mine} seed={idx} combo={combo} bonus={bonus} nextLabel={isLast ? "🏆 結果を見る" : "次の問題へ ▶"} last={isLast} onNext={goNext} />
       )}
 
       {bonus.length > 0 && <Confetti count={28} />}

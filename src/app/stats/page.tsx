@@ -1,4 +1,4 @@
-import { listActiveSummaries, listSubjectsWithCounts } from "@/lib/quiz-registry";
+import { listActiveSummaries, listSubjectsWithCounts, toRefs } from "@/lib/quiz-registry";
 import { StatsView } from "./StatsView";
 
 export default function StatsPage() {
@@ -10,7 +10,7 @@ export default function StatsPage() {
       name,
       emoji,
       color,
-      sets: summaries.filter((x) => x.subjectId === id).map((x) => ({ id: x.id, version: x.version, questionCount: x.questionCount })),
+      sets: toRefs(summaries.filter((x) => x.subjectId === id)),
     }));
   return <StatsView subjects={subjects} />;
 }

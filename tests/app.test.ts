@@ -249,7 +249,7 @@ test("化合物いちらん：構造式の画像ファイルが存在する", as
   for (const c of f.compounds) for (const im of c.images) assert.ok(existsSync(`public${im.src}`), `${c.name}: ${im.src}`);
 });
 
-import { badges, conquered, currentCombo, longestStreak, rankOf, subjectLogFrom, subjectOfSet, subjectTotal, addToSubjectLog, totalAnswered } from "../src/lib/progress";
+import { addMark, badges, conquered, daysUntil, marksFrom, pace, weakItems, currentCombo, longestStreak, rankOf, subjectLogFrom, subjectOfSet, subjectTotal, addToSubjectLog, totalAnswered } from "../src/lib/progress";
 
 test("教科ごとの記録：過去の挑戦・途中の挑戦から補完し、古い分も数える", () => {
   let rec: SetRecord | null = null;
@@ -263,11 +263,28 @@ test("教科ごとの記録：過去の挑戦・途中の挑戦から補完し�
   assert.equal(totalAnswered(log, {}), 15 * 32 + 5);
 });
 
-test("制覇：公開中のバージョンで1回でも正解した問題を数える", () => {
-  const r = play(play(null, "1", 5).record, "2", 9).record;
+test("制覇と苦手：最後の結果で苦手が決まり、一度でも正解すれば制覇", () => {
+  const r = play(play(null, "1", 9).record, "2", 5).record; // 0〜4:正解 5〜8:前は正解・今回まちがい 9〜14:まちがい
   const sets = [{ id: "s", version: 1, questionCount: 15 }, { id: "t", version: 1, questionCount: 10 }];
-  assert.deepEqual(conquered(sets, new Map([["s", r]])), { done: 9, total: 25 });
-  assert.deepEqual(conquered([{ ...sets[0], version: 2 }], new Map([["s", r]])), { done: 0, total: 15 });
+  let m = marksFrom([r], []);
+  assert.deepEqual(conquered(sets, m), { done: 9, total: 25 });
+  assert.deepEqual(weakItems(sets, m).map((w) => w.index), [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]);
+  m = addMark(m, "s", 1, 9, true); // 再審議で正解
+  assert.equal(weakItems(sets, m).length, 9);
+  assert.equal(conquered(sets, m).done, 10);
+  m = addMark(m, "s", 1, 9, false); // またまちがえると苦手に戻るが、制覇は残る
+  assert.equal(weakItems(sets, m).length, 10);
+  assert.equal(conquered(sets, m).done, 10);
+  assert.deepEqual(weakItems([{ ...sets[0], version: 2 }], m), []);
+});
+
+test("試験日のカウントダウンとペース", () => {
+  const now = new Date(2026, 11, 29, 23, 50);
+  assert.equal(daysUntil("2026-12-29", now), 0);
+  assert.equal(daysUntil("2027-01-10", now), 12);
+  assert.equal(daysUntil("2026-12-28", now), -1);
+  assert.equal(pace(210, 12), 18);
+  assert.equal(pace(5, 0), 5);
 });
 
 test("連続正解・連続日数・役職・勲章", () => {
