@@ -1,0 +1,211 @@
+{
+  "id": "natural-products-2025-final-q7",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2025年度 本試験 問7 セサミン・ストリキニーネ・アカルボース ほか",
+  "lectureDate": null,
+  "group": "2025年度 本試験",
+  "published": true,
+  "sourceMaterial": "2025年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q02",
+      "type": "truefalse",
+      "prompt": "セサミンは、過酸化脂質の生成を抑制する。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2025本試験 問7"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "prompt": "ストリキニーネを含む生薬はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "附子"
+        },
+        {
+          "id": "b",
+          "text": "黄芩"
+        },
+        {
+          "id": "c",
+          "text": "ホミカ（馬銭子）"
+        },
+        {
+          "id": "d",
+          "text": "キナ皮"
+        }
+      ],
+      "answer": "c",
+      "explanation": "マチン科植物 Strychnos nux-vomica の種子 ==ホミカ（馬銭子）== です。",
+      "sourcePage": "2025本試験 問7"
+    },
+    {
+      "id": "q04",
+      "type": "fill",
+      "prompt": "ストリキニーネは [[blank]] 作用を有し、硬直性痙攣を引き起こす。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "中枢神経抑制"
+        },
+        {
+          "id": "b",
+          "text": "副交感神経遮断"
+        },
+        {
+          "id": "c",
+          "text": "中枢神経興奮"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==中枢神経興奮作用== です（「中枢神経抑制作用」はまちがい）。",
+      "sourcePage": "2025本試験 問7"
+    },
+    {
+      "id": "q05",
+      "type": "choice",
+      "prompt": "アカルボースの作用はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "α-グリコシダーゼ阻害"
+        },
+        {
+          "id": "b",
+          "text": "β-グリコシダーゼ阻害"
+        },
+        {
+          "id": "c",
+          "text": "HMG-CoA 還元酵素阻害"
+        },
+        {
+          "id": "d",
+          "text": "ノイラミニダーゼ阻害"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==α-グリコシダーゼ阻害作用== です（「β」はまちがい）。2023年度の模範解答では「α-グルコシダーゼ」と書かれています。",
+      "sourcePage": "2025本試験 問7"
+    },
+    {
+      "id": "q06",
+      "type": "truefalse",
+      "prompt": "アカルボースはオリゴ糖構造を有する抗生物質で、食直前の服用により食後の過血糖を改善する糖尿病治療薬である。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2025本試験 問7"
+    },
+    {
+      "id": "q07",
+      "type": "choice",
+      "prompt": "キナ皮に含まれるキニーネの用途はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "抗不整脈薬"
+        },
+        {
+          "id": "b",
+          "text": "片頭痛治療薬"
+        },
+        {
+          "id": "c",
+          "text": "抗マラリア薬"
+        },
+        {
+          "id": "d",
+          "text": "抗がん剤"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==抗マラリア薬== です（「抗不整脈薬」はまちがい）。2022年度 本試験 問6 でも同じ誤りが出題されています。",
+      "sourcePage": "2025本試験 問7"
+    },
+    {
+      "id": "q08",
+      "type": "truefalse",
+      "prompt": "キニーネは、キノリンアルカロイドであるキナアルカロイド（シンコナアルカロイド）に分類される。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2025本試験 問7"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "prompt": "アミグダリンが分解されたとき、マンデロニトリルから生じる 2 つの化合物はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ベンズアルデヒドと青酸（シアン化水素）"
+        },
+        {
+          "id": "b",
+          "text": "ベンズアルデヒドとジアゾメタン"
+        },
+        {
+          "id": "c",
+          "text": "グルコースとジアゾメタン"
+        },
+        {
+          "id": "d",
+          "text": "安息香酸とアンモニア"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==青酸（シアン化水素）== です（「ジアゾメタン」はまちがい）。",
+      "sourcePage": "2025本試験 問7"
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "prompt": "ウメの種子に含まれるアミグダリンは、酵素 [[blank]] によりグルコースとマンデロニトリルに分解される。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "コリンエステラーゼ"
+        },
+        {
+          "id": "b",
+          "text": "α-グリコシダーゼ"
+        },
+        {
+          "id": "c",
+          "text": "エムルシン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "酵素は ==エムルシン== です。",
+      "sourcePage": "2025本試験 問7"
+    }
+  ]
+}

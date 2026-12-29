@@ -42,7 +42,7 @@
       "type": "truefalse",
       "prompt": "タクロリムス水和物の母骨格は、酢酸－マロン酸経路で生合成される。",
       "answer": true,
-      "explanation": "**⭕ 正しい記述です**（試験の選択肢 C）。",
+      "explanation": "**⭕ 正しい記述です**。",
       "sourcePage": "2023中間 問4",
       "tags": [
         "pathway"
@@ -64,7 +64,7 @@
       "type": "truefalse",
       "prompt": "タクロリムス水和物の構造において、シクロヘキサン環が結合した二重結合の立体配置は E である。",
       "answer": true,
-      "explanation": "**⭕ 正しい記述です**（試験の選択肢 E）。",
+      "explanation": "**⭕ 正しい記述です**。",
       "sourcePage": "2023中間 問4",
       "tags": [
         "stereo"
@@ -73,9 +73,9 @@
     {
       "id": "q05",
       "type": "truefalse",
-      "prompt": "タクロリムス水和物の構造において、ピペリジン環にある指定された不斉炭素の絶対立体配置は R である。",
+      "prompt": "タクロリムス水和物の構造において、ピペリジン環にある不斉炭素の絶対立体配置は R である。",
       "answer": false,
-      "explanation": "**❌ 模範解答では S です。**試験では**「R」が誤り**として出されました。",
+      "explanation": "**❌ S です。**試験では**「R」が誤り**として出されました。",
       "sourcePage": "2023中間 問4",
       "tags": [
         "stereo"
@@ -193,7 +193,7 @@
         }
       ],
       "answer": "a",
-      "explanation": "**不斉炭素は 5 個です（試験の選択肢 E は正しい記述）。**",
+      "explanation": "**不斉炭素は 5 個です。**",
       "sourcePage": "2023中間 問4",
       "tags": [
         "stereo"
@@ -204,7 +204,7 @@
       "type": "truefalse",
       "prompt": "テトラサイクリン塩酸塩の構造において、ジメチルアミノ基が結合している母骨格の不斉炭素の絶対立体配置は R である。",
       "answer": false,
-      "explanation": "**❌ 模範解答では S です。**試験では**「R」が誤り**として出されました。",
+      "explanation": "**❌ S です。**試験では**「R」が誤り**として出されました。",
       "sourcePage": "2023中間 問4",
       "tags": [
         "stereo"

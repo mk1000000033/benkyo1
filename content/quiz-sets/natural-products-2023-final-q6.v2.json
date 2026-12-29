@@ -1,0 +1,168 @@
+{
+  "id": "natural-products-2023-final-q6",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2023年度 本試験 問6 ソラニン・セサミン・ストリキニーネ ほか",
+  "lectureDate": null,
+  "group": "2023年度 本試験",
+  "published": true,
+  "sourceMaterial": "2023年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q02",
+      "type": "truefalse",
+      "prompt": "ジャガイモには、食品衛生法により発芽防止目的に限り放射線照射が認められている。",
+      "tags": [
+        "basics"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q03",
+      "type": "fill",
+      "prompt": "ゴマの種子油に含まれるセサミンは [[blank]] であり、過酸化脂質の生成を抑制する。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "イソフラボン"
+        },
+        {
+          "id": "b",
+          "text": "リグナン"
+        },
+        {
+          "id": "c",
+          "text": "クマリン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==リグナン== です（「イソフラボン」はまちがい）。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "ホミカに含まれるストリキニーネの作用はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "中枢神経興奮作用（硬直性痙攣）"
+        },
+        {
+          "id": "b",
+          "text": "中枢神経抑制作用"
+        },
+        {
+          "id": "c",
+          "text": "副交感神経遮断作用"
+        },
+        {
+          "id": "d",
+          "text": "血液凝固阻害作用"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==中枢神経興奮作用== です（「中枢神経抑制作用」はまちがい）。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "ストリキニーネは、モノテルペンインドールアルカロイドである。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "アミグダリンが酵素エムルシンで分解されてできるマンデロニトリルは、さらに何に分解されるか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ベンズアルデヒドとジアゾメタン"
+        },
+        {
+          "id": "b",
+          "text": "グルコースとジアゾメタン"
+        },
+        {
+          "id": "c",
+          "text": "ベンズアルデヒドとシアン化水素（青酸）"
+        },
+        {
+          "id": "d",
+          "text": "安息香酸とアンモニア"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==シアン化水素（青酸）== です（「ジアゾメタン」はまちがい）。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q07",
+      "type": "truefalse",
+      "prompt": "アミグダリンは、バラ科 Prunus 属植物の種子に含まれている。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "コカノキ科植物コカの葉に含まれるコカインがもつ骨格はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トロパン骨格"
+        },
+        {
+          "id": "b",
+          "text": "キノリン骨格"
+        },
+        {
+          "id": "c",
+          "text": "イソキノリン骨格"
+        },
+        {
+          "id": "d",
+          "text": "インドール骨格"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==トロパン骨格== です（「キノリン骨格」はまちがい）。",
+      "sourcePage": "2023本試験 問6"
+    },
+    {
+      "id": "q09",
+      "type": "truefalse",
+      "prompt": "コカインは疲労感消失作用を有するが、幻覚作用や中枢作用の依存性があるため麻薬に指定されている。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2023本試験 問6"
+    }
+  ]
+}

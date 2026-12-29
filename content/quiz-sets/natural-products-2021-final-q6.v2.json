@@ -1,0 +1,179 @@
+{
+  "id": "natural-products-2021-final-q6",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2021年度 本試験 問6 ソラニン・エメチン・ジクマロール ほか",
+  "lectureDate": null,
+  "group": "2021年度 本試験",
+  "published": true,
+  "sourceMaterial": "2021年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q02",
+      "type": "choice",
+      "prompt": "トコンの成分エメチンとセファエリンの用途として正しいものはどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "鎮吐薬・アメーバ赤痢治療薬"
+        },
+        {
+          "id": "b",
+          "text": "催吐薬・抗マラリア薬"
+        },
+        {
+          "id": "c",
+          "text": "催吐薬・アメーバ赤痢治療薬"
+        },
+        {
+          "id": "d",
+          "text": "鎮咳薬・止瀉薬"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==催吐薬== です（「鎮吐薬」はまちがい）。",
+      "sourcePage": "2021本試験 問6"
+    },
+    {
+      "id": "q03",
+      "type": "truefalse",
+      "prompt": "トコンは、アカネ科植物 Cephaelis ipecacuanha を基原とする。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2021本試験 問6"
+    },
+    {
+      "id": "q04",
+      "type": "fill",
+      "prompt": "ジクマロールは [[blank]] 作用を示すので、これをもとにワーファリンが創製された。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "血液凝固"
+        },
+        {
+          "id": "b",
+          "text": "血液凝固阻害"
+        },
+        {
+          "id": "c",
+          "text": "催吐"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==血液凝固阻害作用== です（「血液凝固作用」はまちがい）。",
+      "sourcePage": "2021本試験 問6"
+    },
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "ジクマロールは、ムラサキウマゴヤシなどの牧草が腐敗したときに生成する。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2021本試験 問6"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "ダイオウ・センナが分類される薬はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "止瀉薬"
+        },
+        {
+          "id": "b",
+          "text": "鎮咳薬"
+        },
+        {
+          "id": "c",
+          "text": "瀉下薬"
+        },
+        {
+          "id": "d",
+          "text": "催吐薬"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==瀉下薬== です（「止瀉薬」はまちがい）。",
+      "sourcePage": "2021本試験 問6"
+    },
+    {
+      "id": "q07",
+      "type": "truefalse",
+      "prompt": "センノシド類は二量体型で、腸内細菌により単量体のアンスロン型となって作用する。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2021本試験 問6"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "コカインの分類として正しいものはどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トロパン骨格を有するアルカロイド"
+        },
+        {
+          "id": "b",
+          "text": "トロパン骨格を有するフラボノイド"
+        },
+        {
+          "id": "c",
+          "text": "キノリン骨格を有するアルカロイド"
+        },
+        {
+          "id": "d",
+          "text": "トロパン骨格を有するリグナン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==アルカロイド== です（「フラボノイド」はまちがい）。",
+      "sourcePage": "2021本試験 問6"
+    },
+    {
+      "id": "q09",
+      "type": "truefalse",
+      "prompt": "コカインは疲労感消失作用を有するが、幻覚作用や中枢作用の依存性があるため麻薬に指定されている。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2021本試験 問6"
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "prompt": "ベルベリンは殺菌性「止瀉」作用、ダイオウ・センナは「瀉下」薬である。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。==止瀉＝下痢を止める==、==瀉下＝便を出す== で、逆の作用です。",
+      "sourcePage": "2021本試験 問6"
+    }
+  ]
+}

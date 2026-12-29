@@ -1,0 +1,268 @@
+{
+  "id": "natural-products-2022-final-q5",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2022年度 本試験 問5 テトロドトキシン・ジベレリン・プラバスタチン ほか",
+  "lectureDate": null,
+  "group": "2022年度 本試験",
+  "published": true,
+  "sourceMaterial": "2022年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "フグの臓や卵巣などに含まれる猛毒はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "アコニチン"
+        },
+        {
+          "id": "b",
+          "text": "ソラニン"
+        },
+        {
+          "id": "c",
+          "text": "テトロドトキシン"
+        },
+        {
+          "id": "d",
+          "text": "ブファリン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "答えは ==テトロドトキシン== です。",
+      "sourcePage": "2022本試験 問5"
+    },
+    {
+      "id": "q02",
+      "type": "fill",
+      "prompt": "テトロドトキシンは、神経や筋肉細胞の [[blank]] チャネルに結合し、細胞外からの流入をブロックする。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "Na⁺（ナトリウムイオン）"
+        },
+        {
+          "id": "b",
+          "text": "K⁺（カリウムイオン）"
+        },
+        {
+          "id": "c",
+          "text": "Ca²⁺（カルシウムイオン）"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==Na⁺（ナトリウムイオン）== です。",
+      "sourcePage": "2022本試験 問5"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "prompt": "イネ馬鹿苗病の原因物質として単離され、種なしブドウの生産に応用される植物の成長ホルモンはどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ジベレリン"
+        },
+        {
+          "id": "b",
+          "text": "オーキシン"
+        },
+        {
+          "id": "c",
+          "text": "アルテミシニン"
+        },
+        {
+          "id": "d",
+          "text": "パクリタキセル"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==ジベレリン== 類です。",
+      "sourcePage": "2022本試験 問5"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "いわゆるスタチン系と呼ばれる化合物はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "タクロリムス"
+        },
+        {
+          "id": "b",
+          "text": "ペニシリン G"
+        },
+        {
+          "id": "c",
+          "text": "アカルボース"
+        },
+        {
+          "id": "d",
+          "text": "プラバスタチン"
+        }
+      ],
+      "answer": "d",
+      "explanation": "答えは ==プラバスタチン== です。",
+      "sourcePage": "2022本試験 問5"
+    },
+    {
+      "id": "q05",
+      "type": "choice",
+      "prompt": "プラバスタチン自身が生合成される経路と、プラバスタチンが阻害するコレステロールの生合成経路の組み合わせはどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "E：メバロン酸 ／ F：酢酸–マロン酸"
+        },
+        {
+          "id": "b",
+          "text": "E：シキミ酸 ／ F：メバロン酸"
+        },
+        {
+          "id": "c",
+          "text": "E：酢酸–マロン酸 ／ F：メバロン酸"
+        },
+        {
+          "id": "d",
+          "text": "E：酢酸–マロン酸 ／ F：シキミ酸"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==酢酸–マロン酸== 経路で作られ、==メバロン酸== 経路の初期段階にある HMG-CoA 還元酵素を阻害します。",
+      "sourcePage": "2022本試験 問5"
+    },
+    {
+      "id": "q06",
+      "type": "fill",
+      "prompt": "プラバスタチンは HMG-CoA 還元酵素を阻害するので、[[blank]] の治療薬として用いられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "高脂血症（脂質異常症）"
+        },
+        {
+          "id": "b",
+          "text": "糖尿病"
+        },
+        {
+          "id": "c",
+          "text": "痛風"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==高脂血症（脂質異常症）== です。",
+      "sourcePage": "2022本試験 問5"
+    },
+    {
+      "id": "q07",
+      "type": "choice",
+      "prompt": "ブファリンを成分とする動物性生薬はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "蟾酥（センソ）"
+        },
+        {
+          "id": "b",
+          "text": "牛黄（ゴオウ）"
+        },
+        {
+          "id": "c",
+          "text": "附子（ブシ）"
+        },
+        {
+          "id": "d",
+          "text": "麻黄（マオウ）"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==蟾酥（センソ）== です。",
+      "sourcePage": "2022本試験 問5"
+    },
+    {
+      "id": "q08",
+      "type": "fill",
+      "prompt": "ブファリンは [[blank]] 作用を有する。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "強心"
+        },
+        {
+          "id": "b",
+          "text": "鎮咳"
+        },
+        {
+          "id": "c",
+          "text": "免疫抑制"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==強心== です。",
+      "sourcePage": "2022本試験 問5"
+    },
+    {
+      "id": "q09",
+      "type": "fill",
+      "prompt": "オセルタミビルリン酸塩（タミフル）は [[blank]] の誘導体であり、インフルエンザウイルスのノイラミニダーゼを阻害する。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "シアル酸"
+        },
+        {
+          "id": "b",
+          "text": "シキミ酸"
+        },
+        {
+          "id": "c",
+          "text": "グルクロン酸"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==シアル酸== です。",
+      "sourcePage": "2022本試験 問5"
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "prompt": "プラバスタチンは、メバロン酸経路により生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "answer": false,
+      "explanation": "×。プラバスタチン自身は ==酢酸–マロン酸経路== で作られます。阻害するのがメバロン酸経路です。",
+      "sourcePage": "2022本試験 問5"
+    }
+  ]
+}

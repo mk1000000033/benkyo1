@@ -1,0 +1,193 @@
+{
+  "id": "natural-products-2024-final-q4",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2024年度 本試験 問4 エルゴタミンとイリノテカン",
+  "lectureDate": null,
+  "group": "2024年度 本試験",
+  "published": true,
+  "sourceMaterial": "2024年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q02",
+      "type": "truefalse",
+      "prompt": "エルゴタミンは片頭痛治療薬として用いられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2024本試験 問4"
+    },
+    {
+      "id": "q03",
+      "type": "truefalse",
+      "prompt": "エルゴタミンの作用機序は、血管平滑筋収縮作用である。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2024本試験 問4"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "エルゴタミンの由来として正しいものはどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ピロリ菌がライ麦に寄生してできた菌核の代謝物"
+        },
+        {
+          "id": "b",
+          "text": "ケシの未熟な果実の乳液"
+        },
+        {
+          "id": "c",
+          "text": "麦角菌がライ麦に寄生してできた菌核の代謝物"
+        },
+        {
+          "id": "d",
+          "text": "イチイ科植物の樹皮"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==麦角菌== です（「ピロリ菌」はまちがい）。",
+      "sourcePage": "2024本試験 問4"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "prompt": "エルゴタミンの母骨格は、[[blank]] とメバロン酸由来の C5 ユニットで生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "チロシン"
+        },
+        {
+          "id": "b",
+          "text": "オルニチン"
+        },
+        {
+          "id": "c",
+          "text": "トリプトファン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==トリプトファン== です（「チロシン」はまちがい）。",
+      "sourcePage": "2024本試験 問4"
+    },
+    {
+      "id": "q07",
+      "type": "truefalse",
+      "prompt": "イリノテカンは抗癌剤として用いられ、その作用機序は DNA トポイソメラーゼ I 阻害である。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。2022年度は「II 阻害」が誤りとして出題されました。",
+      "sourcePage": "2024本試験 問4"
+    },
+    {
+      "id": "q08",
+      "type": "fill",
+      "prompt": "イリノテカンの開発の基となった天然有機化合物は [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ポドフィロトキシン"
+        },
+        {
+          "id": "b",
+          "text": "パクリタキセル"
+        },
+        {
+          "id": "c",
+          "text": "カンプトテシン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==カンプトテシン== です。",
+      "sourcePage": "2024本試験 問4"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "prompt": "カンプトテシンの分類として正しいものはどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トリプトファン由来のイソキノリンアルカロイド"
+        },
+        {
+          "id": "b",
+          "text": "トリプトファン由来のキノリンアルカロイド"
+        },
+        {
+          "id": "c",
+          "text": "チロシン由来のイソキノリンアルカロイド"
+        },
+        {
+          "id": "d",
+          "text": "オルニチン由来のトロパンアルカロイド"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==キノリン== アルカロイドです（「イソキノリン」はまちがい）。",
+      "sourcePage": "2024本試験 問4"
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "prompt": "イリノテカンの構造中の不斉炭素の絶対立体配置は R である。",
+      "tags": [
+        "stereo"
+      ],
+      "answer": false,
+      "explanation": "×。==S== です（「R」はまちがい）。",
+      "sourcePage": "2024本試験 問4"
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "prompt": "エルゴタミンの環状トリペプチド部分を構成するアミノ酸の組み合わせはどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "D-Ala・D-Trp・D-Pro"
+        },
+        {
+          "id": "b",
+          "text": "D-Leu・D-Phe・D-Val"
+        },
+        {
+          "id": "c",
+          "text": "D-Ala・D-Phe・D-Pro"
+        },
+        {
+          "id": "d",
+          "text": "D-Ala・D-Tyr・D-Ser"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==D-Ala・D-Phe・D-Pro== の環状トリペプチドです。構造式のベンジル基（ベンゼン環つき CH₂）が Phe 由来です。",
+      "sourcePage": "2024本試験 問4"
+    }
+  ]
+}

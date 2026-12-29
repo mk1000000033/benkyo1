@@ -1,0 +1,344 @@
+{
+  "id": "natural-products-2021-final-q2",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2021年度 本試験 問2 フェニルプロパノイドとリグナン",
+  "lectureDate": null,
+  "group": "2021年度 本試験",
+  "published": true,
+  "sourceMaterial": "2021年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "芳香環に C₃ 基が結合した C₆–C₃ 骨格をもつ化合物群の総称はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "フラボノイド"
+        },
+        {
+          "id": "b",
+          "text": "テルペノイド"
+        },
+        {
+          "id": "c",
+          "text": "ポリケチド"
+        },
+        {
+          "id": "d",
+          "text": "フェニルプロパノイド"
+        }
+      ],
+      "answer": "d",
+      "explanation": "答えは ==フェニルプロパノイド== です。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q02",
+      "type": "choice",
+      "prompt": "丁子のオイゲノールや茴香のアネトールと並ぶ単純なフェニルプロパノイドで、シンナムアルデヒドを含む生薬はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "大黄"
+        },
+        {
+          "id": "b",
+          "text": "甘草"
+        },
+        {
+          "id": "c",
+          "text": "桂皮"
+        },
+        {
+          "id": "d",
+          "text": "黄芩"
+        }
+      ],
+      "answer": "c",
+      "explanation": "答えは ==桂皮（ケイヒ）== です。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q03",
+      "type": "fill",
+      "prompt": "シンナムアルデヒド（C₉H₈O）は、ベンゼン環に –CH=CH–[[blank]] がついた構造である。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "CHO"
+        },
+        {
+          "id": "b",
+          "text": "COOH"
+        },
+        {
+          "id": "c",
+          "text": "CH₂OH"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==ベンゼン環–CH=CH–CHO== です。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "セリ科植物に広く分布し、光増感作用を有するキサントトキシンの母核はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "クマリン"
+        },
+        {
+          "id": "b",
+          "text": "リグナン"
+        },
+        {
+          "id": "c",
+          "text": "フラボン"
+        },
+        {
+          "id": "d",
+          "text": "キノリン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==クマリン== です。複素環を形成しているフェニルプロパノイドの一種です。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "prompt": "キサントトキシンは、[[blank]] 治療薬メトキサレンとして用いられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "尋常性白斑"
+        },
+        {
+          "id": "b",
+          "text": "片頭痛"
+        },
+        {
+          "id": "c",
+          "text": "高脂血症"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==尋常性白斑== 治療薬です。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "フェニルプロパノイドが 2 分子結合したものの総称はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "リグニン"
+        },
+        {
+          "id": "b",
+          "text": "クマリン"
+        },
+        {
+          "id": "c",
+          "text": "リグナン"
+        },
+        {
+          "id": "d",
+          "text": "イソフラボン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "答えは ==リグナン== です。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q07",
+      "type": "fill",
+      "prompt": "サプリメントとして販売されている胡麻の典型的なリグナンは [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "セサミン"
+        },
+        {
+          "id": "b",
+          "text": "ポドフィロトキシン"
+        },
+        {
+          "id": "c",
+          "text": "オイゲノール"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==セサミン== です。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "北米原産のメギ科植物で、根茎が「〇〇根（コン）」とよばれ、樹脂が瀉下薬として用いられる植物はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ポドフィルム"
+        },
+        {
+          "id": "b",
+          "text": "コガネバナ"
+        },
+        {
+          "id": "c",
+          "text": "コカ"
+        },
+        {
+          "id": "d",
+          "text": "マオウ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==ポドフィルム== です。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "prompt": "ポドフィルム根・ポドフィルム脂に含まれる有毒成分で、リグナンに分類されるはどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "セサミン"
+        },
+        {
+          "id": "b",
+          "text": "エトポシド"
+        },
+        {
+          "id": "c",
+          "text": "メトキサレン"
+        },
+        {
+          "id": "d",
+          "text": "ポドフィロトキシン"
+        }
+      ],
+      "answer": "d",
+      "explanation": "答えは ==ポドフィロトキシン== です。抗腫瘍作用があり、ここから ==エトポシド== が創製されました。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "prompt": "エトポシドの作用機序はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "I 型 DNA トポイソメラーゼを阻害する"
+        },
+        {
+          "id": "b",
+          "text": "微小管の脱重合を阻害する"
+        },
+        {
+          "id": "c",
+          "text": "II 型 DNA トポイソメラーゼと複合体を形成し、DNA の複製を阻害する"
+        },
+        {
+          "id": "d",
+          "text": "HMG-CoA 還元酵素を阻害する"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==II 型 DNA トポイソメラーゼ== と複合体を形成し、DNA の複製を阻害します。肺小細胞癌・悪性リンパ腫などに用いられます。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q11",
+      "type": "fill",
+      "prompt": "高等木本植物の植物繊維で、フェニルプロパノイドが多分子重合した高分子は [[blank]] である。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "リグニン"
+        },
+        {
+          "id": "b",
+          "text": "リグナン"
+        },
+        {
+          "id": "c",
+          "text": "セルロース"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==リグニン== です。",
+      "sourcePage": "2021本試験 問2"
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "prompt": "フェニルプロパノイドの共通の前駆体と、経由する芳香族アミノ酸の組み合わせはどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "シキミ酸 ／ フェニルアラニン"
+        },
+        {
+          "id": "b",
+          "text": "メバロン酸 ／ フェニルアラニン"
+        },
+        {
+          "id": "c",
+          "text": "シキミ酸 ／ トリプトファン"
+        },
+        {
+          "id": "d",
+          "text": "アセチル CoA ／ チロシン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==シキミ酸==（シキミ酸経路）、==フェニルアラニン==（とチロシン）を経て生合成されます。",
+      "sourcePage": "2021本試験 問2"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "natural-products-2022-final-q6",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2022年度 本試験 問6 パクリタキセル・バイカリン・キニーネ ほか",
+  "lectureDate": null,
+  "group": "2022年度 本試験",
+  "published": true,
+  "sourceMaterial": "2022年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "パクリタキセルの作用として正しいものはどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "チューブリンに結合して微小管の重合を阻害する"
+        },
+        {
+          "id": "b",
+          "text": "DNA トポイソメラーゼ I を阻害する"
+        },
+        {
+          "id": "c",
+          "text": "HMG-CoA 還元酵素を阻害する"
+        },
+        {
+          "id": "d",
+          "text": "チューブリンに結合して微小管の脱重合を阻害する"
+        }
+      ],
+      "answer": "d",
+      "explanation": "==脱重合阻害== です（「重合阻害」はまちがい）。",
+      "sourcePage": "2022本試験 問6"
+    },
+    {
+      "id": "q02",
+      "type": "truefalse",
+      "prompt": "パクリタキセルは、イチイ科植物 Taxus brevifolia の樹皮から得られ、抗悪性腫瘍薬として用いられている。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2022本試験 問6"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "prompt": "バイカリンを主活性成分とする、シソ科コガネバナの根由来の生薬はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "オウバク"
+        },
+        {
+          "id": "b",
+          "text": "オウゴン"
+        },
+        {
+          "id": "c",
+          "text": "オウレン"
+        },
+        {
+          "id": "d",
+          "text": "カンゾウ"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==オウゴン（黄芩）== です（「オウバク」はまちがい）。",
+      "sourcePage": "2022本試験 問6"
+    },
+    {
+      "id": "q04",
+      "type": "truefalse",
+      "prompt": "バイカリンは、緩下・利尿・抗炎症・抗アレルギー作用を有する。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2022本試験 問6"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "prompt": "キナ皮に含まれるキニーネは、キノリンアルカロイドであるキナアルカロイドに分類され、[[blank]] として用いられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "抗不整脈薬"
+        },
+        {
+          "id": "b",
+          "text": "抗マラリア薬"
+        },
+        {
+          "id": "c",
+          "text": "抗がん薬"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==抗マラリア薬== です（「抗不整脈薬」はまちがい）。",
+      "sourcePage": "2022本試験 問6"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "クソニンジンに含まれるアルテミシニンがもつ構造はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ジテルペンペルオキシド構造"
+        },
+        {
+          "id": "b",
+          "text": "トロポロン構造"
+        },
+        {
+          "id": "c",
+          "text": "セスキテルペンペルオキシド構造"
+        },
+        {
+          "id": "d",
+          "text": "β-ラクタム構造"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==セスキテルペン== ペルオキシド構造です（「ジテルペン」はまちがい）。",
+      "sourcePage": "2022本試験 問6"
+    },
+    {
+      "id": "q07",
+      "type": "truefalse",
+      "prompt": "アルテミシニンは抗マラリア活性を示す。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2022本試験 問6"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "加工附子で修治によりアコニチンが減毒される反応はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "加水分解反応"
+        },
+        {
+          "id": "b",
+          "text": "還元反応"
+        },
+        {
+          "id": "c",
+          "text": "酸化反応"
+        },
+        {
+          "id": "d",
+          "text": "メチル化反応"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==加水分解反応== です（「還元反応」はまちがい）。エステル結合が加水分解されます。",
+      "sourcePage": "2022本試験 問6"
+    },
+    {
+      "id": "q09",
+      "type": "truefalse",
+      "prompt": "トリカブト Aconitum sp. は、キンポウゲ科植物である。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2022本試験 問6"
+    }
+  ]
+}

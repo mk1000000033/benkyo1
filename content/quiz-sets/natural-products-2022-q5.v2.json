@@ -1,0 +1,202 @@
+{
+  "id": "natural-products-2022-q5",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2022年度 大問5 ドキソルビシン塩酸塩・プラバスタチンナトリウム",
+  "lectureDate": null,
+  "group": "📦 中間試験（保管）",
+  "published": true,
+  "sourceMaterial": "2022年度 天然物化学 中間試験（問題用紙・模範解答）とユーザー作成の知識データ",
+  "questions": [
+    {
+      "id": "q02",
+      "type": "choice",
+      "prompt": "ドキソルビシン塩酸塩の用途はどれか。",
+      "tags": [
+        "mechanism",
+        "antibiotic"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "抗悪性腫瘍薬（抗がん剤）"
+        },
+        {
+          "id": "b",
+          "text": "抗菌薬"
+        },
+        {
+          "id": "c",
+          "text": "脂質異常症治療薬"
+        },
+        {
+          "id": "d",
+          "text": "免疫抑制剤"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==抗悪性腫瘍薬（抗がん剤）==です。試験では**「抗菌薬」が誤り**として出されました。",
+      "sourcePage": "2022中間 問5"
+    },
+    {
+      "id": "q03",
+      "type": "truefalse",
+      "prompt": "ドキソルビシン塩酸塩の母骨格は、シキミ酸経路で生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "answer": false,
+      "explanation": "**❌ 酢酸－マロン酸経路です。**試験では**「シキミ酸経路」が誤り**として出されました。",
+      "sourcePage": "2022中間 問5"
+    },
+    {
+      "id": "q04",
+      "type": "fill",
+      "prompt": "ドキソルビシン塩酸塩の構造には、不斉炭素が [[blank]] 個存在する。",
+      "tags": [
+        "stereo"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "answer": "c",
+      "explanation": "**不斉炭素は 6 個です。**",
+      "sourcePage": "2022中間 問5"
+    },
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "ドキソルビシン塩酸塩の構造において、アミノ糖が結合している母骨格の不斉炭素の絶対立体配置は S である。",
+      "tags": [
+        "stereo"
+      ],
+      "answer": true,
+      "explanation": "**⭕ 正しい記述です**。",
+      "sourcePage": "2022中間 問5"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "プラバスタチンナトリウムの用途はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "脂質異常症治療薬（抗高脂血症治療薬）"
+        },
+        {
+          "id": "b",
+          "text": "免疫抑制剤"
+        },
+        {
+          "id": "c",
+          "text": "抗菌薬"
+        },
+        {
+          "id": "d",
+          "text": "抗悪性腫瘍薬"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==脂質異常症治療薬==です。試験では**「免疫抑制剤」が誤り**として出されました。",
+      "sourcePage": "2022中間 問5"
+    },
+    {
+      "id": "q07",
+      "type": "truefalse",
+      "prompt": "プラバスタチンナトリウムの作用機序は、HMG-CoA還元酵素阻害である。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "**⭕ 正しい記述です**。",
+      "sourcePage": "2022中間 問5"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "プラバスタチンナトリウムの母骨格の生合成経路はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "メバロン酸経路"
+        },
+        {
+          "id": "b",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "c",
+          "text": "酢酸－マロン酸経路"
+        },
+        {
+          "id": "d",
+          "text": "シキミ酸経路と酢酸－マロン酸経路の複合経路"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==酢酸－マロン酸経路==です。試験では**「メバロン酸経路」が誤り**として出されました。",
+      "sourcePage": "2022中間 問5"
+    },
+    {
+      "id": "q09",
+      "type": "truefalse",
+      "prompt": "プラバスタチンナトリウムの構造において、2-メチルブタン酸がエステル結合している母骨格の不斉炭素の立体配置は R である。",
+      "tags": [
+        "stereo"
+      ],
+      "answer": false,
+      "explanation": "**❌ S です。**試験では**「R」が誤り**として出されました。",
+      "sourcePage": "2022中間 問5"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "prompt": "ドキソルビシン塩酸塩とプラバスタチンナトリウムに共通することはどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "母骨格が酢酸－マロン酸経路で生合成される"
+        },
+        {
+          "id": "b",
+          "text": "抗悪性腫瘍薬として用いられる"
+        },
+        {
+          "id": "c",
+          "text": "HMG-CoA還元酵素を阻害する"
+        },
+        {
+          "id": "d",
+          "text": "アミノ糖が結合している"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**どちらも母骨格は酢酸－マロン酸経路です。**用途は異なります。",
+      "sourcePage": "2022中間 問5"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 import { BLANK_JOIN, BLANK_TOKEN, type Question, type QuizSetFile } from "./quiz-types";
 
 /** 1セットの問題数（内容に合わせてこの範囲で決める） */
-export const MIN_QUESTIONS = 10;
+export const MIN_QUESTIONS = 1;
 export const MAX_QUESTIONS = 20;
 const ID_RE = /^[a-z0-9][a-z0-9-]{2,63}$/;
 

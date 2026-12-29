@@ -11,7 +11,7 @@
     {
       "id": "q01",
       "type": "choice",
-      "prompt": "グリチルリチン酸〈2〉の構造分類名（B群）はどれか。",
+      "prompt": "グリチルリチン酸の構造分類名はどれか。",
       "tags": [
         "structure"
       ],
@@ -34,13 +34,13 @@
         }
       ],
       "answer": "a",
-      "explanation": "==トリテルペン== です（B群 8）。",
+      "explanation": "==トリテルペン== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q02",
       "type": "fill",
-      "prompt": "グリチルリチン酸〈2〉の母骨格は [[blank]] で生合成される。",
+      "prompt": "グリチルリチン酸の母骨格は [[blank]] で生合成される。",
       "tags": [
         "pathway"
       ],
@@ -59,13 +59,13 @@
         }
       ],
       "answer": "c",
-      "explanation": "==イソプレノイド経路== です（C群 イ）。",
+      "explanation": "==イソプレノイド経路== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q03",
       "type": "choice",
-      "prompt": "センノシド〈3〉の構造分類名（B群）はどれか。",
+      "prompt": "センノシドの構造分類名はどれか。",
       "tags": [
         "structure"
       ],
@@ -88,13 +88,13 @@
         }
       ],
       "answer": "c",
-      "explanation": "==芳香族ポリケチド== です（B群 14）。",
+      "explanation": "==芳香族ポリケチド== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q04",
       "type": "fill",
-      "prompt": "センノシド〈3〉の母骨格は [[blank]] で生合成される。",
+      "prompt": "センノシドの母骨格は [[blank]] で生合成される。",
       "tags": [
         "pathway"
       ],
@@ -113,13 +113,13 @@
         }
       ],
       "answer": "c",
-      "explanation": "==酢酸–マロン酸経路== です（C群 ウ）。",
+      "explanation": "==酢酸–マロン酸経路== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q05",
       "type": "choice",
-      "prompt": "ノスカピン〈4〉の母骨格の生合成経路（C群）はどれか。",
+      "prompt": "ノスカピンの母骨格の生合成経路はどれか。",
       "tags": [
         "pathway"
       ],
@@ -142,13 +142,13 @@
         }
       ],
       "answer": "a",
-      "explanation": "イソキノリン系なので ==チロシン由来== です（C群 ソ）。",
+      "explanation": "イソキノリン系なので ==チロシン由来== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q06",
       "type": "choice",
-      "prompt": "ジクマロール〈5〉の構造分類名（B群）はどれか。",
+      "prompt": "ジクマロールの構造分類名はどれか。",
       "tags": [
         "structure"
       ],
@@ -171,13 +171,13 @@
         }
       ],
       "answer": "d",
-      "explanation": "==クマリン== です（B群 12）。",
+      "explanation": "==クマリン== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q07",
       "type": "fill",
-      "prompt": "ジクマロール〈5〉の母骨格は [[blank]] で生合成される。",
+      "prompt": "ジクマロールの母骨格は [[blank]] で生合成される。",
       "tags": [
         "pathway"
       ],
@@ -196,13 +196,13 @@
         }
       ],
       "answer": "c",
-      "explanation": "==シキミ酸経路== です（C群 ア）。",
+      "explanation": "==シキミ酸経路== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q08",
       "type": "choice",
-      "prompt": "ソラニン〈6〉の構造分類名（B群）はどれか。",
+      "prompt": "ソラニンの構造分類名はどれか。",
       "tags": [
         "structure"
       ],
@@ -225,13 +225,13 @@
         }
       ],
       "answer": "b",
-      "explanation": "==ステロイドアルカロイド== です（B群 25）。",
+      "explanation": "==ステロイドアルカロイド== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q09",
       "type": "choice",
-      "prompt": "ソラニン〈6〉の母骨格の生合成経路（C群）はどれか。",
+      "prompt": "ソラニンの母骨格の生合成経路はどれか。",
       "tags": [
         "pathway"
       ],
@@ -254,13 +254,13 @@
         }
       ],
       "answer": "a",
-      "explanation": "==イソプレノイド経路由来（プソイドアルカロイド）== です（C群 ト）。",
+      "explanation": "==イソプレノイド経路由来（プソイドアルカロイド）== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q10",
       "type": "fill",
-      "prompt": "セサミン〈7〉の母骨格は [[blank]] で生合成される。",
+      "prompt": "セサミンの母骨格は [[blank]] で生合成される。",
       "tags": [
         "pathway"
       ],
@@ -279,13 +279,13 @@
         }
       ],
       "answer": "c",
-      "explanation": "==シキミ酸経路== です（C群 ア）。",
+      "explanation": "==シキミ酸経路== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q11",
       "type": "choice",
-      "prompt": "ストリキニーネ〈8〉の母骨格の生合成経路（C群）はどれか。",
+      "prompt": "ストリキニーネの母骨格の生合成経路はどれか。",
       "tags": [
         "pathway"
       ],
@@ -308,13 +308,13 @@
         }
       ],
       "answer": "c",
-      "explanation": "==トリプトファン由来＋イソプレノイド経路== です（C群 セ）。",
+      "explanation": "==トリプトファン由来＋イソプレノイド経路== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q12",
       "type": "choice",
-      "prompt": "アミグダリン〈9〉の構造分類名（B群）はどれか。",
+      "prompt": "アミグダリンの構造分類名はどれか。",
       "tags": [
         "structure"
       ],
@@ -337,13 +337,13 @@
         }
       ],
       "answer": "b",
-      "explanation": "==青酸配糖体== です（B群 30。問題用紙の表記は「青酸配頭体」）。",
+      "explanation": "==青酸配糖体== です。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q13",
       "type": "choice",
-      "prompt": "アミグダリン〈9〉の母骨格の生合成経路（C群）はどれか。",
+      "prompt": "アミグダリンの母骨格の生合成経路はどれか。",
       "tags": [
         "pathway"
       ],
@@ -366,13 +366,13 @@
         }
       ],
       "answer": "a",
-      "explanation": "==アミノ酸経路（フェニルアラニン由来）== です（C群 コ）。マンデロニトリルの出発アミノ酸はフェニルアラニン（2022年度 本試験 問3【2】）。",
+      "explanation": "==アミノ酸経路（フェニルアラニン由来）== です。マンデロニトリルの出発アミノ酸はフェニルアラニン。",
       "sourcePage": "2023本試験 問7"
     },
     {
       "id": "q14",
       "type": "fill",
-      "prompt": "コカイン〈10〉の母骨格は、アミノ酸経路（[[blank]] 由来）で生合成される。",
+      "prompt": "コカインの母骨格は、アミノ酸経路（[[blank]] 由来）で生合成される。",
       "tags": [
         "pathway"
       ],
@@ -391,7 +391,7 @@
         }
       ],
       "answer": "c",
-      "explanation": "==オルニチン== 由来です（C群 キ）。",
+      "explanation": "==オルニチン== 由来です。",
       "sourcePage": "2023本試験 問7"
     }
   ]

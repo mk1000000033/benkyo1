@@ -27,7 +27,7 @@
         }
       ],
       "answer": "c",
-      "explanation": "エトポシドは==ポドフィロトキシン==を基に開発されました（問5 [A]）。",
+      "explanation": "エトポシドは==ポドフィロトキシン==を基に開発されました。",
       "sourcePage": "2024中間 問5",
       "tags": [
         "origin",
@@ -125,7 +125,7 @@
         }
       ],
       "answer": "c",
-      "explanation": "マイトマイシンC は==抗腫瘍==性抗生物質です（問5 [B]）。",
+      "explanation": "マイトマイシンC は==抗腫瘍==性抗生物質です。",
       "sourcePage": "2024中間 問5",
       "tags": [
         "antibiotic"
@@ -154,7 +154,7 @@
         }
       ],
       "answer": "a",
-      "explanation": "==β-グルカン==は免疫賦活作用を有します（問5 [C]）。",
+      "explanation": "==β-グルカン==は免疫賦活作用を有します。",
       "sourcePage": "2024中間 問5",
       "tags": [
         "mechanism",
@@ -165,7 +165,7 @@
     {
       "id": "q07",
       "type": "choice",
-      "prompt": "1-デオキシノジリマイシンが単離された植物（試験 問5 [D]）はどれか。",
+      "prompt": "1-デオキシノジリマイシンが単離された植物はどれか。",
       "options": [
         {
           "id": "a",
@@ -255,7 +255,7 @@
       "type": "truefalse",
       "prompt": "1-デオキシノジリマイシンは、腸管内の β-グルコシダーゼを阻害して食後の血糖値の上昇を抑える。",
       "answer": false,
-      "explanation": "**❌ 阻害するのは α-グルコシダーゼです（問5 [E]）。**",
+      "explanation": "**❌ 阻害するのは α-グルコシダーゼです。**",
       "sourcePage": "2024中間 問5",
       "tags": [
         "mechanism"
@@ -284,7 +284,7 @@
         }
       ],
       "answer": "d",
-      "explanation": "アフラトキシン類は ==Aspergillus== flavus などが産生するマイコトキシンです（問5 [F]）。",
+      "explanation": "アフラトキシン類は ==Aspergillus== flavus などが産生するマイコトキシンです。",
       "sourcePage": "2024中間 問5",
       "tags": [
         "origin"
@@ -320,7 +320,7 @@
         }
       ],
       "answer": "c",
-      "explanation": "ヤナギ属植物に含まれるのは==サリシン==です（問5 [G]・[H]）。",
+      "explanation": "ヤナギ属植物に含まれるのは==サリシン==です。",
       "sourcePage": "2024中間 問5",
       "tags": [
         "mechanism",
@@ -350,7 +350,7 @@
         }
       ],
       "answer": "a",
-      "explanation": "これらはアラキドン酸カスケード系の==シクロオキシゲナーゼ==を阻害することで作用を示します（問5 [I]）。",
+      "explanation": "これらはアラキドン酸カスケード系の==シクロオキシゲナーゼ==を阻害することで作用を示します。",
       "sourcePage": "2024中間 問5",
       "tags": [
         "mechanism"

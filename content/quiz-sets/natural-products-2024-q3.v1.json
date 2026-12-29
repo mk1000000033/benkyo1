@@ -100,7 +100,7 @@
       "type": "truefalse",
       "prompt": "ワルファリンカリウムの開発の基となった化合物は、スウィートクローバーの腐敗物から見つかったジクマロールである。",
       "answer": true,
-      "explanation": "**⭕ 正しい記述です**（試験の選択肢 E）。",
+      "explanation": "**⭕ 正しい記述です**。",
       "sourcePage": "2024中間 問3",
       "tags": [
         "origin"
@@ -180,7 +180,7 @@
       "type": "truefalse",
       "prompt": "プラバスタチンナトリウムの構造で、2-メチルブタン酸が結合している母骨格の不斉炭素の絶対立体配置は R である。",
       "answer": false,
-      "explanation": "**❌ 模範解答では S 配置です。**試験では**「R」が誤り**として出されました。",
+      "explanation": "**❌ S 配置です。**試験では**「R」が誤り**として出されました。",
       "sourcePage": "2024中間 問3",
       "tags": [
         "stereo"
@@ -245,7 +245,7 @@
       "type": "truefalse",
       "prompt": "アカルボースの構造には、マルトースの構造が含まれる。",
       "answer": true,
-      "explanation": "**⭕ 正しい記述です**（試験の選択肢 D）。",
+      "explanation": "**⭕ 正しい記述です**。",
       "sourcePage": "2024中間 問3",
       "tags": [
         "structure"
@@ -254,9 +254,9 @@
     {
       "id": "q12",
       "type": "truefalse",
-      "prompt": "アカルボースの左端のシクロヘキセン環で、窒素原子が結合した不斉炭素の絶対立体配置は R である。",
+      "prompt": "アカルボースのシクロヘキセン環で、窒素原子が結合した不斉炭素の絶対立体配置は R である。",
       "answer": false,
-      "explanation": "**❌ 模範解答では S 配置です。**試験では**「R」が誤り**として出されました。",
+      "explanation": "**❌ S 配置です。**試験では**「R」が誤り**として出されました。",
       "sourcePage": "2024中間 問3",
       "tags": [
         "stereo"

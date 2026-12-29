@@ -27,7 +27,7 @@
         }
       ],
       "answer": "a",
-      "explanation": "黄芩の主活性成分は==バイカリン==です（問6 [A]）。",
+      "explanation": "黄芩の主活性成分は==バイカリン==です。",
       "sourcePage": "2023中間 問6",
       "tags": [
         "mechanism",
@@ -68,7 +68,7 @@
         }
       ],
       "answer": "a",
-      "explanation": "大麻の主活性成分は ==THC== です（問6 [B]）。",
+      "explanation": "大麻の主活性成分は ==THC== です。",
       "sourcePage": "2023中間 問6",
       "tags": [
         "origin"
@@ -104,7 +104,7 @@
         }
       ],
       "answer": "a",
-      "explanation": "マイトマイシンC は==抗がん（抗腫瘍）==性抗生物質です（問6 [C]）。",
+      "explanation": "マイトマイシンC は==抗がん（抗腫瘍）==性抗生物質です。",
       "sourcePage": "2023中間 問6",
       "tags": [
         "origin",
@@ -134,7 +134,7 @@
         }
       ],
       "answer": "b",
-      "explanation": "β-グルカン類は==免疫賦活作用==を有するので、化学療法などと併用されます（問6 [D]）。",
+      "explanation": "β-グルカン類は==免疫賦活作用==を有するので、化学療法などと併用されます。",
       "sourcePage": "2023中間 問6",
       "tags": [
         "mechanism",
@@ -164,7 +164,7 @@
         }
       ],
       "answer": "a",
-      "explanation": "エリスロマイシンは==マクロライド系==抗生物質です（問6 [E]）。",
+      "explanation": "エリスロマイシンは==マクロライド系==抗生物質です。",
       "sourcePage": "2023中間 問6",
       "tags": [
         "antibiotic"
@@ -215,7 +215,7 @@
         }
       ],
       "answer": "b",
-      "explanation": "==D-マンニトール==は浸透圧性利尿薬として用いられます（問6 [F]）。",
+      "explanation": "==D-マンニトール==は浸透圧性利尿薬として用いられます。",
       "sourcePage": "2023中間 問6",
       "tags": [
         "mechanism"

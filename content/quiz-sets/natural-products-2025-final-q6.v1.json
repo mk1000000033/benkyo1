@@ -34,7 +34,7 @@
         }
       ],
       "answer": "d",
-      "explanation": "[A] は ==バイカリン== です（問6 1)）。",
+      "explanation": "答えは ==バイカリン== です。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -59,7 +59,7 @@
         }
       ],
       "answer": "b",
-      "explanation": "==アンレキサノクス== です（問6 1)）。",
+      "explanation": "==アンレキサノクス== です。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -70,7 +70,7 @@
         "mechanism"
       ],
       "answer": true,
-      "explanation": "正しい記述です（問6 1)）。",
+      "explanation": "正しい記述です。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -99,7 +99,7 @@
         }
       ],
       "answer": "a",
-      "explanation": "[B] は ==グリチルリチン酸== です（問6 2)）。",
+      "explanation": "答えは ==グリチルリチン酸== です。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -124,7 +124,7 @@
         }
       ],
       "answer": "b",
-      "explanation": "==甘味料== です（問6 2)）。",
+      "explanation": "==甘味料== です。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -153,7 +153,7 @@
         }
       ],
       "answer": "c",
-      "explanation": "[C] は ==テトラヒドロカンナビノール（THC）== です（問6 3)）。",
+      "explanation": "答えは ==テトラヒドロカンナビノール（THC）== です。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -182,7 +182,7 @@
         }
       ],
       "answer": "b",
-      "explanation": "[D] は ==エフェドリン== です（問6 4)）。",
+      "explanation": "答えは ==エフェドリン== です。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -207,7 +207,7 @@
         }
       ],
       "answer": "b",
-      "explanation": "==長井長義== です（問6 4)）。",
+      "explanation": "==長井長義== です。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -236,7 +236,7 @@
         }
       ],
       "answer": "d",
-      "explanation": "[E] は ==ジャガイモ== です（問6 5)）。2021・2023年度 本試験では「タマネギ」が誤りとして出題されました。",
+      "explanation": "答えは ==ジャガイモ== です。2021・2023年度 本試験では「タマネギ」が誤りとして出題されました。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -261,7 +261,7 @@
         }
       ],
       "answer": "b",
-      "explanation": "[F] は ==ソラニン== です（問6 5)）。",
+      "explanation": "答えは ==ソラニン== です。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -272,7 +272,7 @@
         "basics"
       ],
       "answer": true,
-      "explanation": "正しい記述です（問6 5)）。",
+      "explanation": "正しい記述です。",
       "sourcePage": "2025本試験 問6"
     },
     {
@@ -283,7 +283,7 @@
         "mechanism"
       ],
       "answer": false,
-      "explanation": "×。エフェドリンは ==交感神経== 興奮作用です。副交感神経興奮はフィゾスチグミン（問5）です。",
+      "explanation": "×。エフェドリンは ==交感神経== 興奮作用です。副交感神経興奮はフィゾスチグミンです。",
       "sourcePage": "2025本試験 問6"
     }
   ]

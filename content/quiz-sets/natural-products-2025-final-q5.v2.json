@@ -1,0 +1,240 @@
+{
+  "id": "natural-products-2025-final-q5",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2025年度 本試験 問5 カンプトテシンとフィゾスチグミン",
+  "lectureDate": null,
+  "group": "2025年度 本試験",
+  "published": true,
+  "sourceMaterial": "2025年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "カンプトテシンを基に創出された抗がん剤はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "タクロリムス"
+        },
+        {
+          "id": "b",
+          "text": "エトポシド"
+        },
+        {
+          "id": "c",
+          "text": "イリノテカン"
+        },
+        {
+          "id": "d",
+          "text": "パクリタキセル"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==イリノテカン== です（「タクロリムス」はまちがい）。",
+      "sourcePage": "2025本試験 問5"
+    },
+    {
+      "id": "q02",
+      "type": "choice",
+      "prompt": "カンプトテシンの作用機序はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "II 型 DNA トポイソメラーゼの阻害"
+        },
+        {
+          "id": "b",
+          "text": "I 型 DNA トポイソメラーゼの阻害"
+        },
+        {
+          "id": "c",
+          "text": "微小管の脱重合阻害"
+        },
+        {
+          "id": "d",
+          "text": "HMG-CoA 還元酵素の阻害"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==I 型== です（「II 型」はまちがい）。",
+      "sourcePage": "2025本試験 問5"
+    },
+    {
+      "id": "q03",
+      "type": "fill",
+      "prompt": "カンプトテシンは、[[blank]] を出発物質とするアミノ酸経路で生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トリプトファン"
+        },
+        {
+          "id": "b",
+          "text": "チロシン"
+        },
+        {
+          "id": "c",
+          "text": "オルニチン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==トリプトファン== です（「チロシン」はまちがい）。",
+      "sourcePage": "2025本試験 問5"
+    },
+    {
+      "id": "q04",
+      "type": "truefalse",
+      "prompt": "カンプトテシンの構造中には、キノリン環が含まれる。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2025本試験 問5"
+    },
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "カンプトテシンの構造で、ヒドロキシ基が結合している不斉炭素の絶対立体配置は R である。",
+      "tags": [
+        "stereo"
+      ],
+      "answer": false,
+      "explanation": "×。==S== です。",
+      "sourcePage": "2025本試験 問5"
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "II 型 DNA トポイソメラーゼを阻害する抗がん剤はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "イリノテカン"
+        },
+        {
+          "id": "b",
+          "text": "エトポシド"
+        },
+        {
+          "id": "c",
+          "text": "カンプトテシン"
+        },
+        {
+          "id": "d",
+          "text": "フィゾスチグミン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==エトポシド（ポドフィロトキシン由来）＝ II 型==、==カンプトテシン・イリノテカン ＝ I 型== と区別しよう。",
+      "sourcePage": "2025本試験 問5"
+    },
+    {
+      "id": "q07",
+      "type": "choice",
+      "prompt": "フィゾスチグミンを含む植物はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "マメ科のカラバルマメ"
+        },
+        {
+          "id": "b",
+          "text": "ヤボランジ"
+        },
+        {
+          "id": "c",
+          "text": "ナス科のジャガイモ"
+        },
+        {
+          "id": "d",
+          "text": "マチン科のホミカ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==カラバルマメ== です（「ヤボランジ」はまちがい）。",
+      "sourcePage": "2025本試験 問5"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "フィゾスチグミンの作用として正しいものはどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "コリンエステラーゼを可逆的に阻害し、副交感神経遮断作用を示す"
+        },
+        {
+          "id": "b",
+          "text": "Na⁺ チャネルをブロックする"
+        },
+        {
+          "id": "c",
+          "text": "交感神経興奮作用を示す"
+        },
+        {
+          "id": "d",
+          "text": "コリンエステラーゼを可逆的に阻害し、副交感神経興奮作用を示す"
+        }
+      ],
+      "answer": "d",
+      "explanation": "==副交感神経興奮作用== です（「副交感神経遮断作用」はまちがい）。",
+      "sourcePage": "2025本試験 問5"
+    },
+    {
+      "id": "q09",
+      "type": "fill",
+      "prompt": "フィゾスチグミンは [[blank]] から生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トリプトファン"
+        },
+        {
+          "id": "b",
+          "text": "チロシン"
+        },
+        {
+          "id": "c",
+          "text": "フェニルアラニン"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==トリプトファン== です（「チロシン」はまちがい）。",
+      "sourcePage": "2025本試験 問5"
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "prompt": "フィゾスチグミンは、その構造中にカルバモイル基を有する。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2025本試験 問5"
+    }
+  ]
+}

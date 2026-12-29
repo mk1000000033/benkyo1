@@ -11,7 +11,7 @@
     {
       "id": "q01",
       "type": "choice",
-      "prompt": "カビ Penicillium citrinum の中間体を原料に、放線菌で 6 位をヒドロキシル化して生産される医薬品（化合物 I）はどれか。",
+      "prompt": "カビ Penicillium citrinum の中間体を原料に、放線菌で 6 位をヒドロキシル化して生産される医薬品（化合物はどれか。",
       "tags": [
         "origin"
       ],
@@ -34,7 +34,7 @@
         }
       ],
       "answer": "a",
-      "explanation": "化合物 I は ==プラバスタチンナトリウム== です（問3【1】(ア)）。",
+      "explanation": "答えは ==プラバスタチンナトリウム== です。",
       "sourcePage": "2021本試験 問3"
     },
     {
@@ -59,7 +59,7 @@
         }
       ],
       "answer": "b",
-      "explanation": "==脂質異常症治療薬（高脂血症治療薬）== です（問3【1】(イ)）。",
+      "explanation": "==脂質異常症治療薬（高脂血症治療薬）== です。",
       "sourcePage": "2021本試験 問3"
     },
     {
@@ -88,7 +88,7 @@
         }
       ],
       "answer": "c",
-      "explanation": "==HMG-CoA 還元酵素の阻害== です（問3【1】(ウ)）。",
+      "explanation": "==HMG-CoA 還元酵素の阻害== です。",
       "sourcePage": "2021本試験 問3"
     },
     {
@@ -117,7 +117,7 @@
         }
       ],
       "answer": "b",
-      "explanation": "==酢酸–マロン酸経路== です（問3【1】(エ)）。",
+      "explanation": "==酢酸–マロン酸経路== です。",
       "sourcePage": "2021本試験 問3"
     },
     {
@@ -128,13 +128,13 @@
         "stereo"
       ],
       "answer": false,
-      "explanation": "×。==S== です（問3【1】(オ)）。",
+      "explanation": "×。==S== です。",
       "sourcePage": "2021本試験 問3"
     },
     {
       "id": "q06",
       "type": "choice",
-      "prompt": "問3【1】本文に出てくるスタチンのうち、全く構造が異なる合成薬はどれか。",
+      "prompt": "カビ由来のスタチンとは全く構造が異なる、合成薬のスタチンはどれか。",
       "tags": [
         "origin"
       ],
@@ -182,13 +182,13 @@
         }
       ],
       "answer": "b",
-      "explanation": "==トリプトファン== です（問3【2】(ア)）。",
+      "explanation": "==トリプトファン== です。",
       "sourcePage": "2021本試験 問3"
     },
     {
       "id": "q08",
       "type": "choice",
-      "prompt": "リゼルグ酸に D-Ala・D-Phe・D-Pro からなる環状トリペプチドが結合した化合物 I と、その用途の組み合わせはどれか。",
+      "prompt": "リゼルグ酸に D-Ala・D-Phe・D-Pro からなる環状トリペプチドが結合した化合物と、その用途の組み合わせはどれか。",
       "tags": [
         "mechanism"
       ],
@@ -211,13 +211,13 @@
         }
       ],
       "answer": "b",
-      "explanation": "==エルゴタミン（片頭痛薬）== です（問3【2】(イ)(ウ)）。",
+      "explanation": "==エルゴタミン（片頭痛薬）== です。",
       "sourcePage": "2021本試験 問3"
     },
     {
       "id": "q09",
       "type": "choice",
-      "prompt": "リゼルグ酸に (2S)-aminopropan-1-ol が結合した化合物 II と、その用途の組み合わせはどれか。",
+      "prompt": "リゼルグ酸に (2S)-aminopropan-1-ol が結合した化合物と、その用途の組み合わせはどれか。",
       "tags": [
         "mechanism"
       ],
@@ -240,13 +240,13 @@
         }
       ],
       "answer": "a",
-      "explanation": "==エルゴメトリン（子宮収縮薬）== です（問3【2】(エ)(オ)）。",
+      "explanation": "==エルゴメトリン（子宮収縮薬）== です。",
       "sourcePage": "2021本試験 問3"
     },
     {
       "id": "q10",
       "type": "fill",
-      "prompt": "リゼルグ酸に人為的にジエチルアミンを結合させた化合物 III の略称は [[blank]] である。",
+      "prompt": "リゼルグ酸に人為的にジエチルアミンを結合させた化合物 の略称は [[blank]] である。",
       "tags": [
         "origin"
       ],
@@ -265,7 +265,7 @@
         }
       ],
       "answer": "b",
-      "explanation": "==LSD== です（問3【2】(カ)）。",
+      "explanation": "==LSD== です。",
       "sourcePage": "2021本試験 問3"
     },
     {
@@ -276,7 +276,7 @@
         "structure"
       ],
       "answer": true,
-      "explanation": "正しい記述です（問3【2】本文）。2025年度にも同じ文で出題されています。",
+      "explanation": "正しい記述です。2025年度にも同じ文で出題されています。",
       "sourcePage": "2021本試験 問3"
     }
   ]

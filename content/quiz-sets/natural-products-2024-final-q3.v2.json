@@ -1,0 +1,301 @@
+{
+  "id": "natural-products-2024-final-q3",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2024年度 本試験 問3 センノシドとコカイン",
+  "lectureDate": null,
+  "group": "2024年度 本試験",
+  "published": true,
+  "sourceMaterial": "2024年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q01",
+      "type": "choice",
+      "prompt": "マメ科植物の小葉を基原とし、センノシドを主要成分とする生薬 はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "センナ"
+        },
+        {
+          "id": "b",
+          "text": "大黄"
+        },
+        {
+          "id": "c",
+          "text": "甘草"
+        },
+        {
+          "id": "d",
+          "text": "黄芩"
+        }
+      ],
+      "answer": "a",
+      "explanation": "答えは ==センナ== です。",
+      "sourcePage": "2024本試験 問3"
+    },
+    {
+      "id": "q02",
+      "type": "fill",
+      "prompt": "センナの主要成分で、腸内細菌によりレインアントロン（レインアンスロン）に代謝されて薬効を示す化合物は [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "バイカリン"
+        },
+        {
+          "id": "b",
+          "text": "センノシド"
+        },
+        {
+          "id": "c",
+          "text": "アミグダリン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "答えは ==センノシド== です。",
+      "sourcePage": "2024本試験 問3"
+    },
+    {
+      "id": "q03",
+      "type": "choice",
+      "prompt": "センノシドを主要成分とする、センナ以外のもう一つの生薬はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "附子"
+        },
+        {
+          "id": "b",
+          "text": "黄柏"
+        },
+        {
+          "id": "c",
+          "text": "大黄"
+        },
+        {
+          "id": "d",
+          "text": "麻黄"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==大黄（ダイオウ）== です。",
+      "sourcePage": "2024本試験 問3"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "センノシドの生合成経路はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "b",
+          "text": "酢酸–マロン酸経路"
+        },
+        {
+          "id": "c",
+          "text": "イソプレノイド経路"
+        },
+        {
+          "id": "d",
+          "text": "アミノ酸経路"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==酢酸–マロン酸経路== です。",
+      "sourcePage": "2024本試験 問3"
+    },
+    {
+      "id": "q06",
+      "type": "truefalse",
+      "prompt": "β-D-グルコースの安定ないす形（⁴C₁ 型）では、すべての OH がエクアトリアルになる。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。β-D-グルコースは ==OH がすべて横向き== です。",
+      "sourcePage": "2024本試験 問3"
+    },
+    {
+      "id": "q07",
+      "type": "choice",
+      "prompt": "Erythroxylum 属の葉に含まれ、疲労感消失作用があるが依存性があるため麻薬に指定されている化合物はどれか。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "エフェドリン"
+        },
+        {
+          "id": "b",
+          "text": "アトロピン"
+        },
+        {
+          "id": "c",
+          "text": "コカイン"
+        },
+        {
+          "id": "d",
+          "text": "モルヒネ"
+        }
+      ],
+      "answer": "c",
+      "explanation": "答えは ==コカイン== です。",
+      "sourcePage": "2024本試験 問3"
+    },
+    {
+      "id": "q08",
+      "type": "fill",
+      "prompt": "コカインを含む植物の科名は [[blank]] である。",
+      "tags": [
+        "origin"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ナス科"
+        },
+        {
+          "id": "b",
+          "text": "コカノキ科"
+        },
+        {
+          "id": "c",
+          "text": "ケシ科"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==コカノキ科== です。",
+      "sourcePage": "2024本試験 問3"
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "prompt": "コカインの骨格分類名はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トロパン骨格"
+        },
+        {
+          "id": "b",
+          "text": "キノリン骨格"
+        },
+        {
+          "id": "c",
+          "text": "イソキノリン骨格"
+        },
+        {
+          "id": "d",
+          "text": "インドール骨格"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==トロパン骨格== です。N–CH₃ が橋をかけた二環性の骨格です。",
+      "sourcePage": "2024本試験 問3"
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "prompt": "コカインの生合成の前駆体となるアミノ酸は [[blank]] である。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トリプトファン"
+        },
+        {
+          "id": "b",
+          "text": "オルニチン"
+        },
+        {
+          "id": "c",
+          "text": "チロシン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==オルニチン== です。",
+      "sourcePage": "2024本試験 問3"
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "prompt": "コカインで、安息香酸がエステル結合している不斉炭素の絶対立体配置はどれか。",
+      "tags": [
+        "stereo"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "R"
+        },
+        {
+          "id": "b",
+          "text": "不斉炭素ではない"
+        },
+        {
+          "id": "c",
+          "text": "S"
+        },
+        {
+          "id": "d",
+          "text": "ラセミ体"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==S== です。",
+      "sourcePage": "2024本試験 問3"
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "prompt": "コカインの考えられる立体異性体の数はどれか。",
+      "tags": [
+        "stereo"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "answer": "b",
+      "explanation": "不斉炭素は 4 つですが、橋かけ構造のため自由に組み合わせられないので ==2⁴⁻¹ ＝ 2³ ＝ 8== です。",
+      "sourcePage": "2024本試験 問3"
+    }
+  ]
+}

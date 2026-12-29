@@ -1,0 +1,186 @@
+{
+  "id": "natural-products-2023-final-q4",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2023年度 本試験 問4 アルテミシニンとペニシリン G",
+  "lectureDate": null,
+  "group": "2023年度 本試験",
+  "published": true,
+  "sourceMaterial": "2023年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q02",
+      "type": "truefalse",
+      "prompt": "アルテミシニンは、キク科ヨモギ属植物クソニンジンの主要成分である。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2023本試験 問4"
+    },
+    {
+      "id": "q03",
+      "type": "fill",
+      "prompt": "アルテミシニンは [[blank]] 活性を有する。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "抗アレルギー"
+        },
+        {
+          "id": "b",
+          "text": "抗真菌"
+        },
+        {
+          "id": "c",
+          "text": "抗マラリア"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==抗マラリア== です（「抗アレルギー」はまちがい）。",
+      "sourcePage": "2023本試験 問4"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "アルテミシニンの分類はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ジテルペン"
+        },
+        {
+          "id": "b",
+          "text": "モノテルペン"
+        },
+        {
+          "id": "c",
+          "text": "セスキテルペン"
+        },
+        {
+          "id": "d",
+          "text": "トリテルペン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==セスキテルペン== です（「ジテルペン」はまちがい）。",
+      "sourcePage": "2023本試験 問4"
+    },
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "アルテミシニンの構造中にはペルオキシド結合が含まれる。",
+      "tags": [
+        "structure"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2023本試験 問4"
+    },
+    {
+      "id": "q06",
+      "type": "truefalse",
+      "prompt": "アルテミシニンで、メチル基が結合している 3 つの不斉炭素の絶対立体配置はすべて R である。",
+      "tags": [
+        "stereo"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2023本試験 問4"
+    },
+    {
+      "id": "q08",
+      "type": "truefalse",
+      "prompt": "ペニシリン G は Penicillium 属のカビが生産する。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2023本試験 問4"
+    },
+    {
+      "id": "q09",
+      "type": "fill",
+      "prompt": "ペニシリン G は [[blank]] として用いられる抗生物質である。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "抗真菌薬"
+        },
+        {
+          "id": "b",
+          "text": "抗がん剤"
+        },
+        {
+          "id": "c",
+          "text": "抗菌薬"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==抗菌薬== です（「抗真菌薬」はまちがい）。",
+      "sourcePage": "2023本試験 問4"
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "prompt": "ペニシリン G の作用機序は、細胞壁合成阻害である。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2023本試験 問4"
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "prompt": "ペニシリン G の構造中に含まれる環はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "β-ラクトン環"
+        },
+        {
+          "id": "b",
+          "text": "ペルオキシド環"
+        },
+        {
+          "id": "c",
+          "text": "トロポロン環"
+        },
+        {
+          "id": "d",
+          "text": "β-ラクタム環"
+        }
+      ],
+      "answer": "d",
+      "explanation": "==β-ラクタム環== です（「β-ラクトン環」はまちがい）（4 員環の環状アミド）。",
+      "sourcePage": "2023本試験 問4"
+    },
+    {
+      "id": "q12",
+      "type": "truefalse",
+      "prompt": "ペニシリン G で、カルボキシ基が結合した不斉炭素の絶対立体配置は S である。",
+      "tags": [
+        "stereo"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2023本試験 問4"
+    }
+  ]
+}

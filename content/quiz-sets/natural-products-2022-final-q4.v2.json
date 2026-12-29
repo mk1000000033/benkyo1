@@ -1,0 +1,172 @@
+{
+  "id": "natural-products-2022-final-q4",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2022年度 本試験 問4 タクロリムスとイリノテカン",
+  "lectureDate": null,
+  "group": "2022年度 本試験",
+  "published": true,
+  "sourceMaterial": "2022年度 天然物化学 本試験（問題用紙・模範解答）",
+  "questions": [
+    {
+      "id": "q02",
+      "type": "choice",
+      "prompt": "タクロリムスの用途はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "免疫抑制薬"
+        },
+        {
+          "id": "b",
+          "text": "糖尿病治療薬"
+        },
+        {
+          "id": "c",
+          "text": "抗真菌薬"
+        },
+        {
+          "id": "d",
+          "text": "抗マラリア薬"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==免疫抑制薬== です（「糖尿病治療薬」はまちがい）。",
+      "sourcePage": "2022本試験 問4"
+    },
+    {
+      "id": "q03",
+      "type": "truefalse",
+      "prompt": "タクロリムスの母骨格は、酢酸–マロン酸経路にて生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2022本試験 問4"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "タクロリムスの構造に含まれる環はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "テトラヒドロフラン環"
+        },
+        {
+          "id": "b",
+          "text": "β-ラクタム環"
+        },
+        {
+          "id": "c",
+          "text": "テトラヒドロピラン環"
+        },
+        {
+          "id": "d",
+          "text": "トロポロン環"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==テトラヒドロピラン環==（O を含む 6 員環）です（「テトラヒドロフラン環」はまちがい）。",
+      "sourcePage": "2022本試験 問4"
+    },
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "タクロリムスで、ピペリジン環にある不斉炭素の絶対立体配置は S である。",
+      "tags": [
+        "stereo"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2022本試験 問4"
+    },
+    {
+      "id": "q07",
+      "type": "choice",
+      "prompt": "イリノテカンの作用機序はどれか。",
+      "tags": [
+        "mechanism"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "DNA トポイソメラーゼ II 阻害"
+        },
+        {
+          "id": "b",
+          "text": "微小管の脱重合阻害"
+        },
+        {
+          "id": "c",
+          "text": "細胞壁合成阻害"
+        },
+        {
+          "id": "d",
+          "text": "DNA トポイソメラーゼ I 阻害"
+        }
+      ],
+      "answer": "d",
+      "explanation": "==I== です（「II」はまちがい）。",
+      "sourcePage": "2022本試験 問4"
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "イリノテカンの開発の基となった天然有機化合物の分類はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "トリプトファン由来のイソキノリンアルカロイド"
+        },
+        {
+          "id": "b",
+          "text": "チロシン由来のイソキノリンアルカロイド"
+        },
+        {
+          "id": "c",
+          "text": "トリプトファン由来のキノリンアルカロイド"
+        },
+        {
+          "id": "d",
+          "text": "オルニチン由来のトロパンアルカロイド"
+        }
+      ],
+      "answer": "c",
+      "explanation": "トリプトファン由来の ==キノリン== アルカロイドです（「イソキノリン」はまちがい）。",
+      "sourcePage": "2022本試験 問4"
+    },
+    {
+      "id": "q09",
+      "type": "truefalse",
+      "prompt": "イリノテカンの開発の基となった天然有機化合物は、カンプトテシンである。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。",
+      "sourcePage": "2022本試験 問4"
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "prompt": "イリノテカンの構造中の不斉炭素の絶対立体配置は S である。",
+      "tags": [
+        "stereo"
+      ],
+      "answer": true,
+      "explanation": "正しい記述です。2024年度は「R」が誤りとして出題。",
+      "sourcePage": "2022本試験 問4"
+    }
+  ]
+}

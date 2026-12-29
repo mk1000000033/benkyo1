@@ -1,0 +1,212 @@
+{
+  "id": "natural-products-2023-q2",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2023年度 大問2 糖のエピマー・DHA/EPA・芳香族アミノ酸",
+  "lectureDate": null,
+  "group": "📦 中間試験（保管）",
+  "published": true,
+  "sourceMaterial": "2023年度 天然物化学 中間試験（問題用紙・模範解答）とユーザー作成の知識データ",
+  "questions": [
+    {
+      "id": "q05",
+      "type": "truefalse",
+      "prompt": "アスピリンの別名はアセチルサリチル酸である。",
+      "answer": true,
+      "explanation": "**⭕ 正しい記述です**。",
+      "sourcePage": "2023中間 問2",
+      "tags": [
+        "basics"
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "choice",
+      "prompt": "β-D-グルコースの 2 位エピマーはどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "β-D-ガラクトース"
+        },
+        {
+          "id": "b",
+          "text": "β-D-マンノース"
+        },
+        {
+          "id": "c",
+          "text": "D-マンニトール"
+        },
+        {
+          "id": "d",
+          "text": "D-ソルビトール"
+        }
+      ],
+      "answer": "b",
+      "explanation": "2 位エピマーは ==β-D-マンノース==、4 位エピマーは β-D-ガラクトースです。",
+      "sourcePage": "2023中間 問2",
+      "tags": [
+        "basics"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "truefalse",
+      "prompt": "β-D-ガラクトースは、β-D-グルコースの 2 位エピマーである。",
+      "answer": false,
+      "explanation": "**❌ β-D-ガラクトースは 4 位エピマーです。**2 位エピマーは β-D-マンノースです。",
+      "sourcePage": "2023中間 問2",
+      "tags": [
+        "basics"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "choice",
+      "prompt": "DHA の炭素数と二重結合の数の組み合わせとして正しいものはどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "炭素数 20・二重結合 5 個"
+        },
+        {
+          "id": "b",
+          "text": "炭素数 22・二重結合 5 個"
+        },
+        {
+          "id": "c",
+          "text": "炭素数 20・二重結合 6 個"
+        },
+        {
+          "id": "d",
+          "text": "炭素数 22・二重結合 6 個"
+        }
+      ],
+      "answer": "d",
+      "explanation": "DHA（ドコサヘキサエン酸）は==炭素数== 22、二重結合 6 個です。",
+      "sourcePage": "2023中間 問2",
+      "tags": [
+        "basics"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "choice",
+      "prompt": "EPA の炭素数と二重結合の数の組み合わせとして正しいものはどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "炭素数 22・二重結合 6 個"
+        },
+        {
+          "id": "b",
+          "text": "炭素数 20・二重結合 6 個"
+        },
+        {
+          "id": "c",
+          "text": "炭素数 20・二重結合 5 個"
+        },
+        {
+          "id": "d",
+          "text": "炭素数 22・二重結合 5 個"
+        }
+      ],
+      "answer": "c",
+      "explanation": "EPA（イコサペンタエン酸）は==炭素数== 20、二重結合 5 個です。",
+      "sourcePage": "2023中間 問2",
+      "tags": [
+        "basics"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "prompt": "DHA と EPA はどちらも ω3 脂肪酸であり、示された二重結合の立体配置はすべて Z である。",
+      "answer": true,
+      "explanation": "**⭕ 正しい記述です**。",
+      "sourcePage": "2023中間 問2",
+      "tags": [
+        "basics",
+        "stereo"
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "fill",
+      "prompt": "EPA の二重結合の位置は 5、8、11、14、[[blank]] である。",
+      "options": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        }
+      ],
+      "answer": "c",
+      "explanation": "EPA は (5Z,8Z,11Z,14Z,==17==Z)-icosa-5,8,11,14,17-pentaenoic acid です。19 位まであるのは DHA です。",
+      "sourcePage": "2023中間 問2",
+      "tags": [
+        "basics"
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "prompt": "アルカロイドの生合成前駆体となる代表的な芳香族アミノ酸 3 種の組み合わせはどれか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "L-フェニルアラニン・L-チロシン・L-オルニチン"
+        },
+        {
+          "id": "b",
+          "text": "L-チロシン・L-トリプトファン・L-リジン"
+        },
+        {
+          "id": "c",
+          "text": "L-フェニルアラニン・L-トリプトファン・L-グルタミン酸"
+        },
+        {
+          "id": "d",
+          "text": "L-フェニルアラニン・L-チロシン・L-トリプトファン"
+        }
+      ],
+      "answer": "d",
+      "explanation": "答えは ==L-フェニルアラニン==、L-チロシン、L-トリプトファンの 3 種です。",
+      "sourcePage": "2023中間 問2",
+      "tags": [
+        "basics"
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "fill",
+      "prompt": "3 種の芳香族アミノ酸のうち、窒素原子を含む縮合芳香族環をもつのは [[blank]] である。",
+      "options": [
+        {
+          "id": "a",
+          "text": "L-チロシン"
+        },
+        {
+          "id": "b",
+          "text": "L-フェニルアラニン"
+        },
+        {
+          "id": "c",
+          "text": "L-トリプトファン"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==L-トリプトファン==は窒素を含む縮合芳香族環、L-チロシンはヒドロキシ基をもつ芳香環、L-フェニルアラニンはベンゼン環をもちます。",
+      "sourcePage": "2023中間 問2",
+      "tags": [
+        "basics"
+      ]
+    }
+  ]
+}

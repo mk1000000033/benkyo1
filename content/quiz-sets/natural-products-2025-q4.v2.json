@@ -1,0 +1,202 @@
+{
+  "id": "natural-products-2025-q4",
+  "version": 2,
+  "subjectId": "natural-products",
+  "title": "2025年度 大問4 ドキソルビシン・センノシド（誤り訂正）",
+  "lectureDate": null,
+  "group": "📦 中間試験（保管）",
+  "published": true,
+  "sourceMaterial": "2025年度 天然物化学 中間試験（問題用紙・模範解答）とユーザー作成の知識データ",
+  "questions": [
+    {
+      "id": "q02",
+      "type": "choice",
+      "prompt": "ドキソルビシンの用途はどれか。",
+      "tags": [
+        "mechanism",
+        "antibiotic"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "抗菌薬"
+        },
+        {
+          "id": "b",
+          "text": "緩下剤"
+        },
+        {
+          "id": "c",
+          "text": "抗凝血薬"
+        },
+        {
+          "id": "d",
+          "text": "抗がん薬"
+        }
+      ],
+      "answer": "d",
+      "explanation": "==抗がん薬==です。試験では**「抗菌薬」が誤り**として出されました。",
+      "sourcePage": "2025中間 問4"
+    },
+    {
+      "id": "q03",
+      "type": "truefalse",
+      "prompt": "ドキソルビシンの母骨格は、酢酸－マロン酸経路で生合成される。",
+      "tags": [
+        "pathway"
+      ],
+      "answer": true,
+      "explanation": "**⭕ 正しい記述です**。",
+      "sourcePage": "2025中間 問4"
+    },
+    {
+      "id": "q04",
+      "type": "choice",
+      "prompt": "ドキソルビシンの構造中に含まれる骨格はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "ナフトキノン"
+        },
+        {
+          "id": "b",
+          "text": "アントラキノン"
+        },
+        {
+          "id": "c",
+          "text": "クマリン"
+        },
+        {
+          "id": "d",
+          "text": "スチルベン"
+        }
+      ],
+      "answer": "b",
+      "explanation": "==アントラキノン==です。試験では**「ナフトキノン」が誤り**として出されました。",
+      "sourcePage": "2025中間 問4"
+    },
+    {
+      "id": "q05",
+      "type": "fill",
+      "prompt": "ドキソルビシンの構造には、不斉炭素が [[blank]] 個存在する。",
+      "tags": [
+        "stereo"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**6 個です。**",
+      "sourcePage": "2025中間 問4"
+    },
+    {
+      "id": "q06",
+      "type": "truefalse",
+      "prompt": "ドキソルビシンのアミノ糖が結合している母骨格の不斉炭素の絶対立体配置は S である。",
+      "tags": [
+        "stereo"
+      ],
+      "answer": true,
+      "explanation": "**⭕ 正しい記述です**。",
+      "sourcePage": "2025中間 問4"
+    },
+    {
+      "id": "q08",
+      "type": "truefalse",
+      "prompt": "センノシドは、生薬の大黄に含まれる。",
+      "tags": [
+        "origin"
+      ],
+      "answer": true,
+      "explanation": "**⭕ 正しい記述です**。",
+      "sourcePage": "2025中間 問4"
+    },
+    {
+      "id": "q09",
+      "type": "truefalse",
+      "prompt": "センノシドは、緩下剤として用いられる。",
+      "tags": [
+        "mechanism"
+      ],
+      "answer": true,
+      "explanation": "**⭕ 正しい記述です**。",
+      "sourcePage": "2025中間 問4"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "prompt": "センノシドの骨格はどれか。",
+      "tags": [
+        "structure"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "アントラキノンの単量体"
+        },
+        {
+          "id": "b",
+          "text": "ナフトキノンの二量体"
+        },
+        {
+          "id": "c",
+          "text": "クマリンの二量体"
+        },
+        {
+          "id": "d",
+          "text": "アンスロンの二量体"
+        }
+      ],
+      "answer": "d",
+      "explanation": "==アンスロンの二量体==です。",
+      "sourcePage": "2025中間 問4"
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "prompt": "センノシドの骨格の生合成経路はどれか。",
+      "tags": [
+        "pathway"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "text": "シキミ酸経路"
+        },
+        {
+          "id": "b",
+          "text": "イソプレノイド経路（メバロン酸経路）"
+        },
+        {
+          "id": "c",
+          "text": "酢酸－マロン酸経路"
+        },
+        {
+          "id": "d",
+          "text": "複合経路（シキミ酸経路＋酢酸－マロン酸経路）"
+        }
+      ],
+      "answer": "c",
+      "explanation": "==酢酸－マロン酸経路==です。試験では**「シキミ酸経路」が誤り**として出されました。",
+      "sourcePage": "2025中間 問4"
+    }
+  ]
+}
