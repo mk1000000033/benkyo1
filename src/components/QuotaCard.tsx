@@ -12,7 +12,7 @@ export function QuotaCard() {
     setGoal(loadGoal());
     setD({ ...snapshot(), streak: streak(loadDailyLog(), new Date()) });
   }, []);
-  if (!d) return <div className="card h-[188px]" aria-hidden />;
+  if (!d) return <div className="card h-[236px]" aria-hidden />;
   const { rank, next } = rankOf(d.total);
   const left = goal - d.today;
   return (
@@ -27,7 +27,7 @@ export function QuotaCard() {
       <p className="text-sm font-bold text-ink-soft">
         {left <= 0 ? "🎉 ノルマ達成！委員会はキミの帰宅を許可する。" : d.today === 0 ? "まずは1問。委員会はいつでも開いている。" : `あと${left}問で達成！`}
       </p>
-      <div className="flex items-center gap-2" role="group" aria-label="1日のノルマを選ぶ">
+      <div className="grid grid-cols-4 gap-2" role="group" aria-label="1日のノルマを選ぶ">
         {GOALS.map((g) => (
           <button
             key={g}
@@ -37,7 +37,7 @@ export function QuotaCard() {
               setGoal(g);
               saveGoal(g);
             }}
-            className={`min-h-[40px] flex-1 rounded-full text-sm font-extrabold ${g === goal ? "bg-candy-purple text-white" : "bg-candy-purple-soft text-candy-purple-deep"}`}
+            className={`min-h-[40px] rounded-full text-sm font-extrabold ${g === goal ? "bg-candy-purple text-white" : "bg-candy-purple-soft text-candy-purple-deep"}`}
           >
             {g}問
           </button>

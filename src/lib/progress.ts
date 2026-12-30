@@ -178,7 +178,7 @@ export function longestStreak(log: DailyLog): number {
   return best;
 }
 
-export const GOALS = [10, 20, 30, 50] as const;
+export const GOALS = [10, 20, 30, 50, 100, 200, 300, 500] as const;
 export const DEFAULT_GOAL = 20;
 
 export const RANKS = [

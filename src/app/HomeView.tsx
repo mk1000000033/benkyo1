@@ -2,7 +2,6 @@ import Link from "next/link";
 import type { SubjectColor } from "@content/subjects";
 import { COLOR } from "@/lib/colors";
 import { ExamCard } from "@/components/ExamCard";
-import { HomeGreeting } from "@/components/HomeGreeting";
 import { NewsPopup } from "@/components/NewsPopup";
 import { QuotaCard } from "@/components/QuotaCard";
 import { ReviewCard } from "@/components/ReviewCard";
@@ -33,8 +32,6 @@ export function HomeView({ subjects, allSets }: { subjects: SubjectItem[]; allSe
         </h1>
         <p className="relative mt-1 text-sm text-ink-soft">まとめを読んで、クイズを解いて、再試を回避しよう 🛡️ 何度でも挑戦して最高正答率を更新しよう✨</p>
       </section>
-
-      <HomeGreeting />
 
       <NewsPopup />
 

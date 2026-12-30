@@ -54,14 +54,3 @@ export function resultComment(percent: number, seed: string): { mood: Mood; line
   return { mood: tier.mood, line: pick(tier.lines, seed) };
 }
 
-/** ホームのあいさつ（時間帯と連続日数で変わる） */
-export function greeting(now: Date, streakDays: number): { mood: Mood; line: string } {
-  const h = now.getHours();
-  const seed = now.toDateString();
-  if (h < 5) return { mood: "sleepy", line: pick(["こんな時間まで…感心するが、睡眠も議題に入れたまえ。", "深夜の勉強会か。1セットだけやって寝ること。委員長命令だ。"], seed) };
-  if (streakDays >= 3) return { mood: "proud", line: `🔥${streakDays}日連続とは見事だ。委員会はキミを模範委員に推薦する。` };
-  if (h < 11) return { mood: "ok", line: pick(["おはよう。朝の1セットは再試回避に効く（委員会調べ）。", "本日の会議を始める。議題：再試を回避せよ。"], seed) };
-  if (h < 18) return { mood: "ok", line: pick(["すきま時間に1セット。それが委員会の流儀だ。", "再試は待ってくれない。だが委員会は待っている。"], seed) };
-  return { mood: "ok", line: pick(["夜の部へようこそ。まとめを読んでからクイズへ進みたまえ。", "今日の締めに1セット、どうだね。"], seed) };
-}
-

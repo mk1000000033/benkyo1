@@ -188,7 +188,7 @@ test("これまでの挑戦から日ごとの記録を補完", () => {
 });
 
 import { shuffle } from "../src/lib/shuffle";
-import { greeting, resultComment } from "../src/lib/iincho";
+import { resultComment } from "../src/lib/iincho";
 
 test("シャッフル：同じ中身で順番だけ変わる", () => {
   const a = Array.from({ length: 30 }, (_, i) => i);
@@ -204,8 +204,6 @@ test("委員長：点数でセリフと表情が変わる・同じ挑戦なら�
   assert.equal(resultComment(70, "a").mood, "ok");
   assert.equal(resultComment(30, "a").mood, "worried");
   assert.equal(resultComment(70, "abc").line, resultComment(70, "abc").line);
-  assert.equal(greeting(new Date(2026, 10, 19, 2), 0).mood, "sleepy");
-  assert.match(greeting(new Date(2026, 10, 19, 15), 5).line, /5日連続/);
 });
 
 test("すべての問題にテーマが付いている（天然物化学）", async () => {
