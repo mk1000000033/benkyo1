@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 456" width="720" height="912" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#7a7392" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+  <rect width="360" height="456" fill="#ffffff"/>
+  <g text-anchor="middle">
+    <rect x="8" y="8" width="108" height="76" rx="12" fill="#e1f3ff" stroke="#3a9be0"/>
+    <text x="62" y="28" font-size="13" font-weight="700" fill="#145a8c">古典経路</text>
+    <text x="62" y="46" font-size="10" fill="#145a8c">抗原と結合した抗体</text>
+    <text x="62" y="60" font-size="10" font-weight="700" fill="#145a8c">（IgG・IgM）</text>
+    <text x="62" y="74" font-size="10" fill="#145a8c">＋ C1</text>
+    <rect x="126" y="8" width="108" height="76" rx="12" fill="#dff7ee" stroke="#3fbf93"/>
+    <text x="180" y="28" font-size="13" font-weight="700" fill="#0f7a58">レクチン経路</text>
+    <text x="180" y="46" font-size="10" fill="#0f7a58">微生物表面の糖鎖</text>
+    <text x="180" y="60" font-size="10" fill="#0f7a58">＋ レクチン</text>
+    <text x="180" y="74" font-size="10" fill="#0f7a58">（MBPなど）</text>
+    <rect x="244" y="8" width="108" height="76" rx="12" fill="#dff7ee" stroke="#3fbf93"/>
+    <text x="298" y="28" font-size="13" font-weight="700" fill="#0f7a58">第二経路</text>
+    <text x="298" y="46" font-size="10" fill="#0f7a58">微生物表面の</text>
+    <text x="298" y="60" font-size="10" fill="#0f7a58">細胞壁成分</text>
+    <text x="298" y="74" font-size="10" fill="#0f7a58">＋ 反応性 C3b</text>
+    <text x="62" y="102" font-size="10.5" font-weight="700" fill="#145a8c">抗体が必要＝獲得免疫</text>
+    <text x="239" y="102" font-size="10.5" font-weight="700" fill="#0f7a58">微生物に直接結合＝自然免疫</text>
+  </g>
+  <g stroke="#7a7392" stroke-width="1.5" fill="none">
+    <path d="M62 108 L62 118 L140 126" marker-end="url(#ar)"/><line x1="180" y1="108" x2="180" y2="122" marker-end="url(#ar)"/><path d="M298 108 L298 118 L220 126" marker-end="url(#ar)"/>
+    <line x1="180" y1="158" x2="180" y2="172" marker-end="url(#ar)"/><line x1="180" y1="206" x2="180" y2="230" marker-end="url(#ar)"/>
+    <line x1="180" y1="264" x2="180" y2="278" marker-end="url(#ar)"/><line x1="180" y1="312" x2="180" y2="336" marker-end="url(#ar)"/>
+    <line x1="180" y1="376" x2="180" y2="392" marker-end="url(#ar)"/>
+    <line x1="110" y1="190" x2="100" y2="190" marker-end="url(#ar)"/><line x1="250" y1="190" x2="260" y2="190" marker-end="url(#ar)"/>
+    <line x1="110" y1="296" x2="100" y2="296" marker-end="url(#ar)"/><line x1="250" y1="296" x2="260" y2="296" marker-end="url(#ar)"/>
+  </g>
+  <g text-anchor="middle" font-size="12" font-weight="700" fill="#4a2fb0">
+    <rect x="110" y="126" width="140" height="32" rx="10" fill="#f6f2ff" stroke="#9b7bff"/><text x="180" y="147">C3転換酵素</text>
+    <rect x="110" y="174" width="140" height="32" rx="10" fill="#f6f2ff" stroke="#9b7bff"/><text x="180" y="195">C3 の分解</text>
+    <rect x="110" y="232" width="140" height="32" rx="10" fill="#f6f2ff" stroke="#9b7bff"/><text x="180" y="253">C5転換酵素</text>
+    <rect x="110" y="280" width="140" height="32" rx="10" fill="#f6f2ff" stroke="#9b7bff"/><text x="180" y="301">C5 の分解</text>
+  </g>
+  <rect x="8" y="170" width="90" height="48" rx="10" fill="#fff1c9" stroke="#e0b23a"/>
+  <text x="53" y="189" text-anchor="middle" font-size="14" font-weight="700" fill="#8a6200">C3a</text>
+  <text x="53" y="208" text-anchor="middle" font-size="9.5" fill="#8a6200">アナフィラトキシン</text>
+  <rect x="262" y="170" width="90" height="52" rx="10" fill="#e1f3ff" stroke="#3a9be0"/>
+  <text x="307" y="189" text-anchor="middle" font-size="14" font-weight="700" fill="#145a8c">C3b</text>
+  <text x="307" y="204" text-anchor="middle" font-size="9.5" fill="#145a8c">オプソニン作用</text>
+  <text x="307" y="217" text-anchor="middle" font-size="9.5" fill="#145a8c">免疫複合体の排除</text>
+  <rect x="8" y="274" width="90" height="52" rx="10" fill="#fff1c9" stroke="#e0b23a"/>
+  <text x="53" y="292" text-anchor="middle" font-size="14" font-weight="700" fill="#8a6200">C5a</text>
+  <text x="53" y="307" text-anchor="middle" font-size="9.5" fill="#8a6200">アナフィラトキシン</text>
+  <text x="53" y="320" text-anchor="middle" font-size="9.5" fill="#8a6200">白血球遊走</text>
+  <rect x="262" y="278" width="90" height="38" rx="10" fill="#ffffff" stroke="#cfc6e6"/>
+  <text x="307" y="295" text-anchor="middle" font-size="12" font-weight="700" fill="#4d4762">C5b</text>
+  <text x="307" y="309" text-anchor="middle" font-size="9.5" fill="#4d4762">＋C6・C7・C8・C9</text>
+  <rect x="60" y="338" width="240" height="38" rx="12" fill="#e0694a"/>
+  <text x="180" y="362" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">C5b6789 ＝ 膜侵襲複合体（MAC）</text>
+  <rect x="60" y="394" width="240" height="44" rx="12" fill="#ffe3dc" stroke="#e58a6e"/>
+  <text x="180" y="413" text-anchor="middle" font-size="12" font-weight="700" fill="#a3402a">細胞膜に孔をあけて細胞を破壊</text>
+  <text x="180" y="430" text-anchor="middle" font-size="11" fill="#a3402a">＝補体依存性細胞傷害（CDC）</text>
+</svg>

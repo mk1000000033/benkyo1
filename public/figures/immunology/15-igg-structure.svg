@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 372" width="720" height="744" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif">
+  <rect width="360" height="372" fill="#ffffff"/>
+  <g transform="translate(180 168) rotate(-35)">
+    <rect x="-15" y="-132" width="13" height="52" rx="4" fill="#8f7bd9" stroke="#5a44b5"/>
+    <rect x="-15" y="-78" width="13" height="74" rx="4" fill="#ece8f8" stroke="#8f7bd9"/>
+    <rect x="-31" y="-132" width="13" height="52" rx="4" fill="#ef8fb0" stroke="#c03272"/>
+    <rect x="-31" y="-78" width="13" height="40" rx="4" fill="#fde4ee" stroke="#e25d97"/>
+    <circle cx="-8.5" cy="-134" r="4" fill="#e0694a"/><circle cx="-24.5" cy="-134" r="4" fill="#e0694a"/>
+    <line x1="-18" y1="-50" x2="-15" y2="-50" stroke="#d39a12" stroke-width="3"/>
+  </g>
+  <g transform="translate(180 168) rotate(35)">
+    <rect x="2" y="-132" width="13" height="52" rx="4" fill="#8f7bd9" stroke="#5a44b5"/>
+    <rect x="2" y="-78" width="13" height="74" rx="4" fill="#ece8f8" stroke="#8f7bd9"/>
+    <rect x="18" y="-132" width="13" height="52" rx="4" fill="#ef8fb0" stroke="#c03272"/>
+    <rect x="18" y="-78" width="13" height="40" rx="4" fill="#fde4ee" stroke="#e25d97"/>
+    <circle cx="8.5" cy="-134" r="4" fill="#e0694a"/><circle cx="24.5" cy="-134" r="4" fill="#e0694a"/>
+    <line x1="15" y1="-50" x2="18" y2="-50" stroke="#d39a12" stroke-width="3"/>
+  </g>
+  <rect x="166" y="176" width="13" height="58" rx="4" fill="#ece8f8" stroke="#8f7bd9"/>
+  <rect x="181" y="176" width="13" height="58" rx="4" fill="#ece8f8" stroke="#8f7bd9"/>
+  <rect x="166" y="238" width="13" height="58" rx="4" fill="#ece8f8" stroke="#8f7bd9"/>
+  <rect x="181" y="238" width="13" height="58" rx="4" fill="#ece8f8" stroke="#8f7bd9"/>
+  <g stroke="#d39a12" stroke-width="2.4"><line x1="172" y1="166" x2="188" y2="166"/><line x1="172" y1="171" x2="188" y2="171"/></g>
+  <polygon points="150,226 155,218 163,218 166,226 163,234 155,234" fill="#7a7392"/>
+  <polygon points="194,226 197,218 205,218 210,226 205,234 197,234" fill="#7a7392"/>
+  <g stroke="#a29bb5" stroke-width="1" stroke-dasharray="3 3" fill="none">
+    <path d="M104 58 L80 46"/><path d="M262 60 L262 50"/><path d="M142 128 L92 128"/>
+    <path d="M188 168 L224 168"/><path d="M210 226 L230 226"/><path d="M166 268 L118 268"/>
+  </g>
+  <text x="8" y="36" font-size="13" font-weight="700" fill="#5a44b5">可変部（V領域）</text>
+  <text x="8" y="52" font-size="10.5" fill="#5a44b5">抗体ごとに配列が違う</text>
+  <text x="180" y="22" font-size="13" font-weight="700" fill="#b23a22">超可変部（CDR）</text>
+  <text x="180" y="40" font-size="10.5" fill="#b23a22">＝抗原結合部位（2か所＝2価）</text>
+  <text x="14" y="124" font-size="13" font-weight="700" fill="#c03272">L鎖（軽鎖）</text>
+  <text x="14" y="140" font-size="10.5" fill="#c03272">ピンク＝L鎖</text>
+  <text x="228" y="164" font-size="13" font-weight="700" fill="#8a6200">ヒンジ部</text>
+  <text x="228" y="180" font-size="10.5" fill="#8a6200">S-S結合・折れ曲がる</text>
+  <text x="234" y="224" font-size="12" font-weight="700" fill="#4d4762">N-結合型糖鎖</text>
+  <text x="234" y="239" font-size="10.5" fill="#4d4762">配列は不均一</text>
+  <text x="8" y="264" font-size="13" font-weight="700" fill="#4a2fb0">定常部（C領域）</text>
+  <text x="8" y="280" font-size="10.5" fill="#4a2fb0">ほぼ同じ配列</text>
+  <text x="180" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#4a2fb0">H鎖（重鎖）2本＋L鎖 2本</text>
+  <g font-size="12" font-weight="700">
+    <rect x="18" y="334" width="150" height="28" rx="14" fill="#fff1c9"/><text x="93" y="353" text-anchor="middle" fill="#8a6200">Fab：腕（抗原と結合）</text>
+    <rect x="182" y="334" width="160" height="28" rx="14" fill="#e1f3ff"/><text x="262" y="353" text-anchor="middle" fill="#145a8c">Fc：幹（Fcレセプターと結合）</text>
+  </g>
+</svg>

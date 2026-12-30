@@ -24,6 +24,8 @@ export const THEMES: Record<string, Theme[]> = {
     { id: "organs", name: "リンパ器官", emoji: "🏫", description: "一次・二次リンパ器官・脾臓" },
     { id: "innate", name: "自然免疫", emoji: "📡", description: "バリア・食細胞・PRR・TLR・食作用・抗菌物質" },
     { id: "adaptive", name: "獲得免疫", emoji: "🎯", description: "NK細胞・T細胞の分化・細胞傷害・免疫学的記憶" },
+    { id: "antibody", name: "抗体の構造と抗原", emoji: "🧬", description: "IgGの構造・解離分解・抗原抗体反応・ハプテン" },
+    { id: "class-complement", name: "抗体クラスと補体", emoji: "⚙️", description: "5つのクラス・生物機能・母子免疫・補体の経路と分解産物" },
   ],
   "analytical-chemistry-3": [
     { id: "prep", name: "役割・前処理", emoji: "🩸", description: "分析化学の役割・生体試料の前処理" },

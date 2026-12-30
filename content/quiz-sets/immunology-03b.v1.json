@@ -1,0 +1,1249 @@
+{
+  "id": "immunology-03b",
+  "version": 1,
+  "subjectId": "immunology",
+  "title": "第3回② 抗体のクラスと補体",
+  "lectureDate": null,
+  "group": "第3回",
+  "published": true,
+  "sourceMaterial": "免疫学 第3回「抗体分子の基本構造、種類及び役割と補体の活性化経路及び役割」授業資料・授業時間外課題",
+  "questions": [
+    {
+      "id": "q01",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "抗体は[[blank]]のアミノ酸配列の違いによって5つのクラスに分類される。L鎖は[[blank]]の2種類で、5つのクラスに共通である。IgM は J鎖をもつ[[blank]]で[[blank]]価、分泌型 IgA は[[blank]]で4価である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "H鎖定常部"
+        },
+        {
+          "id": "1b",
+          "text": "L鎖可変部"
+        },
+        {
+          "id": "1c",
+          "text": "ヒンジ部"
+        },
+        {
+          "id": "2a",
+          "text": "κ鎖とλ鎖"
+        },
+        {
+          "id": "2b",
+          "text": "γ鎖とμ鎖"
+        },
+        {
+          "id": "2c",
+          "text": "α鎖とδ鎖"
+        },
+        {
+          "id": "3a",
+          "text": "五量体"
+        },
+        {
+          "id": "3b",
+          "text": "二量体"
+        },
+        {
+          "id": "3c",
+          "text": "単量体"
+        },
+        {
+          "id": "4a",
+          "text": "10"
+        },
+        {
+          "id": "4b",
+          "text": "4"
+        },
+        {
+          "id": "4c",
+          "text": "2"
+        },
+        {
+          "id": "5a",
+          "text": "二量体"
+        },
+        {
+          "id": "5b",
+          "text": "五量体"
+        },
+        {
+          "id": "5c",
+          "text": "単量体"
+        }
+      ],
+      "answer": "1a|2a|3a|4a|5a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "H鎖定常部"
+            },
+            {
+              "id": "1b",
+              "text": "L鎖可変部"
+            },
+            {
+              "id": "1c",
+              "text": "ヒンジ部"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "κ鎖とλ鎖"
+            },
+            {
+              "id": "2b",
+              "text": "γ鎖とμ鎖"
+            },
+            {
+              "id": "2c",
+              "text": "α鎖とδ鎖"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "五量体"
+            },
+            {
+              "id": "3b",
+              "text": "二量体"
+            },
+            {
+              "id": "3c",
+              "text": "単量体"
+            }
+          ],
+          "answer": "3a"
+        },
+        {
+          "options": [
+            {
+              "id": "4a",
+              "text": "10"
+            },
+            {
+              "id": "4b",
+              "text": "4"
+            },
+            {
+              "id": "4c",
+              "text": "2"
+            }
+          ],
+          "answer": "4a"
+        },
+        {
+          "options": [
+            {
+              "id": "5a",
+              "text": "二量体"
+            },
+            {
+              "id": "5b",
+              "text": "五量体"
+            },
+            {
+              "id": "5c",
+              "text": "単量体"
+            }
+          ],
+          "answer": "5a"
+        }
+      ],
+      "explanation": "クラスは ==H鎖定常部== で決まる（IgG＝γ、IgA＝α、IgM＝μ、IgD＝δ、IgE＝ε）。==IgM＝五量体・10価==、==分泌型IgA＝二量体・4価==、ほかは単量体・2価。",
+      "sourcePage": "教科書P.25,26"
+    },
+    {
+      "id": "q02",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "IgG の特徴ではないものを1つ選べ。",
+      "type": "choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "分子量が最も大きい。"
+        },
+        {
+          "id": "b",
+          "text": "正常成人血清中において最も濃度が高い。"
+        },
+        {
+          "id": "c",
+          "text": "血中半減期が最も長い。"
+        },
+        {
+          "id": "d",
+          "text": "食細胞による貪食を促進する。"
+        }
+      ],
+      "answer": "a",
+      "explanation": "分子量が最も大きいのは ==IgM（五量体）==。ほかはすべて IgG の特徴です。",
+      "sourcePage": "課題 問5"
+    },
+    {
+      "id": "q03",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "課題 問5の選択肢を確認：分子量が最も大きいのは[[blank]]。正常成人血清中で最も濃度が高い（70〜80%）のは[[blank]]。IgG の血中半減期は[[blank]]で最も長い。IgG は食細胞の貪食を促進する[[blank]]や、NK細胞による[[blank]]を誘導する。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "IgM"
+        },
+        {
+          "id": "1b",
+          "text": "IgG"
+        },
+        {
+          "id": "1c",
+          "text": "IgA"
+        },
+        {
+          "id": "2a",
+          "text": "IgG"
+        },
+        {
+          "id": "2b",
+          "text": "IgA"
+        },
+        {
+          "id": "2c",
+          "text": "IgM"
+        },
+        {
+          "id": "3a",
+          "text": "21〜28日"
+        },
+        {
+          "id": "3b",
+          "text": "2〜4日"
+        },
+        {
+          "id": "3c",
+          "text": "数時間"
+        },
+        {
+          "id": "4a",
+          "text": "オプソニン作用（ADCP）"
+        },
+        {
+          "id": "4b",
+          "text": "脱顆粒反応"
+        },
+        {
+          "id": "4c",
+          "text": "中和"
+        },
+        {
+          "id": "5a",
+          "text": "ADCC"
+        },
+        {
+          "id": "5b",
+          "text": "CDC"
+        },
+        {
+          "id": "5c",
+          "text": "脱顆粒反応"
+        }
+      ],
+      "answer": "1a|2a|3a|4a|5a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "IgM"
+            },
+            {
+              "id": "1b",
+              "text": "IgG"
+            },
+            {
+              "id": "1c",
+              "text": "IgA"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "IgG"
+            },
+            {
+              "id": "2b",
+              "text": "IgA"
+            },
+            {
+              "id": "2c",
+              "text": "IgM"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "21〜28日"
+            },
+            {
+              "id": "3b",
+              "text": "2〜4日"
+            },
+            {
+              "id": "3c",
+              "text": "数時間"
+            }
+          ],
+          "answer": "3a"
+        },
+        {
+          "options": [
+            {
+              "id": "4a",
+              "text": "オプソニン作用（ADCP）"
+            },
+            {
+              "id": "4b",
+              "text": "脱顆粒反応"
+            },
+            {
+              "id": "4c",
+              "text": "中和"
+            }
+          ],
+          "answer": "4a"
+        },
+        {
+          "options": [
+            {
+              "id": "5a",
+              "text": "ADCC"
+            },
+            {
+              "id": "5b",
+              "text": "CDC"
+            },
+            {
+              "id": "5c",
+              "text": "脱顆粒反応"
+            }
+          ],
+          "answer": "5a"
+        }
+      ],
+      "explanation": "IgG＝==最も多い（70〜80%）・半減期最長（21〜28日、ほかは2〜4日）・オプソニン作用（ADCP）・ADCC==。いちばん大きいのは IgM。",
+      "sourcePage": "課題 問5の選択肢・教科書P.25,26"
+    },
+    {
+      "id": "q04",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "分泌型二量体を形成して、母乳や唾液に多く含まれる抗体クラスは [[blank]] である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "a",
+          "text": "IgA"
+        },
+        {
+          "id": "b",
+          "text": "IgG"
+        },
+        {
+          "id": "c",
+          "text": "IgM"
+        },
+        {
+          "id": "d",
+          "text": "IgE"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==分泌型IgA== は唾液・涙・鼻汁・粘液・==母乳== に含まれます。",
+      "sourcePage": "課題 問6"
+    },
+    {
+      "id": "q05",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "分泌型 IgA は J鎖で二量体になり、[[blank]]によって安定化されるため、消化管などの加水分解酵素で分解されにくい。呼吸器系や消化器系の粘膜で病原体や毒素を[[blank]]し、病原体の侵入局所で成立する[[blank]]で重要な役割を果たす。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "分泌成分（SC）"
+        },
+        {
+          "id": "1b",
+          "text": "補体"
+        },
+        {
+          "id": "1c",
+          "text": "Fcレセプター"
+        },
+        {
+          "id": "2a",
+          "text": "中和"
+        },
+        {
+          "id": "2b",
+          "text": "貪食"
+        },
+        {
+          "id": "2c",
+          "text": "脱顆粒"
+        },
+        {
+          "id": "3a",
+          "text": "局所免疫"
+        },
+        {
+          "id": "3b",
+          "text": "細胞性免疫"
+        },
+        {
+          "id": "3c",
+          "text": "自然免疫"
+        }
+      ],
+      "answer": "1a|2a|3a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "分泌成分（SC）"
+            },
+            {
+              "id": "1b",
+              "text": "補体"
+            },
+            {
+              "id": "1c",
+              "text": "Fcレセプター"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "中和"
+            },
+            {
+              "id": "2b",
+              "text": "貪食"
+            },
+            {
+              "id": "2c",
+              "text": "脱顆粒"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "局所免疫"
+            },
+            {
+              "id": "3b",
+              "text": "細胞性免疫"
+            },
+            {
+              "id": "3c",
+              "text": "自然免疫"
+            }
+          ],
+          "answer": "3a"
+        }
+      ],
+      "explanation": "==分泌成分（SC）== で分解されにくい → 粘膜で ==中和== → ==局所免疫==。血清型IgA は血液中の単量体。",
+      "sourcePage": "教科書P.27"
+    },
+    {
+      "id": "q06",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "年齢による血清抗体価の変動で、出生時は母親由来の抗体により成人値近くまで高く、生後数か月でいったん低下したのち、成長とともに成人値へ増えていく抗体クラス（課題 問7の曲線A）は [[blank]] である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "a",
+          "text": "IgG"
+        },
+        {
+          "id": "b",
+          "text": "IgM"
+        },
+        {
+          "id": "c",
+          "text": "IgA"
+        },
+        {
+          "id": "d",
+          "text": "IgE"
+        }
+      ],
+      "answer": "a",
+      "explanation": "胎盤を通れるのは ==IgG== だけなので、出生時は母親由来の IgG で高い → 生後3〜4か月で最も低くなる → 子どもの IgG が増える。",
+      "sourcePage": "課題 問7・教科書P.199,200"
+    },
+    {
+      "id": "q07",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "胎盤を通過できる抗体は[[blank]]だけで、新生児Fcレセプター（FcRn）に結合して胎盤を通り、新生児の感染防御に働く。FcRn は血中 IgG の[[blank]]にも働き、血中半減期を延長させる。母乳に含まれる[[blank]]は、乳児の咽頭や消化管の粘膜にとどまって局所免疫に働く。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "IgG"
+        },
+        {
+          "id": "1b",
+          "text": "IgM"
+        },
+        {
+          "id": "1c",
+          "text": "IgA"
+        },
+        {
+          "id": "2a",
+          "text": "リサイクル"
+        },
+        {
+          "id": "2b",
+          "text": "分解"
+        },
+        {
+          "id": "2c",
+          "text": "産生"
+        },
+        {
+          "id": "3a",
+          "text": "分泌型IgA"
+        },
+        {
+          "id": "3b",
+          "text": "IgG"
+        },
+        {
+          "id": "3c",
+          "text": "IgM"
+        }
+      ],
+      "answer": "1a|2a|3a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "IgG"
+            },
+            {
+              "id": "1b",
+              "text": "IgM"
+            },
+            {
+              "id": "1c",
+              "text": "IgA"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "リサイクル"
+            },
+            {
+              "id": "2b",
+              "text": "分解"
+            },
+            {
+              "id": "2c",
+              "text": "産生"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "分泌型IgA"
+            },
+            {
+              "id": "3b",
+              "text": "IgG"
+            },
+            {
+              "id": "3c",
+              "text": "IgM"
+            }
+          ],
+          "answer": "3a"
+        }
+      ],
+      "explanation": "==IgG だけが FcRn に結合== → ①胎盤通過で新生児を守る ②リサイクルで半減期が長い。母乳の ==分泌型IgA== は乳児の局所免疫。",
+      "sourcePage": "教科書P.25,26,199"
+    },
+    {
+      "id": "q08",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "【テストに出る】抗体クラスの特徴：中和は IgG・IgA・IgM。オプソニン作用（ADCP）と ADCC は[[blank]]、CDC（補体依存性細胞傷害）は[[blank]]、脱顆粒反応（肥満細胞・好塩基球の活性化）は[[blank]]、分泌型（局所免疫）は[[blank]]。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "IgG だけ"
+        },
+        {
+          "id": "1b",
+          "text": "IgG と IgM"
+        },
+        {
+          "id": "1c",
+          "text": "IgE"
+        },
+        {
+          "id": "2a",
+          "text": "IgG と IgM"
+        },
+        {
+          "id": "2b",
+          "text": "IgG と IgA"
+        },
+        {
+          "id": "2c",
+          "text": "IgM と IgE"
+        },
+        {
+          "id": "3a",
+          "text": "IgE"
+        },
+        {
+          "id": "3b",
+          "text": "IgG"
+        },
+        {
+          "id": "3c",
+          "text": "IgD"
+        },
+        {
+          "id": "4a",
+          "text": "IgA"
+        },
+        {
+          "id": "4b",
+          "text": "IgG"
+        },
+        {
+          "id": "4c",
+          "text": "IgM"
+        }
+      ],
+      "answer": "1a|2a|3a|4a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "IgG だけ"
+            },
+            {
+              "id": "1b",
+              "text": "IgG と IgM"
+            },
+            {
+              "id": "1c",
+              "text": "IgE"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "IgG と IgM"
+            },
+            {
+              "id": "2b",
+              "text": "IgG と IgA"
+            },
+            {
+              "id": "2c",
+              "text": "IgM と IgE"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "IgE"
+            },
+            {
+              "id": "3b",
+              "text": "IgG"
+            },
+            {
+              "id": "3c",
+              "text": "IgD"
+            }
+          ],
+          "answer": "3a"
+        },
+        {
+          "options": [
+            {
+              "id": "4a",
+              "text": "IgA"
+            },
+            {
+              "id": "4b",
+              "text": "IgG"
+            },
+            {
+              "id": "4c",
+              "text": "IgM"
+            }
+          ],
+          "answer": "4a"
+        }
+      ],
+      "explanation": "==ADCP・ADCC・胎盤通過＝IgG==、==CDC＝IgG・IgM==（補体の古典経路を活性化できる2つ）、==脱顆粒＝IgE==、==分泌型＝IgA==。",
+      "sourcePage": "教科書P.26"
+    },
+    {
+      "id": "q09",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "【テストに出る】一次免疫応答で最初に産生されるのは[[blank]]、二次免疫応答で大量に産生されるのは[[blank]]である。Ⅰ型アレルギーと寄生虫感染防御にかかわるのは[[blank]]で、肥満細胞・好塩基球・好酸球の FcεR に結合する。抗原刺激を受けた B細胞は、IgM型から IgG型へ[[blank]]する。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "IgM"
+        },
+        {
+          "id": "1b",
+          "text": "IgG"
+        },
+        {
+          "id": "1c",
+          "text": "IgA"
+        },
+        {
+          "id": "2a",
+          "text": "IgG"
+        },
+        {
+          "id": "2b",
+          "text": "IgM"
+        },
+        {
+          "id": "2c",
+          "text": "IgE"
+        },
+        {
+          "id": "3a",
+          "text": "IgE"
+        },
+        {
+          "id": "3b",
+          "text": "IgG"
+        },
+        {
+          "id": "3c",
+          "text": "IgA"
+        },
+        {
+          "id": "4a",
+          "text": "クラススイッチ"
+        },
+        {
+          "id": "4b",
+          "text": "アポトーシス"
+        },
+        {
+          "id": "4c",
+          "text": "脱顆粒"
+        }
+      ],
+      "answer": "1a|2a|3a|4a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "IgM"
+            },
+            {
+              "id": "1b",
+              "text": "IgG"
+            },
+            {
+              "id": "1c",
+              "text": "IgA"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "IgG"
+            },
+            {
+              "id": "2b",
+              "text": "IgM"
+            },
+            {
+              "id": "2c",
+              "text": "IgE"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "IgE"
+            },
+            {
+              "id": "3b",
+              "text": "IgG"
+            },
+            {
+              "id": "3c",
+              "text": "IgA"
+            }
+          ],
+          "answer": "3a"
+        },
+        {
+          "options": [
+            {
+              "id": "4a",
+              "text": "クラススイッチ"
+            },
+            {
+              "id": "4b",
+              "text": "アポトーシス"
+            },
+            {
+              "id": "4c",
+              "text": "脱顆粒"
+            }
+          ],
+          "answer": "4a"
+        }
+      ],
+      "explanation": "==一次＝IgM → クラススイッチ → IgG==、IgG型メモリーB細胞が残り ==二次＝IgG を大量==。==IgE＝Ⅰ型アレルギー・寄生虫==。",
+      "sourcePage": "教科書P.25,26"
+    },
+    {
+      "id": "q10",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "補体は[[blank]]で合成される30種類以上の血清タンパク質で、熱に[[blank]]。補体の古典経路を活性化する抗体クラスは[[blank]]で、抗原と結合した抗体に C1 が結合して始まる。微生物表面の糖鎖に MBP などのレクチンが結合して始まるのは[[blank]]経路で、自然免疫にあたる。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "肝臓"
+        },
+        {
+          "id": "1b",
+          "text": "骨髄"
+        },
+        {
+          "id": "1c",
+          "text": "脾臓"
+        },
+        {
+          "id": "2a",
+          "text": "不安定"
+        },
+        {
+          "id": "2b",
+          "text": "安定"
+        },
+        {
+          "id": "2c",
+          "text": "強い"
+        },
+        {
+          "id": "3a",
+          "text": "IgG と IgM"
+        },
+        {
+          "id": "3b",
+          "text": "IgA と IgE"
+        },
+        {
+          "id": "3c",
+          "text": "IgD と IgE"
+        },
+        {
+          "id": "4a",
+          "text": "レクチン"
+        },
+        {
+          "id": "4b",
+          "text": "第二"
+        },
+        {
+          "id": "4c",
+          "text": "古典"
+        }
+      ],
+      "answer": "1a|2a|3a|4a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "肝臓"
+            },
+            {
+              "id": "1b",
+              "text": "骨髄"
+            },
+            {
+              "id": "1c",
+              "text": "脾臓"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "不安定"
+            },
+            {
+              "id": "2b",
+              "text": "安定"
+            },
+            {
+              "id": "2c",
+              "text": "強い"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "IgG と IgM"
+            },
+            {
+              "id": "3b",
+              "text": "IgA と IgE"
+            },
+            {
+              "id": "3c",
+              "text": "IgD と IgE"
+            }
+          ],
+          "answer": "3a"
+        },
+        {
+          "options": [
+            {
+              "id": "4a",
+              "text": "レクチン"
+            },
+            {
+              "id": "4b",
+              "text": "第二"
+            },
+            {
+              "id": "4c",
+              "text": "古典"
+            }
+          ],
+          "answer": "4a"
+        }
+      ],
+      "explanation": "補体＝==肝臓== で合成、==熱に不安定==、ふだんは不活性な前駆体。==古典経路＝IgG・IgM＋C1（獲得免疫）==、==レクチン経路＝糖鎖＋MBP==、==第二経路＝微生物表面＋反応性C3b==（この2つは自然免疫）。",
+      "sourcePage": "課題 問8・教科書P.31,32"
+    },
+    {
+      "id": "q11",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "オプソニン作用をもつ補体分解産物は[[blank]]、アナフィラトキシン活性をもつのは[[blank]]と[[blank]]（強さは C5a＞C3a）。好中球などの白血球を遊走させるのは[[blank]]、細胞膜に孔をあける膜侵襲複合体（MAC）は[[blank]]である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "C3b"
+        },
+        {
+          "id": "1b",
+          "text": "C3a"
+        },
+        {
+          "id": "1c",
+          "text": "C5a"
+        },
+        {
+          "id": "2a",
+          "text": "C5a"
+        },
+        {
+          "id": "2b",
+          "text": "C3b"
+        },
+        {
+          "id": "2c",
+          "text": "C5b"
+        },
+        {
+          "id": "3a",
+          "text": "C3a"
+        },
+        {
+          "id": "3b",
+          "text": "C3b"
+        },
+        {
+          "id": "3c",
+          "text": "C4b"
+        },
+        {
+          "id": "4a",
+          "text": "C5a"
+        },
+        {
+          "id": "4b",
+          "text": "C3b"
+        },
+        {
+          "id": "4c",
+          "text": "C9"
+        },
+        {
+          "id": "5a",
+          "text": "C5b6789"
+        },
+        {
+          "id": "5b",
+          "text": "C3b"
+        },
+        {
+          "id": "5c",
+          "text": "C4b2a"
+        }
+      ],
+      "answer": "1a|2a|3a|4a|5a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "C3b"
+            },
+            {
+              "id": "1b",
+              "text": "C3a"
+            },
+            {
+              "id": "1c",
+              "text": "C5a"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "C5a"
+            },
+            {
+              "id": "2b",
+              "text": "C3b"
+            },
+            {
+              "id": "2c",
+              "text": "C5b"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "C3a"
+            },
+            {
+              "id": "3b",
+              "text": "C3b"
+            },
+            {
+              "id": "3c",
+              "text": "C4b"
+            }
+          ],
+          "answer": "3a"
+        },
+        {
+          "options": [
+            {
+              "id": "4a",
+              "text": "C5a"
+            },
+            {
+              "id": "4b",
+              "text": "C3b"
+            },
+            {
+              "id": "4c",
+              "text": "C9"
+            }
+          ],
+          "answer": "4a"
+        },
+        {
+          "options": [
+            {
+              "id": "5a",
+              "text": "C5b6789"
+            },
+            {
+              "id": "5b",
+              "text": "C3b"
+            },
+            {
+              "id": "5c",
+              "text": "C4b2a"
+            }
+          ],
+          "answer": "5a"
+        }
+      ],
+      "explanation": "==C3b＝オプソニン==、==C5a・C3a＝アナフィラトキシン==（肥満細胞・好塩基球を脱顆粒させ炎症を起こす）、==C5a＝白血球遊走==、==C5b6789＝MAC → CDC==。",
+      "sourcePage": "課題 問9・問10・教科書P.34"
+    },
+    {
+      "id": "q12",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "血中の免疫複合体（抗原抗体複合物）に C3b が結合すると、補体レセプターを介して[[blank]]上に結合し、肝臓や脾臓の食細胞へ運ばれて貪食される（免疫複合体の排除）。一方、正常な宿主細胞は[[blank]]を発現していて、自分の細胞膜上で補体が活性化するのを防いでいる。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "赤血球"
+        },
+        {
+          "id": "1b",
+          "text": "血小板"
+        },
+        {
+          "id": "1c",
+          "text": "好中球"
+        },
+        {
+          "id": "2a",
+          "text": "補体制御因子"
+        },
+        {
+          "id": "2b",
+          "text": "Fcレセプター"
+        },
+        {
+          "id": "2c",
+          "text": "MHCクラスⅡ分子"
+        }
+      ],
+      "answer": "1a|2a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "赤血球"
+            },
+            {
+              "id": "1b",
+              "text": "血小板"
+            },
+            {
+              "id": "1c",
+              "text": "好中球"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "補体制御因子"
+            },
+            {
+              "id": "2b",
+              "text": "Fcレセプター"
+            },
+            {
+              "id": "2c",
+              "text": "MHCクラスⅡ分子"
+            }
+          ],
+          "answer": "2a"
+        }
+      ],
+      "explanation": "免疫複合体は C3b を目印に ==赤血球== に乗って運ばれ処理されます。自分の細胞は ==補体制御因子== で守られています。",
+      "sourcePage": "教科書P.31,34"
+    }
+  ]
+}
