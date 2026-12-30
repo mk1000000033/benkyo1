@@ -51,9 +51,13 @@ import natural_products_cross_antibiotics_v2 from "./natural-products-cross-anti
 import natural_products_cross_drugs_v1 from "./natural-products-cross-drugs.v1.json";
 import natural_products_cross_antibiotic_structures_v1 from "./natural-products-cross-antibiotic-structures.v1.json";
 import immunology_01a_v1 from "./immunology-01a.v1.json";
+import immunology_01a_v2 from "./immunology-01a.v2.json";
 import immunology_01b_v1 from "./immunology-01b.v1.json";
+import immunology_01b_v2 from "./immunology-01b.v2.json";
 import immunology_02a_v1 from "./immunology-02a.v1.json";
+import immunology_02a_v2 from "./immunology-02a.v2.json";
 import immunology_02b_v1 from "./immunology-02b.v1.json";
+import immunology_02b_v2 from "./immunology-02b.v2.json";
 import analytical_chemistry_3_mid_1_v1 from "./analytical-chemistry-3-mid-1.v1.json";
 import analytical_chemistry_3_mid_1_v2 from "./analytical-chemistry-3-mid-1.v2.json";
 import analytical_chemistry_3_mid_2_v1 from "./analytical-chemistry-3-mid-2.v1.json";
@@ -198,9 +202,13 @@ export const QUIZ_SET_FILES: unknown[] = [
   natural_products_cross_drugs_v1,
   natural_products_cross_antibiotic_structures_v1,
   immunology_01a_v1,
+  immunology_01a_v2,
   immunology_01b_v1,
+  immunology_01b_v2,
   immunology_02a_v1,
+  immunology_02a_v2,
   immunology_02b_v1,
+  immunology_02b_v2,
   analytical_chemistry_3_mid_1_v1,
   analytical_chemistry_3_mid_1_v2,
   analytical_chemistry_3_mid_2_v1,
