@@ -36,6 +36,8 @@ export interface AttemptRecord {
   prev: Totals;
   /** この挑戦より前の最高記録（初回は null。古い記録にはない） */
   prevBest?: Best | null;
+  /** この挑戦までに満点を取った回数（古い記録にはない） */
+  perfects?: number;
 }
 
 export interface SetRecord extends Totals {
@@ -43,6 +45,8 @@ export interface SetRecord extends Totals {
   lastCompletedAt?: string;
   /** 最高記録（古い記録にはないので bestOf で読む） */
   best?: Best;
+  /** 満点を取った回数（古い記録にはないので perfectsOf で読む） */
+  perfects?: number;
   /** 復習用に直近の挑戦の詳細を保存（古いものから削除。累計値は削除しない） */
   attempts: AttemptRecord[];
 }
@@ -72,6 +76,23 @@ export function bestOf(r: SetRecord | null | undefined): Best | null {
   return r.attempts.reduce<Best | null>((m, a) => better(m, { score: a.score, questionCount: a.questionCount }), r.best ?? null);
 }
 
+/** 満点をこの回数取ると殿堂入り（キラキラになる） */
+export const PERFECT_GOAL = 3;
+
+export const isPerfect = (a: Best) => a.questionCount > 0 && a.score === a.questionCount;
+
+/** 満点を取った回数。保存がない古い記録では、残っている挑戦から数える */
+export function perfectsOf(r: SetRecord | null | undefined): number {
+  return r ? r.perfects ?? r.attempts.filter(isPerfect).length : 0;
+}
+
+/** その挑戦までに満点を取った回数 */
+export function perfectsAt(r: SetRecord | null, attempt: AttemptRecord): number {
+  if (attempt.perfects !== undefined) return attempt.perfects;
+  const i = r?.attempts.findIndex((a) => a.id === attempt.id) ?? -1;
+  return r && i >= 0 ? r.attempts.slice(0, i + 1).filter(isPerfect).length : Number(isPerfect(attempt));
+}
+
 /** その挑戦より前の最高記録（初回は null） */
 export function bestBefore(r: SetRecord | null, attempt: AttemptRecord): Best | null {
   if (attempt.prevBest !== undefined) return attempt.prevBest;
@@ -93,6 +114,7 @@ export function addCompletedAttempt(
   const answers = [...progress.answers].sort((a, b) => a.index - b.index);
   const score = answers.filter((a) => a.isCorrect).length;
   const prevBest = bestOf(base);
+  const perfects = perfectsOf(base) + Number(isPerfect({ score, questionCount: progress.questionCount }));
   const attempt: AttemptRecord = {
     id: progress.attemptId,
     setId: progress.setId,
@@ -104,6 +126,7 @@ export function addCompletedAttempt(
     answers,
     prev: { attemptsCount: base.attemptsCount, totalCorrect: base.totalCorrect, totalQuestions: base.totalQuestions },
     prevBest,
+    perfects,
   };
   return {
     added: true,
@@ -114,6 +137,7 @@ export function addCompletedAttempt(
       totalQuestions: base.totalQuestions + progress.questionCount,
       lastCompletedAt: completedAt,
       best: better(prevBest, { score, questionCount: progress.questionCount }),
+      perfects,
       attempts: [...base.attempts, attempt].slice(-MAX_STORED_ATTEMPTS),
     },
   };

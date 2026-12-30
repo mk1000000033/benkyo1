@@ -3,12 +3,13 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { SubjectColor } from "@content/subjects";
 import type { QuizSetSummary } from "@/lib/quiz-types";
-import { bestOf, lastCompletedAt, loadProgress, loadRecord, type Progress, type SetRecord } from "@/lib/records";
+import { PERFECT_GOAL, bestOf, lastCompletedAt, loadProgress, loadRecord, perfectsOf, type Progress, type SetRecord } from "@/lib/records";
 import { formatLastDate } from "@/lib/dates";
 import { formatPercent } from "@/lib/stats";
 import { COLOR } from "@/lib/colors";
 import { formatDateJa } from "@/components/ui";
 import { ConquestMap } from "@/components/ConquestMap";
+import { PerfectStamps, Twinkles } from "@/components/Shiny";
 import { ReviewCard } from "@/components/ReviewCard";
 import { groupSets, titleInGroup } from "@/lib/groups";
 
@@ -152,6 +153,7 @@ export function SetListView({ subject, sets }: Props) {
             const done = g.sets.filter((x) => (local?.[x.id]?.record?.attemptsCount ?? 0) > 0).length;
             // フォルダに1つの「単元まとめ」（複数の年度で共通）
             const unitNotes = [...new Map(g.sets.flatMap((x) => (x.unitNote ? [[x.unitNote.id, x.unitNote] as const] : []))).values()];
+            const shiny = g.sets.filter((x) => perfectsOf(local?.[x.id]?.record) >= PERFECT_GOAL).length;
             const paused = g.sets.some((x) => local?.[x.id]?.progress?.version === x.version);
             return (
               <li key={key} id={`folder-${key}`} className="scroll-mt-20">
@@ -168,6 +170,7 @@ export function SetListView({ subject, sets }: Props) {
                     <span className="block text-lg font-extrabold leading-snug">{g.name ?? "その他"}</span>
                     <span className="block text-xs font-bold text-ink-soft">
                       {g.sets.length}セット　✅ 取り組んだ {local ? done : "…"}/{g.sets.length}
+                      {shiny > 0 && `　💎 ${shiny}`}
                       {paused && "　⏸️ 途中あり"}
                     </span>
                   </span>
@@ -211,6 +214,8 @@ interface CardProps {
 function SetCard({ s, index, title, local, c }: CardProps) {
   const rec = local?.[s.id]?.record;
   const best = bestOf(rec);
+  const perfects = perfectsOf(rec);
+  const shiny = perfects >= PERFECT_GOAL;
   const progress = local?.[s.id]?.progress;
   const resumable = progress && progress.version === s.version;
   const lastAt = lastCompletedAt(rec ?? null);
@@ -218,7 +223,8 @@ function SetCard({ s, index, title, local, c }: CardProps) {
   // 単元まとめはフォルダの上に1つだけ出すので、カードには出さない
   const ownNote = s.hasNote && !(s.unitNote && s.group);
   return (
-    <li className="card p-5">
+    <li className={`card p-5 ${shiny ? "card-shiny" : perfects > 0 ? "border-candy-yellow" : ""}`}>
+      {shiny && <Twinkles />}
       <div className="flex items-start gap-3">
         {index !== null && (
           <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl font-extrabold ${c.soft} ${c.text}`}>
@@ -243,6 +249,9 @@ function SetCard({ s, index, title, local, c }: CardProps) {
         <div className="rounded-2xl bg-candy-sky-soft p-2">
           <p className="text-xs font-bold text-ink-soft">取り組んだ回数</p>
           <p className="text-xl font-extrabold text-candy-sky-deep">{local ? `${rec?.attemptsCount ?? 0}回` : "…"}</p>
+        </div>
+        <div className="col-span-2 rounded-2xl bg-candy-yellow-soft p-2">
+          <PerfectStamps count={perfects} />
         </div>
         <div className="col-span-2 rounded-2xl bg-candy-purple-soft p-2">
           <p className="text-xs font-bold text-ink-soft">📅 最後に取り組んだ日</p>

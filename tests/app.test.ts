@@ -355,3 +355,23 @@ test("AIに聞く文章：問題・選択肢・答え・解説が入り、装飾
   for (const s of ["次の3問", "【問題1】（○×問題）", "A（①）B（②）C", "②の選択肢：3 / 4", "選択肢：い / う", "構造式の図", "私の答え：あ", "正解：い", "解説：太字とマーカー"]) assert.ok(text.includes(s), s);
   assert.ok(!/\[\[|\*\*|==/.test(text));
 });
+
+import { perfectsAt, perfectsOf } from "../src/lib/records";
+
+test("満点の回数：3回で殿堂入り・古い記録からも数える・31回目以降も減らない", () => {
+  let r: SetRecord | null = null;
+  const ats = [15, 9, 15, 15].map((n, i) => { const x = play(r, `h${i}`, n); r = x.record; return x.attempt; });
+  const rec = r as unknown as SetRecord;
+  assert.deepEqual(ats.map((a) => a.perfects), [1, 1, 2, 3]);
+  assert.equal(perfectsOf(rec), 3);
+  assert.equal(perfectsOf(null), 0);
+  const old = { ...rec, perfects: undefined, attempts: rec.attempts.map(({ perfects: _, ...x }) => x) };
+  assert.equal(perfectsOf(old), 3);
+  assert.equal(perfectsAt(old, old.attempts[2]), 2);
+  assert.equal(play(old, "h9", 15).attempt.perfects, 4);
+  let many = rec;
+  for (let i = 0; i < MAX_STORED_ATTEMPTS + 1; i++) many = play(many, `m${i}`, 5).record;
+  assert.equal(perfectsOf(many), 3);
+  const got = badges({ total: 60, daily: {}, records: [rec], log: { base: {}, days: {} }, subjectIds: [] }).filter((b) => b.got).map((b) => b.id);
+  assert.ok(got.includes("hall1") && !got.includes("hall5"));
+});

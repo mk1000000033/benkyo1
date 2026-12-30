@@ -3,7 +3,7 @@
 //   この機能より前の分は、保存済みの挑戦から1回だけ補完します。
 import { SUBJECTS } from "@content/subjects";
 import { addToLog, dateKey, loadDailyLog, recordDailyAnswer, type DailyLog, type DayStat } from "./daily";
-import { RECORD_PREFIX, PROGRESS_PREFIX, type Progress, type SetRecord, type StoredAnswer } from "./records";
+import { PERFECT_GOAL, perfectsOf, RECORD_PREFIX, PROGRESS_PREFIX, type Progress, type SetRecord, type StoredAnswer } from "./records";
 
 export interface SubjectLog {
   /** 日付がわからない古い分 */
@@ -216,10 +216,13 @@ export function badges(input: { total: number; daily: DailyLog; records: SetReco
     return low >= 0 && r.attempts.slice(low + 1).some((a) => a.score / a.questionCount >= 0.8);
   });
   const all = subjectIds.length > 0 && subjectIds.every((id) => subjectTotal(log, id).answered > 0);
+  const halls = records.filter((r) => perfectsOf(r) >= PERFECT_GOAL).length;
   const maxDay = Object.values(daily).reduce((m, d) => Math.max(m, d.answered), 0);
   return [
     { id: "first", emoji: "🔰", name: "入会届 受理", how: "はじめて1問解く", got: total >= 1 },
-    { id: "perfect", emoji: "💯", name: "満場一致", how: "1セット全問正解", got: attempts.some((a) => a.questionCount > 0 && a.score === a.questionCount) },
+    { id: "perfect", emoji: "💯", name: "満場一致", how: "1セット全問正解", got: records.some((r) => perfectsOf(r) > 0) },
+    { id: "hall1", emoji: "💎", name: "三審制", how: "同じセットで満点3回", got: halls >= 1 },
+    { id: "hall5", emoji: "🏛️", name: "殿堂の番人", how: "満点3回のセットが5つ", got: halls >= 5 },
     { id: "combo", emoji: "⚡", name: "異議なし", how: "10問連続で正解", got: combo >= 10 },
     { id: "revenge", emoji: "🔁", name: "名誉回復", how: "60%未満だったセットで80%以上", got: revenge },
     { id: "streak3", emoji: "🔥", name: "皆勤のきざし", how: "3日連続で解く", got: days >= 3 },

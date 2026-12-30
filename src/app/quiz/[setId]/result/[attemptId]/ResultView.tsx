@@ -3,10 +3,11 @@ import { RichText } from "@/components/RichText";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { FillBlank, QuestionImage, QuestionType, QuizOption, QuizSetFile, AnswerValue } from "@/lib/quiz-types";
-import { bestBefore, findAttempt, loadRecord, type AttemptRecord, type Best } from "@/lib/records";
+import { PERFECT_GOAL, bestBefore, findAttempt, isPerfect, loadRecord, perfectsAt, type AttemptRecord, type Best } from "@/lib/records";
 import { compareRates, formatDelta, formatPercent } from "@/lib/stats";
 import { Confetti, LoadingScreen } from "@/components/ui";
 import { AskAiButton } from "@/components/AskAiButton";
+import { PerfectStamps, Twinkles } from "@/components/Shiny";
 import { ShareButtons } from "@/components/ShareButtons";
 import { IinchoSays } from "@/components/Iincho";
 import { resultComment } from "@/lib/iincho";
@@ -81,6 +82,15 @@ const MESSAGES: Record<Direction, { emoji: string; title: string; body: string; 
   down: { emoji: "🌱", title: "最高記録はそのまま！", body: "間違えた問題は伸びしろ。下の復習で解説を確認して、もう一度挑戦してみよう！", cls: "bg-candy-pink-soft" },
 };
 
+/** 満点のときのメッセージ（n：満点の回数） */
+function perfectMessage(n: number) {
+  const left = PERFECT_GOAL - n;
+  if (left > 0)
+    return { emoji: "💮", title: `満点 ${n}回目！`, body: `あと${left}回満点を取ると、このセットは殿堂入り。日をあけて解くと、覚えたかどうかがよくわかるよ。`, cls: "bg-candy-yellow-soft" };
+  if (left === 0) return { emoji: "💎", title: "殿堂入り！！", body: "満点3回達成。このセットは一覧でキラキラ光り続けます。", cls: "card-shiny" };
+  return { emoji: "💎", title: `満点 ${n}回目！`, body: "殿堂入りの実力は、今日も健在。", cls: "card-shiny" };
+}
+
 export function ResultView({
   versions,
   subjectId,
@@ -114,23 +124,28 @@ export function ResultView({
       </div>
     );
   }
-  const data = buildResult(attempt, versions, bestBefore(loadRecord(attempt.setId), attempt));
+  const record = loadRecord(attempt.setId);
+  const data = buildResult(attempt, versions, bestBefore(record, attempt));
+  const perfect = isPerfect(attempt);
+  const perfects = perfectsAt(record, attempt);
+  const shiny = perfect && perfects >= PERFECT_GOAL;
   const setId = data.setId;
 
-  const msg = MESSAGES[data.direction];
-  const celebrate = data.direction === "up" || data.direction === "first";
+  const msg = perfect ? perfectMessage(perfects) : MESSAGES[data.direction];
+  const celebrate = perfect || data.direction === "up" || data.direction === "first";
   const wrong = data.review.filter((r) => !r.isCorrect);
   const wrongCount = wrong.length;
 
   return (
     <div className="mx-auto max-w-xl space-y-5">
-      {celebrate && <Confetti />}
+      {celebrate && <Confetti count={perfect && perfects === PERFECT_GOAL ? 120 : perfect ? 60 : 40} />}
       <p className="text-center text-xs font-bold text-ink-soft">
         {subjectName}｜{data.title}
       </p>
 
       {/* 今回の結果 */}
-      <section className="card animate-pop-in p-6 text-center">
+      <section className={`card animate-pop-in p-6 text-center ${shiny ? "card-shiny" : ""}`}>
+        {shiny && <Twinkles />}
         <p className="text-sm font-extrabold text-ink-soft">今回の得点</p>
         <p className="mt-1 text-6xl font-extrabold text-candy-pink">
           {data.score}
@@ -177,6 +192,11 @@ export function ResultView({
         <p className="text-3xl">{msg.emoji}</p>
         <p className="mt-1 text-lg font-extrabold">{msg.title}</p>
         <p className="mt-1 text-sm font-bold text-ink-soft">{msg.body}</p>
+        {perfect && (
+          <div className="mt-3">
+            <PerfectStamps count={perfects} animateLast />
+          </div>
+        )}
         {hasNote && wrongCount > 0 && (
           <Link href={`/notes/${setId}`} className="btn-pop pop-mint mt-3 text-sm">
             📖 まとめで復習する

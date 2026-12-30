@@ -6,7 +6,7 @@ import { SKIP_ANSWER, type AnswerValue, type QuizSetFile } from "@/lib/quiz-type
 import { gradeAnswer } from "@/lib/grade";
 import { currentCombo, loadMarks, recordAnswer, snapshot } from "@/lib/progress";
 import { playAnswerSound, sfx } from "@/lib/sound";
-import { addAnswer, completeAndSave, loadProgress, newAttemptId, saveProgress, type Progress } from "@/lib/records";
+import { addAnswer, PERFECT_GOAL, completeAndSave, isPerfect, loadProgress, newAttemptId, saveProgress, type Progress } from "@/lib/records";
 import { AnswerPanel, toView } from "@/components/AnswerPanel";
 import { Confetti, LoadingScreen, ProgressBar } from "@/components/ui";
 import { QuestionBody, TYPE_LABEL } from "@/components/QuestionBody";
@@ -145,7 +145,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
     if (isLast) {
       finishing.current = true;
       const attempt = completeAndSave(p);
-      sfx.finish(attempt.score / attempt.questionCount);
+      sfx.finish(attempt.score / attempt.questionCount, isPerfect(attempt) && attempt.perfects === PERFECT_GOAL);
       router.replace(`/quiz/${set.id}/result/${attempt.id}`);
       return;
     }

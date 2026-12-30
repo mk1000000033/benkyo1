@@ -4,6 +4,8 @@ import { useEffect, useMemo, useState } from "react";
 import { IinchoAvatar } from "@/components/Iincho";
 import { mapSpots } from "@/lib/map";
 import { loadMarks, type Marks } from "@/lib/progress";
+import { loadRecord, perfectsOf } from "@/lib/records";
+import { Twinkles } from "@/components/Shiny";
 import type { QuizSetSummary } from "@/lib/quiz-types";
 
 const X = [20, 50, 80, 50]; // 横の位置（%）。くねくね曲がる道になる
@@ -14,7 +16,7 @@ const SCENERY = ["🌲", "🍄", "⛰️", "🧪", "🌳", "💊", "🏕️", "�
 export function ConquestMap({ sets, onPick }: { sets: QuizSetSummary[]; onPick: (folder: string | null) => void }) {
   const [marks, setMarks] = useState<Marks | null>(null);
   useEffect(() => setMarks(loadMarks()), []);
-  const spots = useMemo(() => (marks ? mapSpots(sets, marks) : []), [sets, marks]);
+  const spots = useMemo(() => (marks ? mapSpots(sets, marks, Object.fromEntries(sets.map((s) => [s.id, perfectsOf(loadRecord(s.id))]))) : []), [sets, marks]);
   if (!marks || spots.length === 0) return null;
 
   const done = spots.reduce((s, x) => s + x.done, 0);
@@ -29,7 +31,7 @@ export function ConquestMap({ sets, onPick }: { sets: QuizSetSummary[]; onPick: 
         <h2 className="font-extrabold">🗺️ 攻略マップ</h2>
         <p className="text-sm font-extrabold text-candy-purple-deep">👑 {done} / {total}問</p>
       </div>
-      <p className="mt-1 text-xs font-bold text-ink-soft">輪が1周すると制覇（全問を1回以上正解）。赤い数字は、まちがえたままの問題の数です。</p>
+      <p className="mt-1 text-xs font-bold text-ink-soft">輪が1周すると制覇（全問を1回以上正解）。赤い数字は、まちがえたままの問題の数です。満点を3回取ると 💎 になります。</p>
 
       <div className="relative -mx-4 -mb-4 mt-3 bg-gradient-to-b from-candy-mint-soft to-candy-sky-soft" style={{ height }}>
         <div aria-hidden>
@@ -65,10 +67,11 @@ export function ConquestMap({ sets, onPick }: { sets: QuizSetSummary[]; onPick: 
             const { x, y } = at(i);
             return (
               <li key={s.key} className="absolute w-[116px] -translate-x-1/2 text-center" style={{ left: `${x}%`, top: y - 34 }}>
-                <button type="button" onClick={() => onPick(s.folder)} className="block w-full active:scale-95" aria-label={`${s.label}：${s.total}問中${s.done}問 制覇${s.weak ? `、苦手${s.weak}問` : ""}`}>
-                  <span className="relative mx-auto flex h-[68px] w-[68px] items-center justify-center rounded-full" style={{ background: `conic-gradient(#ffc93c ${pct}%, #d3c9ec 0)` }}>
+                <button type="button" onClick={() => onPick(s.folder)} className="block w-full active:scale-95" aria-label={`${s.label}：${s.total}問中${s.done}問 制覇${s.shiny ? "、殿堂入り" : ""}${s.weak ? `、苦手${s.weak}問` : ""}`}>
+                  <span className="relative mx-auto flex h-[68px] w-[68px] items-center justify-center rounded-full" style={{ background: s.shiny ? "conic-gradient(#ff6fae, #ffc93c, #3fd6a4, #4cb8ff, #9b7bff, #ff6fae)" : `conic-gradient(#ffc93c ${pct}%, #d3c9ec 0)` }}>
+                    {s.shiny && <Twinkles />}
                     <span className={`flex h-[54px] w-[54px] items-center justify-center rounded-full font-extrabold ${pct === 100 ? "bg-candy-yellow-soft text-2xl" : pct > 0 ? "bg-white text-candy-purple-deep" : "bg-[#f7f4fd] text-ink-soft"}`}>
-                      {pct === 100 ? "👑" : pct > 0 || s.done > 0 ? `${pct}%` : "未踏"}
+                      {s.shiny ? "💎" : pct === 100 ? "👑" : pct > 0 || s.done > 0 ? `${pct}%` : "未踏"}
                     </span>
                     {s.weak > 0 && (
                       <span className="absolute -right-1 -top-1 flex h-6 min-w-6 items-center justify-center rounded-full bg-oops-deep px-1 text-xs font-extrabold text-white">{s.weak}</span>
