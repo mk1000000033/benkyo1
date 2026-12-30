@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="720" height="560" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#7a7392" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+  <rect width="360" height="280" fill="#ffffff"/>
+  <line x1="40" y1="204" x2="40" y2="40" stroke="#7a7392" stroke-width="1.5" marker-end="url(#ar)"/>
+  <line x1="40" y1="204" x2="346" y2="204" stroke="#7a7392" stroke-width="1.5" marker-end="url(#ar)"/>
+  <text x="48" y="60" font-size="10.5" fill="#7a7392">抗体価（対数）</text>
+  <text x="340" y="222" text-anchor="end" font-size="10.5" fill="#7a7392">日数</text>
+  <g stroke="#e0694a" stroke-width="1.6"><line x1="52" y1="20" x2="52" y2="38" marker-end="url(#ar)"/><line x1="210" y1="20" x2="210" y2="38" marker-end="url(#ar)"/></g>
+  <text x="60" y="22" font-size="11" font-weight="700" fill="#b23a22">一次抗原刺激</text>
+  <text x="218" y="22" font-size="11" font-weight="700" fill="#b23a22">二次抗原刺激</text>
+  <path d="M52 204 C70 204 76 140 88 140 C100 140 106 196 130 198 L210 198 C240 196 250 176 270 176 C290 176 296 194 310 196" fill="none" stroke="#3a9be0" stroke-width="2.6"/>
+  <path d="M60 204 C84 204 92 122 108 122 C126 122 134 176 160 180 L212 180 C226 178 232 62 254 60 C276 58 300 76 330 90" fill="none" stroke="#6a48d6" stroke-width="2.6" stroke-dasharray="6 4"/>
+  <text x="62" y="134" font-size="12" font-weight="700" fill="#1f76b8">IgM</text>
+  <text x="112" y="116" font-size="12" font-weight="700" fill="#4a2fb0">IgG</text>
+  <text x="262" y="56" font-size="13" font-weight="700" fill="#4a2fb0">IgG 大量！</text>
+  <text x="272" y="170" font-size="11" font-weight="700" fill="#1f76b8">IgM</text>
+  <text x="70" y="226" font-size="12" font-weight="700" fill="#c03272">一次免疫応答</text>
+  <text x="222" y="226" font-size="12" font-weight="700" fill="#c03272">二次免疫応答</text>
+  <text x="14" y="252" font-size="10.5" fill="#3a3350">① 最初に IgM　② IgG型B細胞にクラススイッチして IgG</text>
+  <text x="14" y="270" font-size="10.5" fill="#3a3350">③ 一部が IgG型メモリーB細胞に　④ 再侵入で IgG を大量に産生</text>
+</svg>

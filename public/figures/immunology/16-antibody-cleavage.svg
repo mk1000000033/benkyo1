@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 312" width="720" height="624" font-family="'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#7a7392" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+  <rect width="360" height="312" fill="#ffffff"/>
+  <g stroke-linecap="round" fill="none">
+    <g transform="translate(0 0)">
+      <rect x="8" y="8" width="344" height="90" rx="14" fill="#f6f2ff" stroke="none"/>
+      <rect x="18" y="38" width="76" height="30" rx="15" fill="#6a48d6" stroke="none"/>
+      <line x1="98" y1="53" x2="120" y2="53" stroke="#7a7392" stroke-width="1.6" marker-end="url(#ar)"/>
+      <g stroke="#8f7bd9" stroke-width="7"><line x1="140" y1="24" x2="140" y2="82"/><line x1="156" y1="24" x2="156" y2="82"/></g>
+      <g stroke="#ef8fb0" stroke-width="7"><line x1="174" y1="24" x2="174" y2="52"/><line x1="190" y1="24" x2="190" y2="52"/></g>
+    </g>
+    <g transform="translate(0 100)">
+      <rect x="8" y="8" width="344" height="90" rx="14" fill="#fff5e8" stroke="none"/>
+      <rect x="18" y="38" width="76" height="30" rx="15" fill="#d39a12" stroke="none"/>
+      <line x1="98" y1="53" x2="120" y2="53" stroke="#7a7392" stroke-width="1.6" marker-end="url(#ar)"/>
+      <g stroke="#8f7bd9" stroke-width="7"><line x1="132" y1="22" x2="150" y2="48"/><line x1="166" y1="22" x2="184" y2="48"/></g>
+      <g stroke="#ef8fb0" stroke-width="4"><line x1="126" y1="30" x2="140" y2="50"/><line x1="160" y1="30" x2="174" y2="50"/></g>
+      <g stroke="#8f7bd9" stroke-width="7"><line x1="206" y1="30" x2="206" y2="84"/><line x1="218" y1="30" x2="218" y2="84"/></g>
+    </g>
+    <g transform="translate(0 200)">
+      <rect x="8" y="8" width="344" height="96" rx="14" fill="#eef8ff" stroke="none"/>
+      <rect x="18" y="40" width="76" height="30" rx="15" fill="#3a9be0" stroke="none"/>
+      <line x1="98" y1="55" x2="120" y2="55" stroke="#7a7392" stroke-width="1.6" marker-end="url(#ar)"/>
+      <g stroke="#8f7bd9" stroke-width="7"><line x1="130" y1="20" x2="152" y2="50"/><line x1="174" y1="20" x2="152" y2="50"/><line x1="152" y1="50" x2="152" y2="58"/></g>
+      <g stroke="#ef8fb0" stroke-width="4"><line x1="124" y1="28" x2="140" y2="50"/><line x1="180" y1="28" x2="164" y2="50"/></g>
+      <g stroke="#8f7bd9" stroke-width="7"><line x1="206" y1="40" x2="206" y2="90"/><line x1="218" y1="40" x2="218" y2="90"/></g>
+    </g>
+  </g>
+  <g font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="56" y="58">還元</text><text x="56" y="158">パパイン</text><text x="56" y="260">ペプシン</text>
+  </g>
+  <g font-size="14" font-weight="700">
+    <text x="236" y="48" fill="#4a2fb0">4本鎖</text>
+    <text x="236" y="146" fill="#8a6200">Fab ×2</text><text x="236" y="166" fill="#8a6200">＋ Fc</text>
+    <text x="236" y="248" fill="#145a8c">F(ab')₂ ×1</text><text x="236" y="268" fill="#145a8c">＋ Fc断片</text>
+  </g>
+  <g font-size="10.5" fill="#5a5370">
+    <text x="236" y="66">S-S結合が切れて</text><text x="236" y="80">H鎖2本＋L鎖2本に</text>
+    <text x="236" y="186">ヒンジ部より上で切る</text>
+    <text x="236" y="288">ヒンジ部より下で切る</text>
+    <text x="236" y="301">（腕2本はつながる）</text>
+  </g>
+</svg>

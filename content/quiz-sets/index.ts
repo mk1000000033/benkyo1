@@ -58,6 +58,8 @@ import immunology_02a_v1 from "./immunology-02a.v1.json";
 import immunology_02a_v2 from "./immunology-02a.v2.json";
 import immunology_02b_v1 from "./immunology-02b.v1.json";
 import immunology_02b_v2 from "./immunology-02b.v2.json";
+import immunology_03a_v1 from "./immunology-03a.v1.json";
+import immunology_03b_v1 from "./immunology-03b.v1.json";
 import analytical_chemistry_3_mid_1_v1 from "./analytical-chemistry-3-mid-1.v1.json";
 import analytical_chemistry_3_mid_1_v2 from "./analytical-chemistry-3-mid-1.v2.json";
 import analytical_chemistry_3_mid_2_v1 from "./analytical-chemistry-3-mid-2.v1.json";
@@ -209,6 +211,8 @@ export const QUIZ_SET_FILES: unknown[] = [
   immunology_02a_v2,
   immunology_02b_v1,
   immunology_02b_v2,
+  immunology_03a_v1,
+  immunology_03b_v1,
   analytical_chemistry_3_mid_1_v1,
   analytical_chemistry_3_mid_1_v2,
   analytical_chemistry_3_mid_2_v1,
