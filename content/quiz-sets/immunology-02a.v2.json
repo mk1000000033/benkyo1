@@ -42,90 +42,102 @@
       "tags": [
         "innate"
       ],
-      "prompt": "自然免疫は出生時から[[blank]]に備わり、異物侵入初期に即時的に（[[blank]]後）機能する。抗原特異性は[[blank]]。免疫学的記憶を誘導しないため、何度病原体にさらされても反応の大きさや強さは[[blank]]。",
+      "prompt": "課題 問1の選択肢は、自然免疫・獲得免疫のどちら？ 抗体を産生する → [[blank]]、外敵を貪食する → [[blank]]、T細胞抗原受容体（TCR）で抗原を認識する → [[blank]]、細胞性免疫と体液性免疫に分類される → [[blank]]、メモリー（記憶）細胞を残す → [[blank]]",
       "type": "fill",
       "options": [
         {
           "id": "1a",
-          "text": "先天的"
+          "text": "自然免疫"
         },
         {
           "id": "1b",
-          "text": "後天的"
+          "text": "獲得免疫"
         },
         {
           "id": "1c",
-          "text": "人工的"
+          "text": "両方"
         },
         {
           "id": "2a",
-          "text": "数時間"
+          "text": "自然免疫"
         },
         {
           "id": "2b",
-          "text": "数日〜数週間"
+          "text": "獲得免疫"
         },
         {
           "id": "2c",
-          "text": "数年"
+          "text": "両方"
         },
         {
           "id": "3a",
-          "text": "低い"
+          "text": "自然免疫"
         },
         {
           "id": "3b",
-          "text": "高い"
+          "text": "獲得免疫"
         },
         {
           "id": "3c",
-          "text": "中程度"
+          "text": "両方"
         },
         {
           "id": "4a",
-          "text": "変わらない"
+          "text": "自然免疫"
         },
         {
           "id": "4b",
-          "text": "増強する"
+          "text": "獲得免疫"
         },
         {
           "id": "4c",
-          "text": "低下する"
+          "text": "両方"
+        },
+        {
+          "id": "5a",
+          "text": "自然免疫"
+        },
+        {
+          "id": "5b",
+          "text": "獲得免疫"
+        },
+        {
+          "id": "5c",
+          "text": "両方"
         }
       ],
-      "answer": "1a|2a|3a|4a",
+      "answer": "1b|2a|3b|4b|5b",
       "blanks": [
         {
           "options": [
             {
               "id": "1a",
-              "text": "先天的"
+              "text": "自然免疫"
             },
             {
               "id": "1b",
-              "text": "後天的"
+              "text": "獲得免疫"
             },
             {
               "id": "1c",
-              "text": "人工的"
+              "text": "両方"
             }
           ],
-          "answer": "1a"
+          "answer": "1b"
         },
         {
           "options": [
             {
               "id": "2a",
-              "text": "数時間"
+              "text": "自然免疫"
             },
             {
               "id": "2b",
-              "text": "数日〜数週間"
+              "text": "獲得免疫"
             },
             {
               "id": "2c",
-              "text": "数年"
+              "text": "両方"
             }
           ],
           "answer": "2a"
@@ -134,39 +146,56 @@
           "options": [
             {
               "id": "3a",
-              "text": "低い"
+              "text": "自然免疫"
             },
             {
               "id": "3b",
-              "text": "高い"
+              "text": "獲得免疫"
             },
             {
               "id": "3c",
-              "text": "中程度"
+              "text": "両方"
             }
           ],
-          "answer": "3a"
+          "answer": "3b"
         },
         {
           "options": [
             {
               "id": "4a",
-              "text": "変わらない"
+              "text": "自然免疫"
             },
             {
               "id": "4b",
-              "text": "増強する"
+              "text": "獲得免疫"
             },
             {
               "id": "4c",
-              "text": "低下する"
+              "text": "両方"
             }
           ],
-          "answer": "4a"
+          "answer": "4b"
+        },
+        {
+          "options": [
+            {
+              "id": "5a",
+              "text": "自然免疫"
+            },
+            {
+              "id": "5b",
+              "text": "獲得免疫"
+            },
+            {
+              "id": "5c",
+              "text": "両方"
+            }
+          ],
+          "answer": "5b"
         }
       ],
-      "explanation": "自然免疫＝==先天的・数時間後・特異性低い・記憶なし（反応は一定）==。植物から哺乳類まで広く保存されています。",
-      "sourcePage": "教科書P.38"
+      "explanation": "正解の ==貪食== だけが自然免疫。==抗体・TCR・細胞性/体液性の分類・記憶細胞== はすべて獲得免疫です。",
+      "sourcePage": "課題 問1の選択肢"
     },
     {
       "id": "q03",
@@ -377,7 +406,196 @@
       "tags": [
         "innate"
       ],
-      "prompt": "TLR が認識する PAMPs：TLR2 → [[blank]]、TLR4 → [[blank]]、TLR5 → [[blank]]、TLR7 → [[blank]]、TLR9 → [[blank]]",
+      "prompt": "課題 問2の誤りの選択肢を正しく直すと：パターン認識受容体は、主に[[blank]]などに発現し、[[blank]]に共通に存在するが[[blank]]には存在しない構造を認識する。抗菌物質の産生を[[blank]]し、抗原特異性は[[blank]]。TLR は[[blank]]型の受容体である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "食細胞"
+        },
+        {
+          "id": "1b",
+          "text": "T細胞"
+        },
+        {
+          "id": "1c",
+          "text": "赤血球"
+        },
+        {
+          "id": "2a",
+          "text": "微生物"
+        },
+        {
+          "id": "2b",
+          "text": "宿主"
+        },
+        {
+          "id": "2c",
+          "text": "ヒト"
+        },
+        {
+          "id": "3a",
+          "text": "宿主"
+        },
+        {
+          "id": "3b",
+          "text": "微生物"
+        },
+        {
+          "id": "3c",
+          "text": "細菌"
+        },
+        {
+          "id": "4a",
+          "text": "促進"
+        },
+        {
+          "id": "4b",
+          "text": "抑制"
+        },
+        {
+          "id": "4c",
+          "text": "停止"
+        },
+        {
+          "id": "5a",
+          "text": "低い"
+        },
+        {
+          "id": "5b",
+          "text": "高い"
+        },
+        {
+          "id": "5c",
+          "text": "中程度"
+        },
+        {
+          "id": "6a",
+          "text": "細胞膜貫通"
+        },
+        {
+          "id": "6b",
+          "text": "分泌"
+        },
+        {
+          "id": "6c",
+          "text": "細胞質"
+        }
+      ],
+      "answer": "1a|2a|3a|4a|5a|6a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "食細胞"
+            },
+            {
+              "id": "1b",
+              "text": "T細胞"
+            },
+            {
+              "id": "1c",
+              "text": "赤血球"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "微生物"
+            },
+            {
+              "id": "2b",
+              "text": "宿主"
+            },
+            {
+              "id": "2c",
+              "text": "ヒト"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "宿主"
+            },
+            {
+              "id": "3b",
+              "text": "微生物"
+            },
+            {
+              "id": "3c",
+              "text": "細菌"
+            }
+          ],
+          "answer": "3a"
+        },
+        {
+          "options": [
+            {
+              "id": "4a",
+              "text": "促進"
+            },
+            {
+              "id": "4b",
+              "text": "抑制"
+            },
+            {
+              "id": "4c",
+              "text": "停止"
+            }
+          ],
+          "answer": "4a"
+        },
+        {
+          "options": [
+            {
+              "id": "5a",
+              "text": "低い"
+            },
+            {
+              "id": "5b",
+              "text": "高い"
+            },
+            {
+              "id": "5c",
+              "text": "中程度"
+            }
+          ],
+          "answer": "5a"
+        },
+        {
+          "options": [
+            {
+              "id": "6a",
+              "text": "細胞膜貫通"
+            },
+            {
+              "id": "6b",
+              "text": "分泌"
+            },
+            {
+              "id": "6c",
+              "text": "細胞質"
+            }
+          ],
+          "answer": "6a"
+        }
+      ],
+      "explanation": "PRR は ==食細胞などにあり==、==微生物に共通で宿主にない== PAMPs を認識。抗菌物質やサイトカインの産生を ==促進==、特異性は ==低い==。型は分泌型（補体・LBP）、==細胞膜貫通型（TLR など）==、細胞質型（NLR・RLR）。",
+      "sourcePage": "課題 問2の選択肢・教科書P.45"
+    },
+    {
+      "id": "q07",
+      "tags": [
+        "innate"
+      ],
+      "prompt": "TLR が認識する PAMPs：TLR2 → [[blank]]、TLR3 → [[blank]]、TLR4 → [[blank]]、TLR5 → [[blank]]、TLR7 → [[blank]]、TLR9 → [[blank]]",
       "type": "fill",
       "options": [
         {
@@ -398,70 +616,86 @@
         },
         {
           "id": "2a",
-          "text": "LPS"
-        },
-        {
-          "id": "2b",
-          "text": "ペプチドグリカン"
-        },
-        {
-          "id": "2c",
-          "text": "ssRNA"
-        },
-        {
-          "id": "2d",
-          "text": "フラジェリン"
-        },
-        {
-          "id": "3a",
-          "text": "フラジェリン"
-        },
-        {
-          "id": "3b",
-          "text": "LPS"
-        },
-        {
-          "id": "3c",
-          "text": "dsRNA"
-        },
-        {
-          "id": "3d",
-          "text": "ペプチドグリカン"
-        },
-        {
-          "id": "4a",
-          "text": "ssRNA（1本鎖RNA）"
-        },
-        {
-          "id": "4b",
           "text": "dsRNA（2本鎖RNA）"
         },
         {
-          "id": "4c",
-          "text": "CpG DNA"
-        },
-        {
-          "id": "4d",
-          "text": "LPS"
-        },
-        {
-          "id": "5a",
-          "text": "CpG DNA"
-        },
-        {
-          "id": "5b",
+          "id": "2b",
           "text": "ssRNA（1本鎖RNA）"
         },
         {
-          "id": "5c",
+          "id": "2c",
+          "text": "CpG DNA"
+        },
+        {
+          "id": "2d",
+          "text": "LPS"
+        },
+        {
+          "id": "3a",
+          "text": "LPS"
+        },
+        {
+          "id": "3b",
+          "text": "ペプチドグリカン"
+        },
+        {
+          "id": "3c",
+          "text": "ssRNA"
+        },
+        {
+          "id": "3d",
           "text": "フラジェリン"
         },
         {
+          "id": "4a",
+          "text": "フラジェリン"
+        },
+        {
+          "id": "4b",
+          "text": "LPS"
+        },
+        {
+          "id": "4c",
+          "text": "dsRNA"
+        },
+        {
+          "id": "4d",
+          "text": "ペプチドグリカン"
+        },
+        {
+          "id": "5a",
+          "text": "ssRNA（1本鎖RNA）"
+        },
+        {
+          "id": "5b",
+          "text": "dsRNA（2本鎖RNA）"
+        },
+        {
+          "id": "5c",
+          "text": "CpG DNA"
+        },
+        {
           "id": "5d",
+          "text": "LPS"
+        },
+        {
+          "id": "6a",
+          "text": "CpG DNA"
+        },
+        {
+          "id": "6b",
+          "text": "ssRNA（1本鎖RNA）"
+        },
+        {
+          "id": "6c",
+          "text": "フラジェリン"
+        },
+        {
+          "id": "6d",
           "text": "ペプチドグリカン"
         }
       ],
-      "answer": "1a|2a|3a|4a|5a",
+      "answer": "1a|2a|3a|4a|5a|6a",
       "blanks": [
         {
           "options": [
@@ -488,19 +722,19 @@
           "options": [
             {
               "id": "2a",
-              "text": "LPS"
+              "text": "dsRNA（2本鎖RNA）"
             },
             {
               "id": "2b",
-              "text": "ペプチドグリカン"
+              "text": "ssRNA（1本鎖RNA）"
             },
             {
               "id": "2c",
-              "text": "ssRNA"
+              "text": "CpG DNA"
             },
             {
               "id": "2d",
-              "text": "フラジェリン"
+              "text": "LPS"
             }
           ],
           "answer": "2a"
@@ -509,19 +743,19 @@
           "options": [
             {
               "id": "3a",
-              "text": "フラジェリン"
-            },
-            {
-              "id": "3b",
               "text": "LPS"
             },
             {
+              "id": "3b",
+              "text": "ペプチドグリカン"
+            },
+            {
               "id": "3c",
-              "text": "dsRNA"
+              "text": "ssRNA"
             },
             {
               "id": "3d",
-              "text": "ペプチドグリカン"
+              "text": "フラジェリン"
             }
           ],
           "answer": "3a"
@@ -530,19 +764,19 @@
           "options": [
             {
               "id": "4a",
-              "text": "ssRNA（1本鎖RNA）"
+              "text": "フラジェリン"
             },
             {
               "id": "4b",
-              "text": "dsRNA（2本鎖RNA）"
+              "text": "LPS"
             },
             {
               "id": "4c",
-              "text": "CpG DNA"
+              "text": "dsRNA"
             },
             {
               "id": "4d",
-              "text": "LPS"
+              "text": "ペプチドグリカン"
             }
           ],
           "answer": "4a"
@@ -551,87 +785,50 @@
           "options": [
             {
               "id": "5a",
-              "text": "CpG DNA"
-            },
-            {
-              "id": "5b",
               "text": "ssRNA（1本鎖RNA）"
             },
             {
+              "id": "5b",
+              "text": "dsRNA（2本鎖RNA）"
+            },
+            {
               "id": "5c",
-              "text": "フラジェリン"
+              "text": "CpG DNA"
             },
             {
               "id": "5d",
-              "text": "ペプチドグリカン"
+              "text": "LPS"
             }
           ],
           "answer": "5a"
+        },
+        {
+          "options": [
+            {
+              "id": "6a",
+              "text": "CpG DNA"
+            },
+            {
+              "id": "6b",
+              "text": "ssRNA（1本鎖RNA）"
+            },
+            {
+              "id": "6c",
+              "text": "フラジェリン"
+            },
+            {
+              "id": "6d",
+              "text": "ペプチドグリカン"
+            }
+          ],
+          "answer": "6a"
         }
       ],
-      "explanation": "==2＝ペプチドグリカン、4＝LPS（エンドトキシン）、5＝フラジェリン（べん毛）、7（・8）＝ssRNA、9＝CpG DNA==。TLR3 は dsRNA。",
+      "explanation": "==2＝ペプチドグリカン、4＝LPS（エンドトキシン）、5＝フラジェリン（べん毛）、3＝dsRNA、7（・8）＝ssRNA、9＝CpG DNA==。ウイルスは RNA（3・7・8）。",
       "sourcePage": "課題 問3・教科書P.45"
     },
     {
-      "id": "q07",
-      "tags": [
-        "innate"
-      ],
-      "prompt": "ウイルスの2本鎖RNA（dsRNA）を認識する TLR はどれか。",
-      "type": "choice",
-      "options": [
-        {
-          "id": "a",
-          "text": "TLR3"
-        },
-        {
-          "id": "b",
-          "text": "TLR5"
-        },
-        {
-          "id": "c",
-          "text": "TLR7"
-        },
-        {
-          "id": "d",
-          "text": "TLR9"
-        }
-      ],
-      "answer": "a",
-      "explanation": "==TLR3＝dsRNA==、TLR7・TLR8＝ssRNA です。",
-      "sourcePage": "教科書P.45"
-    },
-    {
       "id": "q08",
-      "tags": [
-        "innate"
-      ],
-      "prompt": "パターン認識受容体の型と例の組み合わせとして正しいものはどれか。",
-      "type": "choice",
-      "options": [
-        {
-          "id": "a",
-          "text": "分泌型 ― 補体"
-        },
-        {
-          "id": "b",
-          "text": "細胞膜貫通型 ― NOD様受容体"
-        },
-        {
-          "id": "c",
-          "text": "細胞質型 ― Toll様受容体"
-        },
-        {
-          "id": "d",
-          "text": "細胞膜貫通型 ― リポ多糖結合タンパク質"
-        }
-      ],
-      "answer": "a",
-      "explanation": "分泌型＝==補体・LBP==、細胞膜貫通型＝==TLR・マンノース受容体・C型レクチン==、細胞質型＝==NLR・RLR==。",
-      "sourcePage": "教科書P.45"
-    },
-    {
-      "id": "q09",
       "tags": [
         "innate"
       ],
@@ -741,7 +938,7 @@
       "sourcePage": "課題 問4・教科書P.41,42"
     },
     {
-      "id": "q10",
+      "id": "q09",
       "tags": [
         "innate"
       ],
