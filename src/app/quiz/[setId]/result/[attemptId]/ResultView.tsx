@@ -166,7 +166,7 @@ export function ResultView({
 
       {/* 最高正答率（今回を含む） */}
       <section className="card overflow-hidden">
-        <div className="bg-candy-purple px-5 py-2 text-sm font-extrabold text-white">📊 これまでの成績</div>
+        <div className="bg-candy-purple px-5 py-2 text-sm font-extrabold text-on-accent">📊 これまでの成績</div>
         <div className="grid grid-cols-2 gap-3 p-5 text-center">
           <div className="rounded-2xl bg-candy-purple-soft p-3">
             <p className="text-xs font-bold text-ink-soft">👑 最高正答率</p>
@@ -256,7 +256,7 @@ export function ResultView({
                   aria-expanded={isOpen}
                 >
                   <span
-                    className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-lg font-extrabold text-white ${
+                    className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-lg font-extrabold text-on-accent ${
                       r.isCorrect ? "bg-candy-mint" : "bg-oops"
                     }`}
                     aria-label={r.isCorrect ? "正解" : "不正解"}
@@ -272,9 +272,9 @@ export function ResultView({
                   <span aria-hidden className={`text-ink-soft transition ${isOpen ? "rotate-180" : ""}`}>▼</span>
                 </button>
                 {isOpen && (
-                  <div className="space-y-3 border-t-2 border-[#f1ecfb] p-4">
+                  <div className="space-y-3 border-t-2 border-line p-4">
                     <QuestionBody q={qv} selected={null} reveal={{ answer: r.answer, correctAnswer: r.correctAnswer }} compact />
-                    <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 rounded-2xl bg-[#faf8ff] p-3 text-sm">
+                    <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 rounded-2xl bg-tint p-3 text-sm">
                       <dt className="font-extrabold text-ink-soft">あなたの回答</dt>
                       <dd className={`font-bold ${r.isCorrect ? "text-candy-mint-deep" : "text-oops-deep"}`}>{answerLabel(qv, r.answer)}</dd>
                       <dt className="font-extrabold text-ink-soft">正解</dt>

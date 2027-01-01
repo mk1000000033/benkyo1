@@ -60,12 +60,12 @@ export function NewsPopup() {
         >
           {/* 背景をタップしても閉じる */}
           <button type="button" aria-label="お知らせを閉じる" className="absolute inset-0 bg-black/50" onClick={close} />
-          <div className="relative max-h-[88vh] w-full max-w-md animate-pop-in overflow-y-auto rounded-[2rem] bg-white p-5 shadow-xl">
+          <div className="relative max-h-[88vh] w-full max-w-md animate-pop-in overflow-y-auto rounded-[2rem] bg-paper p-5 shadow-xl">
             <button
               type="button"
               onClick={close}
               aria-label="閉じる"
-              className="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-gray-100 text-lg font-extrabold text-ink-soft"
+              className="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-track text-lg font-extrabold text-ink-soft"
             >
               ✕
             </button>
@@ -103,11 +103,11 @@ export function NewsPopup() {
                 return (
                   <li key={it.title}>
                     {it.href ? (
-                      <Link href={it.href} onClick={close} className="flex gap-3 rounded-2xl border-2 border-[#ece6f8] p-3">
+                      <Link href={it.href} onClick={close} className="flex gap-3 rounded-2xl border-2 border-line p-3">
                         {body}
                       </Link>
                     ) : (
-                      <div className="flex gap-3 rounded-2xl border-2 border-[#ece6f8] p-3">{body}</div>
+                      <div className="flex gap-3 rounded-2xl border-2 border-line p-3">{body}</div>
                     )}
                   </li>
                 );

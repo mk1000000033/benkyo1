@@ -36,7 +36,7 @@ export function SubjectStats({ subjects, log, marks, dates, days }: { subjects: 
               </span>
               <span className="shrink-0 font-extrabold">{r.period.answered}問</span>
             </div>
-            <div className="mt-1 h-3 overflow-hidden rounded-full bg-[#f1ecfb]" aria-hidden>
+            <div className="mt-1 h-3 overflow-hidden rounded-full bg-track" aria-hidden>
               <div className={`h-full rounded-full ${BAR[r.color]}`} style={{ width: `${(r.period.answered / max) * 100}%` }} />
             </div>
             <p className="mt-1 text-xs font-bold text-ink-soft">

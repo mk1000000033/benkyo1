@@ -143,7 +143,7 @@ export function ReviewPlayer({ title, backHref, sets }: { title: string; backHre
         <p className="min-w-0 truncate text-right text-xs font-bold text-ink-soft">{set.title}</p>
       </div>
       <div className="flex items-center justify-between">
-        <span className="rounded-full bg-candy-pink px-4 py-1 text-lg font-extrabold text-white">
+        <span className="rounded-full bg-candy-pink px-4 py-1 text-lg font-extrabold text-on-accent">
           📂 再審議 {idx + 1}
           <span className="text-sm opacity-80"> / {items.length}</span>
         </span>
@@ -169,7 +169,7 @@ export function ReviewPlayer({ title, backHref, sets }: { title: string; backHre
           <button
             type="button"
             onClick={() => answer(SKIP_ANSWER, false)}
-            className="w-full rounded-2xl border-2 border-dashed border-[#d9cff2] bg-white/70 py-3 text-sm font-extrabold text-ink-soft active:scale-[0.98]"
+            className="w-full rounded-2xl border-2 border-dashed border-line-strong bg-paper/70 py-3 text-sm font-extrabold text-ink-soft active:scale-[0.98]"
           >
             🤔 わからない…答えを見る（不正解になります）
           </button>

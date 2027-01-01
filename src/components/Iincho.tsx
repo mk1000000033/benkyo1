@@ -69,7 +69,7 @@ export function IinchoSays({ mood, line, title }: { mood: Mood; line: string; ti
       <div className="shrink-0 animate-pop-in">
         <IinchoAvatar mood={mood} size={64} />
       </div>
-      <div className="relative min-w-0 flex-1 rounded-3xl rounded-tl-md border-2 border-candy-purple-soft bg-white px-4 py-3 shadow-sm">
+      <div className="relative min-w-0 flex-1 rounded-3xl rounded-tl-md border-2 border-candy-purple-soft bg-paper px-4 py-3 shadow-sm">
         <p className="text-xs font-extrabold text-candy-purple-deep">{title ?? "委員長"}</p>
         <p className="mt-0.5 font-bold leading-relaxed">{line}</p>
       </div>

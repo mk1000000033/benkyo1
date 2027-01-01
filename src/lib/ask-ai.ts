@@ -14,7 +14,7 @@ export interface AskItem {
 }
 
 const NUM = ["①", "②", "③", "④", "⑤", "⑥"];
-const plain = (s: string) => s.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/==([^=]+)==/g, "$1").trim();
+const plain = (s: string) => s.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/==(.+?)==/g, "$1").trim();
 const list = (o: QuizOption[]) => o.map((x) => x.text).join(" / ");
 
 function block(q: AskItem, i: number): string {

@@ -48,10 +48,10 @@ export function AnswerPanel({ q, mine, seed, combo, bonus, nextLabel, last, onNe
       {mine.answer === SKIP_ANSWER && <p className="relative mt-1 text-sm font-bold text-ink-soft">答えを見たので、この問題は不正解として記録したよ。次はいける！</p>}
       {!mine.isCorrect && (
         <p className="relative mt-2 font-bold">
-          正解は <span className="rounded-lg bg-white px-2 py-0.5 text-candy-mint-deep">{answerLabel(toView(q), q.answer)}</span>
+          正解は <span className="rounded-lg bg-paper px-2 py-0.5 text-candy-mint-deep">{answerLabel(toView(q), q.answer)}</span>
         </p>
       )}
-      <div className="relative mt-4 rounded-2xl bg-white p-4">
+      <div className="relative mt-4 rounded-2xl bg-paper p-4">
         <p className="text-sm font-extrabold text-candy-purple-deep">💡 解説</p>
         <p className="mt-1 whitespace-pre-wrap leading-relaxed"><RichText text={q.explanation} /></p>
         {q.sourcePage && <p className="mt-2 text-xs font-bold text-ink-soft">📄 授業資料：{q.sourcePage}</p>}

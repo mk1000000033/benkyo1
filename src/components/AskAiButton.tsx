@@ -25,7 +25,7 @@ export function AskAiButton({ text, count }: { text: string; count: number }) {
             ? "自動でコピーできませんでした。下の文を長押しして、全部選んでコピーしてね。"
             : "問題・自分の答え・正解・解説をまとめてコピーします。"}
       </p>
-      {state === "failed" && <textarea readOnly value={text} rows={8} aria-label="AIに貼る文章" onFocus={(e) => e.currentTarget.select()} className="w-full rounded-2xl border-2 border-[#ece6f8] p-3 text-left" />}
+      {state === "failed" && <textarea readOnly value={text} rows={8} aria-label="AIに貼る文章" onFocus={(e) => e.currentTarget.select()} className="w-full rounded-2xl border-2 border-line p-3 text-left" />}
     </section>
   );
 }

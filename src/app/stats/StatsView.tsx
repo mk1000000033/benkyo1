@@ -97,7 +97,7 @@ export function StatsView({ subjects }: { subjects: SubjectInfo[] }) {
             role="tab"
             aria-selected={days === d}
             onClick={() => setDays(d)}
-            className={`flex-1 rounded-full py-2 text-sm font-extrabold ${days === d ? "bg-candy-purple text-white" : "bg-white text-ink-soft"}`}
+            className={`flex-1 rounded-full py-2 text-sm font-extrabold ${days === d ? "bg-candy-purple text-on-accent" : "bg-paper text-ink-soft"}`}
           >
             {d}日
           </button>
@@ -147,7 +147,7 @@ export function StatsView({ subjects }: { subjects: SubjectInfo[] }) {
             </thead>
             <tbody>
               {[...points].reverse().map((p) => (
-                <tr key={p.date} className="border-t border-[#f4f0fc]">
+                <tr key={p.date} className="border-t border-line">
                   <td className="py-1 font-bold">{shortDate(p.date)}</td>
                   <td>{p.answered}</td>
                   <td>{p.correct}</td>
@@ -167,7 +167,7 @@ export function StatsView({ subjects }: { subjects: SubjectInfo[] }) {
         </h2>
         <ul className="mt-3 grid grid-cols-2 gap-2">
           {medals.map((m) => (
-            <li key={m.id} className={`rounded-2xl border-2 p-3 text-center ${m.got ? "border-candy-yellow bg-candy-yellow-soft" : "border-dashed border-[#e2dcf0]"}`}>
+            <li key={m.id} className={`rounded-2xl border-2 p-3 text-center ${m.got ? "border-candy-yellow bg-candy-yellow-soft" : "border-dashed border-line-strong"}`}>
               <p className={`text-3xl ${m.got ? "" : "opacity-30 grayscale"}`} aria-hidden>{m.emoji}</p>
               <p className="text-sm font-extrabold">{m.name}</p>
               <p className="text-xs text-ink-soft">{m.how}</p>
@@ -187,7 +187,7 @@ export function StatsView({ subjects }: { subjects: SubjectInfo[] }) {
         {imageUrl && (
           <div className="space-y-2 text-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={imageUrl} alt="学習記録のグラフ画像" className="mx-auto w-full max-w-sm rounded-2xl border-2 border-[#f1ecfb]" />
+            <img src={imageUrl} alt="学習記録のグラフ画像" className="mx-auto w-full max-w-sm rounded-2xl border-2 border-line" />
             <p className="text-xs font-bold text-ink-soft">👆 画像を長押しして保存・共有できます</p>
           </div>
         )}

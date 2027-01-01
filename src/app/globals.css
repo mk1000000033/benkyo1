@@ -18,6 +18,15 @@
   --color-candy-mint: #3fd6a4;
   --color-candy-mint-soft: #dcfaef;
   --color-candy-mint-deep: #189a72;
+  /* 面・線（色の切りかえ用。白や薄い色を直接書かず、これを使う） */
+  --color-paper: #ffffff;
+  --color-tint: #faf8ff;
+  --color-track: #f1ecfb;
+  --color-line: #ece6f8;
+  --color-line-strong: #d3c9ec;
+  --color-picked: #fffbe6;
+  --color-road: #ffffff;
+  --color-on-accent: #ffffff;
   --color-oops: #ff8a8a;
   --color-oops-soft: #fff0f0;
   --color-oops-deep: #d95c5c;
@@ -65,6 +74,48 @@
   to { transform: translateX(200%); }
 }
 
+/* ---------- 夜の自習室（<html data-theme="night">） ---------- */
+html[data-theme="night"] {
+  color-scheme: dark;
+  --color-ink: #f1eefa;
+  --color-ink-soft: #b9b4d8;
+  --color-candy-pink: #ffd37a;
+  --color-candy-pink-soft: #3a3350;
+  --color-candy-pink-deep: #ffd37a;
+  --color-candy-sky: #8cc8f5;
+  --color-candy-sky-soft: #24365a;
+  --color-candy-sky-deep: #a5d5fa;
+  --color-candy-purple: #b5a8ff;
+  --color-candy-purple-soft: #353163;
+  --color-candy-purple-deep: #cdc4ff;
+  --color-candy-yellow: #ffd37a;
+  --color-candy-yellow-soft: #3f3844;
+  --color-candy-yellow-deep: #ffdc96;
+  --color-candy-mint: #7fd8b6;
+  --color-candy-mint-soft: #21423f;
+  --color-candy-mint-deep: #97e6c8;
+  --color-oops: #ff9d9d;
+  --color-oops-soft: #47293b;
+  --color-oops-deep: #ffb0b0;
+  --color-paper: #29274a;
+  --color-tint: #232240;
+  --color-track: #403d6b;
+  --color-line: #524e85;
+  --color-line-strong: #57538a;
+  --color-picked: #3a3554;
+  --color-road: #57538a;
+  --color-on-accent: #1b1a2e;
+}
+/* マーカー：夜は下半分だけ、やわらかい灯りの色 */
+html[data-theme="night"] mark { background: linear-gradient(transparent 50%, rgba(255, 211, 122, 0.4) 50%); }
+/* 構造式や図の台紙：どの色でも白いまま、文字も濃い色に戻す */
+.plate {
+  background: #fff;
+  color: #3a3350;
+  --color-ink: #3a3350;
+  --color-ink-soft: #6b6484;
+}
+
 @layer base {
 html {
   -webkit-text-size-adjust: 100%;
@@ -86,6 +137,13 @@ body {
   min-height: 100dvh;
   overscroll-behavior-y: none;
 }
+html[data-theme="night"] body {
+  background-color: #1b1a2e;
+  background-image:
+    radial-gradient(circle at 85% 0%, rgba(255, 211, 122, 0.1) 0, transparent 34%),
+    radial-gradient(rgba(241, 238, 250, 0.07) 1px, transparent 1px);
+  background-size: auto, 26px 26px;
+}
 
 /* iPhone で入力欄タップ時に拡大されないよう 16px 以上 */
 input, textarea, select { font-size: 16px; }
@@ -104,9 +162,9 @@ button:disabled { cursor: default; }
 @layer components {
 /* ---------- カード ---------- */
 .card {
-  background: #fff;
+  background: var(--color-paper);
   border-radius: 28px;
-  border: 2px solid #f1ecfb;
+  border: 2px solid var(--color-track);
   box-shadow: 0 6px 0 rgba(58, 51, 80, 0.05), 0 12px 32px rgba(58, 51, 80, 0.08);
 }
 
@@ -120,6 +178,13 @@ button:disabled { cursor: default; }
     linear-gradient(120deg, #ff6fae, #ffc93c, #3fd6a4, #4cb8ff, #9b7bff, #ff6fae) border-box;
   box-shadow: 0 6px 0 rgba(196, 138, 0, 0.14), 0 0 26px rgba(255, 201, 60, 0.5);
 }
+html[data-theme="night"] .card-shiny {
+  background:
+    linear-gradient(135deg, #3a3350, #2f2b57 45%, #24365a) padding-box,
+    linear-gradient(120deg, #ff9cc6, #ffd37a, #7fd8b6, #8cc8f5, #b5a8ff, #ff9cc6) border-box;
+  box-shadow: 0 0 26px rgba(255, 211, 122, 0.35);
+}
+html[data-theme="night"] .card-shiny::after { opacity: 0.35; }
 /* 光が横切る（transform だけなので、数が多くても重くならない） */
 .card-shiny::after {
   content: "";
@@ -159,19 +224,26 @@ button:disabled { cursor: default; }
   box-shadow: 0 1px 0 var(--shadow);
 }
 .btn-pop:disabled { filter: grayscale(0.6); opacity: 0.55; }
-.pop-pink { background: var(--color-candy-pink); color: #fff; --shadow: var(--color-candy-pink-deep); }
-.pop-sky { background: var(--color-candy-sky); color: #fff; --shadow: var(--color-candy-sky-deep); }
-.pop-purple { background: var(--color-candy-purple); color: #fff; --shadow: var(--color-candy-purple-deep); }
+.pop-pink { background: var(--color-candy-pink); color: var(--color-on-accent); --shadow: var(--color-candy-pink-deep); }
+.pop-sky { background: var(--color-candy-sky); color: var(--color-on-accent); --shadow: var(--color-candy-sky-deep); }
+.pop-purple { background: var(--color-candy-purple); color: var(--color-on-accent); --shadow: var(--color-candy-purple-deep); }
 .pop-yellow { background: var(--color-candy-yellow); color: #5a4300; --shadow: var(--color-candy-yellow-deep); }
-.pop-mint { background: var(--color-candy-mint); color: #fff; --shadow: var(--color-candy-mint-deep); }
-.pop-white { background: #fff; color: var(--color-ink); border: 2px solid #ece6f8; --shadow: #e2dcf0; }
+.pop-mint { background: var(--color-candy-mint); color: var(--color-on-accent); --shadow: var(--color-candy-mint-deep); }
+.pop-white { background: var(--color-paper); color: var(--color-ink); border: 2px solid var(--color-line); --shadow: #e2dcf0; }
+/* 夜：灯りの色のボタンに濃い文字。影は沈んだ色にする */
+html[data-theme="night"] .btn-pop { --shadow: #12111f; }
+html[data-theme="night"] .pop-pink { --shadow: #a87f33; }
+html[data-theme="night"] .pop-yellow { --shadow: #a87f33; color: var(--color-on-accent); }
+html[data-theme="night"] .pop-purple { --shadow: #6d62b8; }
+html[data-theme="night"] .pop-sky { --shadow: #4a7ba3; }
+html[data-theme="night"] .pop-mint { --shadow: #438a70; }
 
 /* ---------- ゲーム風進捗バー ---------- */
 .progress-track {
   position: relative;
   height: 16px;
   border-radius: 9999px;
-  background: #f1ecfb;
+  background: var(--color-track);
   overflow: hidden;
   box-shadow: inset 0 2px 0 rgba(58, 51, 80, 0.08);
 }

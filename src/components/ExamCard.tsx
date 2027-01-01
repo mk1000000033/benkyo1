@@ -84,13 +84,13 @@ export function ExamCard({ subjects }: { subjects: Item[] }) {
       </ul>
 
       {edit && target && (
-        <div className="space-y-3 rounded-2xl border-2 border-[#ece6f8] p-3">
+        <div className="space-y-3 rounded-2xl border-2 border-line p-3">
           <label className="block text-sm font-extrabold">
             教科
             <select
               value={edit.id}
               onChange={(e) => { const s = subjects.find((x) => x.id === e.target.value); if (s) open(s); }}
-              className="mt-1 block min-h-[44px] w-full rounded-2xl border-2 border-[#ece6f8] bg-white px-3 font-bold"
+              className="mt-1 block min-h-[44px] w-full rounded-2xl border-2 border-line bg-paper px-3 font-bold"
             >
               {subjects.map((s) => (
                 <option key={s.id} value={s.id}>{s.name}</option>
@@ -104,7 +104,7 @@ export function ExamCard({ subjects }: { subjects: Item[] }) {
               value={edit.date}
               min={dateKey(now)}
               onChange={(e) => setEdit({ ...edit, date: e.target.value })}
-              className="mt-1 block min-h-[44px] w-full min-w-0 appearance-none rounded-2xl border-2 border-[#ece6f8] bg-white px-3 font-bold"
+              className="mt-1 block min-h-[44px] w-full min-w-0 appearance-none rounded-2xl border-2 border-line bg-paper px-3 font-bold"
             />
           </label>
           <details>

@@ -171,7 +171,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
       </div>
 
       <div className="flex items-center justify-between">
-        <span className="rounded-full bg-candy-purple px-4 py-1 text-lg font-extrabold text-white">
+        <span className="rounded-full bg-candy-purple px-4 py-1 text-lg font-extrabold text-on-accent">
           Q {idx + 1}
           <span className="text-sm opacity-80"> / {p.questionCount}</span>
         </span>
@@ -194,7 +194,7 @@ export function QuizPlayer({ set, subjectName, forceNew }: { set: QuizSetFile; s
           <button
             type="button"
             onClick={giveUp}
-            className="w-full rounded-2xl border-2 border-dashed border-[#d9cff2] bg-white/70 py-3 text-sm font-extrabold text-ink-soft active:scale-[0.98]"
+            className="w-full rounded-2xl border-2 border-dashed border-line-strong bg-paper/70 py-3 text-sm font-extrabold text-ink-soft active:scale-[0.98]"
           >
             🤔 わからない…答えを見る（不正解になります）
           </button>

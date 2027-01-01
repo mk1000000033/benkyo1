@@ -281,6 +281,7 @@ export function recordSubjectAnswer(subjectId: string, isCorrect: boolean, now: 
 
 const MARKS_KEY = "yq:v1:marks";
 const EXAMS_KEY = "rk:exams";
+export const EXAMS_EVENT = "rk:exams-change";
 
 /** 問題ごとの印を読む。まだなければ、これまでの挑戦から作って保存する */
 export function loadMarks(): Marks {
@@ -307,6 +308,7 @@ export function loadExams(): Exams {
 export function saveExams(exams: Exams): void {
   try {
     localStorage.setItem(EXAMS_KEY, JSON.stringify(exams));
+    window.dispatchEvent(new Event(EXAMS_EVENT)); // 科目の行の「試験まで◯日」も更新する
   } catch {
     /* noop */
   }

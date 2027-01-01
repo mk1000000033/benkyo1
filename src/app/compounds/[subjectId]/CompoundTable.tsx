@@ -16,7 +16,7 @@ const NO_PATH = "未確定・なし";
 
 /** 経路ごとの色（短い表示名つき） */
 function pathStyle(path: string): { short: string; cls: string } {
-  if (!path) return { short: "—", cls: "bg-gray-100 text-ink-soft" };
+  if (!path) return { short: "—", cls: "bg-track text-ink-soft" };
   if (path.includes("プソイドアルカロイド")) return { short: path.startsWith("イソプレノイド") ? "プソイド（イソプレノイド由来）" : "プソイド（フェニルアラニン由来）", cls: "bg-candy-pink-soft text-candy-pink-deep" };
   if (path.startsWith("アミノ酸経路（トリプトファン由来＋")) return { short: "トリプトファン＋イソプレノイド", cls: "bg-candy-pink-soft text-candy-pink-deep" };
   if (path.startsWith("アミノ酸経路（チロシン由来＋")) return { short: "チロシン＋イソプレノイド", cls: "bg-candy-pink-soft text-candy-pink-deep" };
@@ -34,7 +34,7 @@ function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; chi
       type="button"
       onClick={onClick}
       aria-pressed={on}
-      className={`shrink-0 rounded-full border-2 px-3 py-1.5 text-xs font-extrabold ${on ? "border-candy-purple bg-candy-purple text-white" : "border-[#ece6f8] bg-white text-ink"}`}
+      className={`shrink-0 rounded-full border-2 px-3 py-1.5 text-xs font-extrabold ${on ? "border-candy-purple bg-candy-purple text-on-accent" : "border-line bg-paper text-ink"}`}
     >
       {children}
     </button>
@@ -100,7 +100,7 @@ export function CompoundTable({ subject, file }: { subject: { id: string; name: 
           value={q}
           onChange={(e: { target: { value: string } }) => setQ(e.target.value)}
           placeholder="🔍 名前・用途などで検索（例：抗がん、放線菌）"
-          className="w-full rounded-2xl border-2 border-[#ece6f8] bg-white px-4 py-2.5 text-base font-bold outline-none focus:border-candy-purple"
+          className="w-full rounded-2xl border-2 border-line bg-paper px-4 py-2.5 text-base font-bold outline-none focus:border-candy-purple"
         />
         <div>
           <p className="mb-1 text-xs font-extrabold text-ink-soft">種類</p>
@@ -170,11 +170,11 @@ export function CompoundTable({ subject, file }: { subject: { id: string; name: 
               return (
                 <Fragment key={c.name}>
                   <tr
-                    className={`cursor-pointer border-t border-[#f1ecfb] align-top ${isOpen ? "bg-candy-yellow-soft/40" : ""}`}
+                    className={`cursor-pointer border-t border-line align-top ${isOpen ? "bg-candy-yellow-soft/40" : ""}`}
                     onClick={() => setOpen(isOpen ? null : c.name)}
                     aria-expanded={isOpen}
                   >
-                    <th scope="row" className={`sticky left-0 z-10 w-[9.5em] max-w-[9.5em] px-3 py-2 font-extrabold ${isOpen ? "bg-[#fffbe6]" : "bg-white"}`}>
+                    <th scope="row" className={`sticky left-0 z-10 w-[9.5em] max-w-[9.5em] px-3 py-2 font-extrabold ${isOpen ? "bg-picked" : "bg-paper"}`}>
                       <span className="block">
                         {c.name}
                         {c.images.length > 0 && <span className="ml-1 text-xs" aria-label="構造式あり">🧪</span>}
@@ -194,9 +194,9 @@ export function CompoundTable({ subject, file }: { subject: { id: string; name: 
                     <td className="whitespace-nowrap px-3 py-2 text-xs font-bold text-ink-soft">{c.years.map((y) => `${y % 100}`).join("・")}</td>
                   </tr>
                   {isOpen && (c.why || c.images.length > 0) && (
-                    <tr className="bg-[#fffbe6]">
+                    <tr className="bg-picked">
                       <td colSpan={6} className="px-3 pb-3">
-                        <div className="sticky left-3 max-w-[calc(100vw-4rem)] space-y-3 rounded-2xl bg-white p-3 text-sm leading-relaxed sm:max-w-xl">
+                        <div className="sticky left-3 max-w-[calc(100vw-4rem)] space-y-3 rounded-2xl bg-paper p-3 text-sm leading-relaxed sm:max-w-xl">
                           {c.images.length > 0 && (
                             <div>
                               <p className="text-xs font-extrabold text-candy-purple-deep">🧪 構造式（タップで拡大）</p>
@@ -206,7 +206,7 @@ export function CompoundTable({ subject, file }: { subject: { id: string; name: 
                                     key={im.src}
                                     type="button"
                                     onClick={(e: { stopPropagation: () => void }) => { e.stopPropagation(); setZoom({ ...im, name: c.name }); }}
-                                    className="block w-full rounded-xl border-2 border-[#ece6f8] bg-white p-2"
+                                    className="block w-full rounded-xl border-2 border-line plate p-2"
                                   >
                                     {/* eslint-disable-next-line @next/next/no-img-element */}
                                     <img src={im.src} alt={`${c.name}の構造式`} loading="lazy" className="mx-auto h-auto max-h-48 w-auto max-w-full object-contain" />
@@ -241,7 +241,7 @@ export function CompoundTable({ subject, file }: { subject: { id: string; name: 
 
       {zoom && (
         <div role="dialog" aria-label={`${zoom.name}の構造式`} className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-3" onClick={() => setZoom(null)}>
-          <div className="max-h-full w-full max-w-3xl overflow-auto rounded-2xl bg-white p-3">
+          <div className="max-h-full w-full max-w-3xl overflow-auto rounded-2xl plate p-3">
             <p className="text-center font-extrabold">{zoom.name}</p>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={zoom.src} alt={`${zoom.name}の構造式`} className="mx-auto mt-2 h-auto w-full" />

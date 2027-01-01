@@ -4,10 +4,10 @@ import { shortDate, type DayPoint } from "@/lib/daily";
 const W = 340;
 const H = 220;
 const PAD = { l: 30, r: 34, t: 14, b: 28 };
-const PINK = "#ff6fae";
-const SKY = "#4cb8ff";
-const INK_SOFT = "#7a7392";
-const GRID = "#efeaf8";
+const PINK = "var(--color-candy-pink)";
+const SKY = "var(--color-candy-sky)";
+const INK_SOFT = "var(--color-ink-soft)";
+const GRID = "var(--color-track)";
 
 /** 目盛りがきりのいい数になる最大値 */
 export function niceMax(n: number): number {
@@ -58,7 +58,7 @@ export function StudyChart({ points }: { points: DayPoint[] }) {
       ))}
       {ratePts.length > 1 && <polyline points={ratePts.join(" ")} fill="none" stroke={PINK} strokeWidth={2.5} strokeLinejoin="round" />}
       {points.map((p, i) =>
-        p.rate === null ? null : <circle key={`c${p.date}`} cx={x(i)} cy={yRate(p.rate)} r={3.5} fill="#fff" stroke={PINK} strokeWidth={2} />,
+        p.rate === null ? null : <circle key={`c${p.date}`} cx={x(i)} cy={yRate(p.rate)} r={3.5} fill="var(--color-paper)" stroke={PINK} strokeWidth={2} />,
       )}
     </svg>
   );

@@ -20,7 +20,7 @@ function Block({ block, color }: { block: NoteBlock; color: NoteColor }) {
   switch (block.type) {
     case "image":
       return (
-        <figure className="rounded-2xl border-2 border-[#ece6f8] bg-white p-3">
+        <figure className="rounded-2xl border-2 border-line plate p-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={block.src} alt={block.alt} className={block.size === "large" ? "mx-auto h-auto w-full max-w-md" : "mx-auto h-auto max-h-60 w-auto max-w-full object-contain"} />
           {block.caption && <figcaption className="mt-1 text-center text-xs font-bold text-ink-soft">{block.caption}</figcaption>}
@@ -51,7 +51,7 @@ function Block({ block, color }: { block: NoteBlock; color: NoteColor }) {
           {block.items.map((item, i) => (
             <li key={i} className="relative flex gap-3 pb-3 last:pb-0">
               {i < block.items.length - 1 && <span aria-hidden className={`absolute left-[15px] top-8 bottom-0 w-0.5 ${c.soft}`} />}
-              <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-extrabold text-white ${BULLET[color]}`}>
+              <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-extrabold text-on-accent ${BULLET[color]}`}>
                 {i + 1}
               </span>
               <span className="pt-1 leading-relaxed">
@@ -63,7 +63,7 @@ function Block({ block, color }: { block: NoteBlock; color: NoteColor }) {
       );
     case "table":
       return (
-        <div className="overflow-x-auto rounded-2xl border-2 border-[#f1ecfb]">
+        <div className="overflow-x-auto rounded-2xl border-2 border-line">
           <table className="w-full border-collapse text-sm">
             <thead>
               <tr className={c.soft}>
@@ -76,7 +76,7 @@ function Block({ block, color }: { block: NoteBlock; color: NoteColor }) {
             </thead>
             <tbody>
               {block.rows.map((row, i) => (
-                <tr key={i} className="border-t-2 border-[#f4f0fc] even:bg-[#fcfbff]">
+                <tr key={i} className="border-t-2 border-line even:bg-tint">
                   {row.map((cell, j) => (
                     <td key={j} className={`px-3 py-2 align-top ${j === 0 ? "font-bold" : ""}`}>
                       <RichText text={cell} />
@@ -108,7 +108,7 @@ function Block({ block, color }: { block: NoteBlock; color: NoteColor }) {
       );
     case "formula":
       return (
-        <div className="rounded-2xl border-2 border-dashed border-candy-purple/50 bg-white p-3">
+        <div className="rounded-2xl border-2 border-dashed border-candy-purple/50 bg-paper p-3">
           <p className="text-xs font-extrabold text-candy-purple-deep">🧮 公式</p>
           <p className="mt-1 text-lg font-extrabold leading-snug">
             <RichText text={block.formula} />
@@ -159,7 +159,7 @@ export function NoteView({
 
       <header className="card relative overflow-hidden p-5">
         <div aria-hidden className="absolute -right-5 -top-5 h-24 w-24 rounded-full bg-candy-mint-soft" />
-        <p className="relative inline-block rounded-full bg-candy-mint px-3 py-0.5 text-xs font-extrabold text-white">📖 まとめ</p>
+        <p className="relative inline-block rounded-full bg-candy-mint px-3 py-0.5 text-xs font-extrabold text-on-accent">📖 まとめ</p>
         <h1 className="relative mt-2 text-2xl font-extrabold leading-snug">{title}</h1>
         <p className="relative mt-2 leading-relaxed">
           <RichText text={note.lead} />
@@ -204,7 +204,7 @@ export function NoteView({
                 {s.emoji}
               </span>
               <h2 className="min-w-0 flex-1 text-lg font-extrabold leading-snug">{s.title}</h2>
-              {s.sourcePage && <span className="shrink-0 rounded-full bg-white px-2 py-0.5 text-xs font-bold text-ink-soft">📄 {s.sourcePage}</span>}
+              {s.sourcePage && <span className="shrink-0 rounded-full bg-paper px-2 py-0.5 text-xs font-bold text-ink-soft">📄 {s.sourcePage}</span>}
             </div>
             <div className="space-y-4 p-5">
               {s.blocks.map((b, j) => (
@@ -220,7 +220,7 @@ export function NoteView({
           <h2 className="font-extrabold">📚 キーワード集</h2>
           <dl className="mt-3 space-y-2">
             {note.keywords.map((k, i) => (
-              <div key={i} className="rounded-2xl bg-[#faf8ff] px-3 py-2">
+              <div key={i} className="rounded-2xl bg-tint px-3 py-2">
                 <dt className="font-extrabold text-candy-purple-deep">{k.term}</dt>
                 <dd className="text-sm leading-relaxed">
                   <RichText text={k.desc} />

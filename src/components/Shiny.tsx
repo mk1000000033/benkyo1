@@ -32,7 +32,7 @@ export function PerfectStamps({ count, animateLast = false }: { count: number; a
               💮
             </span>
           ) : (
-            <span key={i} className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-dashed border-[#d3c9ec] bg-white text-xs font-extrabold text-ink-soft">
+            <span key={i} className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-dashed border-line-strong bg-paper text-xs font-extrabold text-ink-soft">
               {i + 1}
             </span>
           ),

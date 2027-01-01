@@ -44,9 +44,9 @@ function optionClass(state: "idle" | "selected" | "correct" | "wrong" | "faded")
     case "wrong":
       return "border-oops bg-oops-soft";
     case "faded":
-      return "border-gray-100 bg-white opacity-60";
+      return "border-line bg-paper opacity-60";
     default:
-      return "border-[#ece6f8] bg-white";
+      return "border-line bg-paper";
   }
 }
 
@@ -67,7 +67,7 @@ export function QuestionImageView({ image, compact = false }: { image: QuestionI
       <button
         type="button"
         onClick={() => setZoom(true)}
-        className={`mb-4 block w-full overflow-hidden rounded-2xl border-2 border-[#ece6f8] bg-white ${compact ? "p-2" : "p-3"}`}
+        className={`mb-4 block w-full overflow-hidden rounded-2xl border-2 border-line plate ${compact ? "p-2" : "p-3"}`}
         aria-label={`${image.alt}（タップで拡大）`}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -81,7 +81,7 @@ export function QuestionImageView({ image, compact = false }: { image: QuestionI
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-3"
           onClick={() => setZoom(false)}
         >
-          <div className="max-h-full w-full max-w-3xl overflow-auto rounded-2xl bg-white p-3">
+          <div className="max-h-full w-full max-w-3xl overflow-auto rounded-2xl plate p-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={image.src} alt={image.alt} className="mx-auto h-auto w-full" />
             <p className="mt-2 text-center text-sm font-bold text-ink-soft">タップで閉じる</p>
@@ -313,7 +313,7 @@ function QuestionBodyInner({
               className={`flex w-full items-center gap-3 rounded-2xl border-[3px] ${compact ? "p-2" : "p-3"} text-left transition ${optionClass(st)}`}
             >
               <span
-                className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl font-extrabold text-white ${
+                className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl font-extrabold text-on-accent ${
                   st === "correct" ? "bg-candy-mint" : st === "wrong" ? "bg-oops" : st === "selected" ? "bg-candy-purple" : "bg-candy-sky"
                 }`}
               >

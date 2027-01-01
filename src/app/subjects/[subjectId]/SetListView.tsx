@@ -135,7 +135,7 @@ export function SetListView({ subject, sets }: Props) {
               type="button"
               aria-pressed={view === v}
               onClick={() => changeView(v)}
-              className={`min-h-[44px] flex-1 rounded-full text-sm font-extrabold ${view === v ? "bg-candy-purple text-white" : "bg-candy-purple-soft text-candy-purple-deep"}`}
+              className={`min-h-[44px] flex-1 rounded-full text-sm font-extrabold ${view === v ? "bg-candy-purple text-on-accent" : "bg-candy-purple-soft text-candy-purple-deep"}`}
             >
               {label}
             </button>
@@ -260,7 +260,7 @@ function SetCard({ s, index, title, local, c }: CardProps) {
               {!local ? "…" : last ? last.date : "まだありません"}
             </span>
             {last && (
-              <span className="whitespace-nowrap rounded-full bg-white px-2 py-0.5 text-xs font-bold text-candy-purple-deep">{last.relative}</span>
+              <span className="whitespace-nowrap rounded-full bg-paper px-2 py-0.5 text-xs font-bold text-candy-purple-deep">{last.relative}</span>
             )}
           </p>
         </div>

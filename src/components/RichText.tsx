@@ -2,7 +2,8 @@
 import { Fragment } from "react";
 
 export function RichText({ text }: { text: string }) {
-  const parts = text.split(/(\*\*[^*]+\*\*|==[^=]+==)/g).filter(Boolean);
+  // マーカーの中に CH=CH のような「=」があってもよい
+  const parts = text.split(/(\*\*[^*]+\*\*|==.+?==)/g).filter(Boolean);
   return (
     <>
       {parts.map((part, i) => {

@@ -344,13 +344,13 @@ import { askAiText } from "../src/lib/ask-ai";
 
 test("AIに聞く文章：問題・選択肢・答え・解説が入り、装飾記号は残らない", () => {
   const o = (...t: string[]) => t.map((text) => ({ id: text, text }));
-  const base = { options: null, blanks: null, image: null, mine: "あ", correct: "い", explanation: "**太字**と==マーカー==" };
+  const base = { options: null, blanks: null, image: null, mine: "あ", correct: "い", explanation: "**太字**と==マーカー==と==CH₂–CH=CH₂==" };
   const text = askAiText("免疫学", "第1回", [
     { ...base, type: "truefalse", prompt: "正しいか" },
     { ...base, type: "fill", prompt: "A[[blank]]B[[blank]]C", blanks: [{ options: o("1", "2"), answer: "1" }, { options: o("3", "4"), answer: "3" }] },
     { ...base, type: "choice", prompt: "どれか", options: o("い", "う"), image: { src: "/x.png", alt: "構造式の図" } },
   ]);
-  for (const s of ["次の3問", "【問題1】（○×問題）", "A（①）B（②）C", "②の選択肢：3 / 4", "選択肢：い / う", "構造式の図", "私の答え：あ", "正解：い", "解説：太字とマーカー"]) assert.ok(text.includes(s), s);
+  for (const s of ["次の3問", "【問題1】（○×問題）", "A（①）B（②）C", "②の選択肢：3 / 4", "選択肢：い / う", "構造式の図", "私の答え：あ", "正解：い", "解説：太字とマーカーとCH₂–CH=CH₂"]) assert.ok(text.includes(s), s);
   assert.ok(!/\[\[|\*\*|==/.test(text));
 });
 
