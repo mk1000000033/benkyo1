@@ -94,7 +94,7 @@ export function NewsPopup() {
                       <span className="mt-0.5 block text-sm leading-relaxed text-ink-soft">{it.text}</span>
                     </span>
                     {it.href && (
-                      <span className="shrink-0 self-center font-extrabold text-candy-purple" aria-hidden>
+                      <span className="shrink-0 self-center font-extrabold text-candy-purple-deep" aria-hidden>
                         ▶
                       </span>
                     )}

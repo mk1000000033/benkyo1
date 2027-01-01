@@ -1,20 +1,27 @@
-// 色の切りかえ（ポップ／夜の自習室）。色そのものは globals.css の html[data-theme="night"]
-export type Theme = "pop" | "night";
+// 色の切りかえ。色そのものは globals.css の html[data-theme="…"]（ポップは data-theme なし）
+export const THEMES = [
+  { id: "pop", emoji: "🍬", name: "ポップ", swatch: ["#ffffff", "#ff6fae", "#9b7bff"] },
+  { id: "morning", emoji: "☀️", name: "朝の自習室", swatch: ["#ddf0ff", "#ffc93c", "#2a2850"] },
+  { id: "ramune", emoji: "🫧", name: "ラムネ", swatch: ["#d9f7ee", "#007c89", "#ff8fb8"] },
+  { id: "night", emoji: "🌙", name: "夜の自習室", swatch: ["#1b1a2e", "#ffd37a", "#b5a8ff"] },
+] as const;
+
+export type Theme = (typeof THEMES)[number]["id"];
 
 const KEY = "rk:theme"; // 記録のリセット（yq:）では消えない
-const BAR: Record<Theme, string> = { pop: "#ffffff", night: "#1b1a2e" };
+const NIGHT_BAR = "#1b1a2e";
 
 /** 画面が出る前に <head> で実行する */
-export const THEME_BOOT = `try{if(localStorage.getItem("${KEY}")==="night"){document.documentElement.dataset.theme="night";var m=document.querySelector('meta[name="theme-color"]');if(m)m.content="${BAR.night}"}}catch(e){}`;
+export const THEME_BOOT = `try{var t=localStorage.getItem("${KEY}");if(${JSON.stringify(THEMES.slice(1).map((t) => t.id))}.indexOf(t)>=0){document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m&&t==="night")m.content="${NIGHT_BAR}"}}catch(e){}`;
 
 export function currentTheme(): Theme {
-  return document.documentElement.dataset.theme === "night" ? "night" : "pop";
+  return THEMES.find((t) => t.id === document.documentElement.dataset.theme)?.id ?? "pop";
 }
 
 export function applyTheme(t: Theme): void {
-  if (t === "night") document.documentElement.dataset.theme = "night";
-  else delete document.documentElement.dataset.theme;
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", BAR[t]);
+  if (t === "pop") delete document.documentElement.dataset.theme;
+  else document.documentElement.dataset.theme = t;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", t === "night" ? NIGHT_BAR : "#ffffff");
   try {
     localStorage.setItem(KEY, t);
   } catch {

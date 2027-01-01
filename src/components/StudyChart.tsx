@@ -4,7 +4,7 @@ import { shortDate, type DayPoint } from "@/lib/daily";
 const W = 340;
 const H = 220;
 const PAD = { l: 30, r: 34, t: 14, b: 28 };
-const PINK = "var(--color-candy-pink)";
+const PINK = "var(--color-accent)";
 const SKY = "var(--color-candy-sky)";
 const INK_SOFT = "var(--color-ink-soft)";
 const GRID = "var(--color-track)";
@@ -36,7 +36,7 @@ export function StudyChart({ points }: { points: DayPoint[] }) {
       {[0, 0.25, 0.5, 0.75, 1].map((f) => (
         <g key={f}>
           <line x1={PAD.l} x2={W - PAD.r} y1={PAD.t + ih * (1 - f)} y2={PAD.t + ih * (1 - f)} stroke={GRID} strokeWidth={1} />
-          <text x={PAD.l - 5} y={PAD.t + ih * (1 - f) + 3} fontSize={9} textAnchor="end" fill={SKY} fontWeight={700}>
+          <text x={PAD.l - 5} y={PAD.t + ih * (1 - f) + 3} fontSize={9} textAnchor="end" fill="var(--color-candy-sky-deep)" fontWeight={700}>
             {Math.round(max * f)}
           </text>
           <text x={W - PAD.r + 5} y={PAD.t + ih * (1 - f) + 3} fontSize={9} fill={PINK} fontWeight={700}>

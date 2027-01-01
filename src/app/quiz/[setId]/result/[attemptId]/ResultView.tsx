@@ -147,7 +147,7 @@ export function ResultView({
       <section className={`card animate-pop-in p-6 text-center ${shiny ? "card-shiny" : ""}`}>
         {shiny && <Twinkles />}
         <p className="text-sm font-extrabold text-ink-soft">今回の得点</p>
-        <p className="mt-1 text-6xl font-extrabold text-candy-pink">
+        <p className="mt-1 text-6xl font-extrabold text-accent">
           {data.score}
           <span className="text-2xl text-ink-soft"> / {data.questionCount}</span>
         </p>

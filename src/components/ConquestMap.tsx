@@ -51,7 +51,7 @@ export function ConquestMap({ sets, onPick }: { sets: QuizSetSummary[]; onPick: 
                 key={s.key}
                 d={`M${a.x} ${a.y} C${a.x} ${a.y + ROW * 0.6} ${b.x} ${b.y - ROW * 0.6} ${b.x} ${b.y}`}
                 fill="none"
-                stroke={clear ? "var(--color-candy-yellow)" : "var(--color-road)"}
+                stroke={clear ? "var(--color-bar)" : "var(--color-road)"}
                 strokeWidth={8}
                 strokeLinecap="round"
                 strokeDasharray={clear ? undefined : "2 14"}
@@ -68,13 +68,13 @@ export function ConquestMap({ sets, onPick }: { sets: QuizSetSummary[]; onPick: 
             return (
               <li key={s.key} className="absolute w-[116px] -translate-x-1/2 text-center" style={{ left: `${x}%`, top: y - 34 }}>
                 <button type="button" onClick={() => onPick(s.folder)} className="block w-full active:scale-95" aria-label={`${s.label}：${s.total}問中${s.done}問 制覇${s.shiny ? "、殿堂入り" : ""}${s.weak ? `、苦手${s.weak}問` : ""}`}>
-                  <span className="relative mx-auto flex h-[68px] w-[68px] items-center justify-center rounded-full" style={{ background: s.shiny ? "conic-gradient(#ff6fae, #ffc93c, #3fd6a4, #4cb8ff, #9b7bff, #ff6fae)" : `conic-gradient(var(--color-candy-yellow) ${pct}%, var(--color-line-strong) 0)` }}>
+                  <span className="relative mx-auto flex h-[68px] w-[68px] items-center justify-center rounded-full" style={{ background: s.shiny ? "conic-gradient(#ff6fae, #ffc93c, #3fd6a4, #4cb8ff, #9b7bff, #ff6fae)" : `conic-gradient(var(--color-bar) ${pct}%, var(--color-line-strong) 0)` }}>
                     {s.shiny && <Twinkles />}
                     <span className={`flex h-[54px] w-[54px] items-center justify-center rounded-full font-extrabold ${pct === 100 ? "bg-candy-yellow-soft text-2xl" : pct > 0 ? "bg-paper text-candy-purple-deep" : "bg-tint text-ink-soft"}`}>
                       {s.shiny ? "💎" : pct === 100 ? "👑" : pct > 0 || s.done > 0 ? `${pct}%` : "未踏"}
                     </span>
                     {s.weak > 0 && (
-                      <span className="absolute -right-1 -top-1 flex h-6 min-w-6 items-center justify-center rounded-full bg-oops-deep px-1 text-xs font-extrabold text-on-accent">{s.weak}</span>
+                      <span className="absolute -right-1 -top-1 flex h-6 min-w-6 items-center justify-center rounded-full bg-oops-deep px-1 text-xs font-extrabold text-paper">{s.weak}</span>
                     )}
                     {i === next && (
                       <span className={`absolute top-3 animate-pop-in ${x > 50 ? "right-full mr-1" : "left-full ml-1"}`}>

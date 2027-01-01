@@ -51,7 +51,7 @@ function Block({ block, color }: { block: NoteBlock; color: NoteColor }) {
           {block.items.map((item, i) => (
             <li key={i} className="relative flex gap-3 pb-3 last:pb-0">
               {i < block.items.length - 1 && <span aria-hidden className={`absolute left-[15px] top-8 bottom-0 w-0.5 ${c.soft}`} />}
-              <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-extrabold text-on-accent ${BULLET[color]}`}>
+              <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-extrabold ${color === "yellow" ? "text-on-yellow" : "text-on-accent"} ${BULLET[color]}`}>
                 {i + 1}
               </span>
               <span className="pt-1 leading-relaxed">

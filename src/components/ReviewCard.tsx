@@ -15,7 +15,7 @@ export function ReviewCard({ subjectId, sets }: { subjectId: string; sets: SetRe
         <span className="block font-extrabold">苦手だけ再審議</span>
         <span className="block text-xs font-bold text-ink-soft">まちがえたままの問題 {n}問</span>
       </span>
-      <span className="font-extrabold text-candy-pink" aria-hidden>▶</span>
+      <span className="font-extrabold text-accent" aria-hidden>▶</span>
     </Link>
   );
 }

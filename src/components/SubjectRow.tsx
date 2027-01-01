@@ -46,7 +46,7 @@ export function SubjectRow({ id, name, emoji, setCount, isSample, sets }: Props)
         </span>
         <span className="mt-1.5 flex items-center gap-2">
           <span className="h-2 flex-1 overflow-hidden rounded-full bg-track" aria-hidden>
-            <span className="block h-full rounded-full bg-candy-yellow" style={{ width: `${pct}%` }} />
+            <span className="block h-full rounded-full bg-bar" style={{ width: `${pct}%` }} />
           </span>
           <span className="w-[6.5em] shrink-0 text-right text-xs font-bold text-ink-soft">{d ? `制覇 ${d.done}/${d.total}` : "…"}</span>
         </span>

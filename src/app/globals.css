@@ -27,6 +27,11 @@
   --color-picked: #fffbe6;
   --color-road: #ffffff;
   --color-on-accent: #ffffff;
+  --color-on-yellow: #5a4300;
+  /* 強調の文字・ノルマの輪・制覇のバー */
+  --color-accent: #ff6fae;
+  --color-ring: #ff6fae;
+  --color-bar: #ffc93c;
   --color-oops: #ff8a8a;
   --color-oops-soft: #fff0f0;
   --color-oops-deep: #d95c5c;
@@ -74,6 +79,70 @@
   to { transform: translateX(200%); }
 }
 
+/* ---------- 朝の自習室（夜とおそろいの黄色と紺） ---------- */
+html[data-theme="morning"] {
+  --color-ink: #2a2850;
+  --color-ink-soft: #50567f;
+  --color-candy-pink: #ffc93c;
+  --color-candy-pink-soft: #fff0c2;
+  --color-candy-pink-deep: #855600;
+  --color-candy-sky: #8cc4f5;
+  --color-candy-sky-soft: #d9eeff;
+  --color-candy-sky-deep: #175c94;
+  --color-candy-purple: #a9c8f7;
+  --color-candy-purple-soft: #dce9fd;
+  --color-candy-purple-deep: #2556a8;
+  --color-candy-yellow: #ffc93c;
+  --color-candy-yellow-soft: #fff2c9;
+  --color-candy-yellow-deep: #7a5200;
+  --color-candy-mint: #7fdcb6;
+  --color-candy-mint-soft: #cff3e3;
+  --color-candy-mint-deep: #0b6a4a;
+  --color-oops: #ff9f90;
+  --color-oops-soft: #ffe3de;
+  --color-oops-deep: #a5331f;
+  --color-tint: #f2f8ff;
+  --color-track: #d3e6f6;
+  --color-line: #c5ddf1;
+  --color-line-strong: #9cc0df;
+  --color-picked: #fff8e0;
+  --color-on-accent: #2a2850;
+  --color-on-yellow: #2a2850;
+  --color-accent: #2f6fd0;
+  --color-ring: #ffc93c;
+  --color-bar: #2f6fd0;
+}
+/* ---------- ラムネ ---------- */
+html[data-theme="ramune"] {
+  --color-ink: #0e3b45;
+  --color-ink-soft: #40656c;
+  --color-candy-pink: #007c89;
+  --color-candy-pink-soft: #d2f1f3;
+  --color-candy-pink-deep: #00626c;
+  --color-candy-sky: #2574aa;
+  --color-candy-sky-soft: #dcefff;
+  --color-candy-sky-deep: #1a5f90;
+  --color-candy-purple: #4d62b8;
+  --color-candy-purple-soft: #e0e8fb;
+  --color-candy-purple-deep: #3a4c9a;
+  --color-candy-yellow: #ffd45c;
+  --color-candy-yellow-soft: #fff3cc;
+  --color-candy-yellow-deep: #7a5600;
+  --color-candy-mint: #387f1c;
+  --color-candy-mint-soft: #daf3d0;
+  --color-candy-mint-deep: #286211;
+  --color-oops: #cf3b62;
+  --color-oops-soft: #ffe3ec;
+  --color-oops-deep: #a31f4b;
+  --color-tint: #effbf7;
+  --color-track: #cdeee5;
+  --color-line: #b5e6da;
+  --color-line-strong: #85c8b8;
+  --color-picked: #fff8e0;
+  --color-accent: #c2316b;
+  --color-ring: #ff8fb8;
+  --color-bar: #ff8fb8;
+}
 /* ---------- 夜の自習室（<html data-theme="night">） ---------- */
 html[data-theme="night"] {
   color-scheme: dark;
@@ -105,7 +174,12 @@ html[data-theme="night"] {
   --color-picked: #3a3554;
   --color-road: #57538a;
   --color-on-accent: #1b1a2e;
+  --color-on-yellow: #1b1a2e;
+  --color-accent: #ffd37a;
+  --color-ring: #ffd37a;
+  --color-bar: #ffd37a;
 }
+html[data-theme="morning"] mark, html[data-theme="ramune"] mark { background: linear-gradient(transparent 50%, #ffe27a 50%); }
 /* マーカー：夜は下半分だけ、やわらかい灯りの色 */
 html[data-theme="night"] mark { background: linear-gradient(transparent 50%, rgba(255, 211, 122, 0.4) 50%); }
 /* 構造式や図の台紙：どの色でも白いまま、文字も濃い色に戻す */
@@ -136,6 +210,21 @@ body {
   background-attachment: fixed;
   min-height: 100dvh;
   overscroll-behavior-y: none;
+}
+html[data-theme="morning"] body {
+  background-color: #ddf0ff;
+  background-image:
+    radial-gradient(circle at 88% 0%, #fff3c9 0, rgba(255, 243, 201, 0) 36%),
+    radial-gradient(circle at 10% 100%, rgba(255, 255, 255, 0.9) 0, transparent 40%);
+  background-size: auto;
+}
+html[data-theme="ramune"] body {
+  background-color: #d9f7ee;
+  background-image:
+    radial-gradient(circle at 92% 6%, #ffe6f0 0, rgba(255, 230, 240, 0) 34%),
+    radial-gradient(circle at 24px 30px, rgba(255, 255, 255, 0.95) 0 5px, transparent 6px),
+    radial-gradient(circle at 78px 88px, rgba(255, 255, 255, 0.8) 0 9px, transparent 10px);
+  background-size: auto, 120px 120px, 120px 120px;
 }
 html[data-theme="night"] body {
   background-color: #1b1a2e;
@@ -227,13 +316,17 @@ html[data-theme="night"] .card-shiny::after { opacity: 0.35; }
 .pop-pink { background: var(--color-candy-pink); color: var(--color-on-accent); --shadow: var(--color-candy-pink-deep); }
 .pop-sky { background: var(--color-candy-sky); color: var(--color-on-accent); --shadow: var(--color-candy-sky-deep); }
 .pop-purple { background: var(--color-candy-purple); color: var(--color-on-accent); --shadow: var(--color-candy-purple-deep); }
-.pop-yellow { background: var(--color-candy-yellow); color: #5a4300; --shadow: var(--color-candy-yellow-deep); }
+.pop-yellow { background: var(--color-candy-yellow); color: var(--color-on-yellow); --shadow: var(--color-candy-yellow-deep); }
 .pop-mint { background: var(--color-candy-mint); color: var(--color-on-accent); --shadow: var(--color-candy-mint-deep); }
 .pop-white { background: var(--color-paper); color: var(--color-ink); border: 2px solid var(--color-line); --shadow: #e2dcf0; }
+html[data-theme="morning"] .pop-pink, html[data-theme="morning"] .pop-yellow { --shadow: #c98f00; }
+html[data-theme="morning"] .pop-purple { --shadow: #6f97d6; }
+html[data-theme="morning"] .pop-sky { --shadow: #5a98cf; }
+html[data-theme="morning"] .pop-mint { --shadow: #3fab82; }
 /* 夜：灯りの色のボタンに濃い文字。影は沈んだ色にする */
 html[data-theme="night"] .btn-pop { --shadow: #12111f; }
 html[data-theme="night"] .pop-pink { --shadow: #a87f33; }
-html[data-theme="night"] .pop-yellow { --shadow: #a87f33; color: var(--color-on-accent); }
+html[data-theme="night"] .pop-yellow { --shadow: #a87f33; }
 html[data-theme="night"] .pop-purple { --shadow: #6d62b8; }
 html[data-theme="night"] .pop-sky { --shadow: #4a7ba3; }
 html[data-theme="night"] .pop-mint { --shadow: #438a70; }

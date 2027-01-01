@@ -119,7 +119,7 @@ export function SetListView({ subject, sets }: Props) {
               <span className="block font-extrabold">{x.label}</span>
               <span className="block text-xs font-bold text-ink-soft">{x.sub}</span>
             </span>
-            <span className="font-extrabold text-candy-purple" aria-hidden>▶</span>
+            <span className="font-extrabold text-candy-purple-deep" aria-hidden>▶</span>
           </Link>
         ))}
 

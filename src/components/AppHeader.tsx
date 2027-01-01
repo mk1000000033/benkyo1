@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { SoundToggle } from "@/components/SoundToggle";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { ThemePicker } from "@/components/ThemePicker";
 
 export function AppHeader() {
   return (
@@ -9,12 +9,12 @@ export function AppHeader() {
         <Link href="/" className="flex items-center gap-1 text-base font-extrabold" aria-label="ホームへ">
           <span aria-hidden>🛡️</span>
           <span>
-            再試<span className="text-candy-pink">回避</span>委員会
+            再試<span className="text-accent">回避</span>委員会
           </span>
         </Link>
         <div className="flex items-center gap-2">
           <SoundToggle />
-          <ThemeToggle />
+          <ThemePicker />
         </div>
       </div>
     </header>

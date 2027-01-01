@@ -129,7 +129,7 @@ export function StatsView({ subjects }: { subjects: SubjectInfo[] }) {
             <span className="inline-block h-3 w-4 rounded bg-candy-sky" aria-hidden /> 解いた問題数
           </span>
           <span className="flex items-center gap-1">
-            <span className="inline-block h-1 w-4 rounded bg-candy-pink" aria-hidden /> 正答率
+            <span className="inline-block h-1 w-4 rounded bg-accent" aria-hidden /> 正答率
           </span>
         </div>
         <StudyChart points={points} />

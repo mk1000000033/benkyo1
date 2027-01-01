@@ -46,7 +46,7 @@ export function TodayCard({ sets }: { sets: SetRef[] }) {
         <div className="relative h-[104px] w-[104px] shrink-0" role="progressbar" aria-label="今日のノルマ" aria-valuemin={0} aria-valuemax={goal} aria-valuenow={Math.min(d.today, goal)}>
           <svg viewBox="0 0 104 104" className="h-full w-full -rotate-90" aria-hidden>
             <circle cx="52" cy="52" r={R} fill="none" stroke="var(--color-track)" strokeWidth="11" />
-            {ratio > 0 && <circle cx="52" cy="52" r={R} fill="none" stroke="var(--color-candy-pink)" strokeWidth="11" strokeLinecap="round" strokeDasharray={`${LEN * ratio} ${LEN}`} />}
+            {ratio > 0 && <circle cx="52" cy="52" r={R} fill="none" stroke="var(--color-ring)" strokeWidth="11" strokeLinecap="round" strokeDasharray={`${LEN * ratio} ${LEN}`} />}
           </svg>
           <p className="absolute inset-0 flex flex-col items-center justify-center font-extrabold leading-tight">
             <span className="text-2xl">{d.today}</span>
