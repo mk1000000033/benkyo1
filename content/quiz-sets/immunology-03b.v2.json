@@ -1,0 +1,569 @@
+{
+  "id": "immunology-03b",
+  "version": 2,
+  "subjectId": "immunology",
+  "title": "第3回② 抗体のクラスと補体",
+  "lectureDate": null,
+  "group": "第3回",
+  "published": true,
+  "sourceMaterial": "免疫学 第3回「抗体分子の基本構造、種類及び役割と補体の活性化経路及び役割」授業資料・授業時間外課題・第2回課題の第3回予習",
+  "questions": [
+    {
+      "id": "q01",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "IgG の特徴ではないものを1つ選べ。",
+      "type": "choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "分子量が最も大きい。"
+        },
+        {
+          "id": "b",
+          "text": "正常成人血清中において最も濃度が高い。"
+        },
+        {
+          "id": "c",
+          "text": "血中半減期が最も長い。"
+        },
+        {
+          "id": "d",
+          "text": "食細胞による貪食を促進する。"
+        }
+      ],
+      "answer": "a",
+      "explanation": "分子量が最も大きいのは ==IgM（五量体）==。ほかはすべて IgG の特徴です。",
+      "sourcePage": "課題 問5"
+    },
+    {
+      "id": "q02",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "課題 問5の選択肢を確認：分子量が最も大きいのは[[blank]]。正常成人血清中で最も濃度が高い（70〜80%）のは[[blank]]。IgG の血中半減期は[[blank]]で最も長い。IgG は食細胞の貪食を促進する[[blank]]や、NK細胞による[[blank]]を誘導する。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "IgM"
+        },
+        {
+          "id": "1b",
+          "text": "IgG"
+        },
+        {
+          "id": "1c",
+          "text": "IgA"
+        },
+        {
+          "id": "2a",
+          "text": "IgG"
+        },
+        {
+          "id": "2b",
+          "text": "IgA"
+        },
+        {
+          "id": "2c",
+          "text": "IgM"
+        },
+        {
+          "id": "3a",
+          "text": "21〜28日"
+        },
+        {
+          "id": "3b",
+          "text": "2〜4日"
+        },
+        {
+          "id": "3c",
+          "text": "数時間"
+        },
+        {
+          "id": "4a",
+          "text": "オプソニン作用（ADCP）"
+        },
+        {
+          "id": "4b",
+          "text": "脱顆粒反応"
+        },
+        {
+          "id": "4c",
+          "text": "中和"
+        },
+        {
+          "id": "5a",
+          "text": "ADCC"
+        },
+        {
+          "id": "5b",
+          "text": "CDC"
+        },
+        {
+          "id": "5c",
+          "text": "脱顆粒反応"
+        }
+      ],
+      "answer": "1a|2a|3a|4a|5a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "IgM"
+            },
+            {
+              "id": "1b",
+              "text": "IgG"
+            },
+            {
+              "id": "1c",
+              "text": "IgA"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "IgG"
+            },
+            {
+              "id": "2b",
+              "text": "IgA"
+            },
+            {
+              "id": "2c",
+              "text": "IgM"
+            }
+          ],
+          "answer": "2a"
+        },
+        {
+          "options": [
+            {
+              "id": "3a",
+              "text": "21〜28日"
+            },
+            {
+              "id": "3b",
+              "text": "2〜4日"
+            },
+            {
+              "id": "3c",
+              "text": "数時間"
+            }
+          ],
+          "answer": "3a"
+        },
+        {
+          "options": [
+            {
+              "id": "4a",
+              "text": "オプソニン作用（ADCP）"
+            },
+            {
+              "id": "4b",
+              "text": "脱顆粒反応"
+            },
+            {
+              "id": "4c",
+              "text": "中和"
+            }
+          ],
+          "answer": "4a"
+        },
+        {
+          "options": [
+            {
+              "id": "5a",
+              "text": "ADCC"
+            },
+            {
+              "id": "5b",
+              "text": "CDC"
+            },
+            {
+              "id": "5c",
+              "text": "脱顆粒反応"
+            }
+          ],
+          "answer": "5a"
+        }
+      ],
+      "explanation": "IgG＝==最も多い（70〜80%）・半減期最長（21〜28日、ほかは2〜4日）・オプソニン作用（ADCP）・ADCC==。いちばん大きいのは IgM。",
+      "sourcePage": "課題 問5の選択肢・教科書P.25,26"
+    },
+    {
+      "id": "q03",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "分泌型二量体を形成して、母乳や唾液に多く含まれる抗体クラスは [[blank]] である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "a",
+          "text": "IgA"
+        },
+        {
+          "id": "b",
+          "text": "IgG"
+        },
+        {
+          "id": "c",
+          "text": "IgM"
+        },
+        {
+          "id": "d",
+          "text": "IgE"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==分泌型IgA== は唾液・涙・鼻汁・粘液・==母乳== に含まれます。",
+      "sourcePage": "課題 問6"
+    },
+    {
+      "id": "q04",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "年齢による血清抗体価の変動で、出生時は母親由来の抗体により成人値近くまで高く、生後数か月でいったん低下したのち、成長とともに成人値へ増えていく抗体クラス（課題 問7の曲線A）は [[blank]] である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "a",
+          "text": "IgG"
+        },
+        {
+          "id": "b",
+          "text": "IgM"
+        },
+        {
+          "id": "c",
+          "text": "IgA"
+        },
+        {
+          "id": "d",
+          "text": "IgE"
+        }
+      ],
+      "answer": "a",
+      "explanation": "胎盤を通れるのは ==IgG== だけなので、出生時は母親由来の IgG で高い → 生後3〜4か月で最も低くなる → 子どもの IgG が増える。",
+      "sourcePage": "課題 問7・教科書P.199,200"
+    },
+    {
+      "id": "q05",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "補体の古典経路を活性化する抗体クラスを2つ答えよ。→ [[blank]] と [[blank]]",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "IgG"
+        },
+        {
+          "id": "1b",
+          "text": "IgA"
+        },
+        {
+          "id": "1c",
+          "text": "IgE"
+        },
+        {
+          "id": "2a",
+          "text": "IgM"
+        },
+        {
+          "id": "2b",
+          "text": "IgD"
+        },
+        {
+          "id": "2c",
+          "text": "IgA"
+        }
+      ],
+      "answer": "1a|2a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "IgG"
+            },
+            {
+              "id": "1b",
+              "text": "IgA"
+            },
+            {
+              "id": "1c",
+              "text": "IgE"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "IgM"
+            },
+            {
+              "id": "2b",
+              "text": "IgD"
+            },
+            {
+              "id": "2c",
+              "text": "IgA"
+            }
+          ],
+          "answer": "2a"
+        }
+      ],
+      "explanation": "古典経路は ==抗原と結合した抗体（IgG・IgM）に C1 が結合== して始まります。だから CDC ができるのも IgG と IgM。",
+      "sourcePage": "課題 問8・教科書P.32"
+    },
+    {
+      "id": "q06",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "オプソニン作用をもつ補体分解産物は [[blank]] である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "a",
+          "text": "C3b"
+        },
+        {
+          "id": "b",
+          "text": "C3a"
+        },
+        {
+          "id": "c",
+          "text": "C5a"
+        },
+        {
+          "id": "d",
+          "text": "C5b"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==C3b== が異物に結合すると、食細胞の補体レセプターでつかまれて貪食が進みます。",
+      "sourcePage": "課題 問9・教科書P.34"
+    },
+    {
+      "id": "q07",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "アナフィラトキシン活性をもつ補体分解産物を2つ答えよ。→ [[blank]] と [[blank]]",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "C5a"
+        },
+        {
+          "id": "1b",
+          "text": "C3b"
+        },
+        {
+          "id": "1c",
+          "text": "C5b"
+        },
+        {
+          "id": "2a",
+          "text": "C3a"
+        },
+        {
+          "id": "2b",
+          "text": "C4b"
+        },
+        {
+          "id": "2c",
+          "text": "C9"
+        }
+      ],
+      "answer": "1a|2a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "C5a"
+            },
+            {
+              "id": "1b",
+              "text": "C3b"
+            },
+            {
+              "id": "1c",
+              "text": "C5b"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "C3a"
+            },
+            {
+              "id": "2b",
+              "text": "C4b"
+            },
+            {
+              "id": "2c",
+              "text": "C9"
+            }
+          ],
+          "answer": "2a"
+        }
+      ],
+      "explanation": "==C5a・C3a==（強さは C5a＞C3a≫C4a）。肥満細胞・好塩基球を脱顆粒させてヒスタミンなどを出させ、炎症を起こします。",
+      "sourcePage": "課題 問10・教科書P.34"
+    },
+    {
+      "id": "q08",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "病原体の感染初期に最初に産生される免疫グロブリン（抗体）のクラスは [[blank]] である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "a",
+          "text": "IgA"
+        },
+        {
+          "id": "b",
+          "text": "IgD"
+        },
+        {
+          "id": "c",
+          "text": "IgE"
+        },
+        {
+          "id": "d",
+          "text": "IgG"
+        },
+        {
+          "id": "e",
+          "text": "IgM"
+        }
+      ],
+      "answer": "e",
+      "explanation": "一次免疫応答では ==最初に IgM==、その後クラススイッチして IgG。",
+      "sourcePage": "第2回課題 問11（第3回予習）"
+    },
+    {
+      "id": "q09",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "抗体が病原体に結合して、宿主細胞への接着を阻害する作用の名称は [[blank]] である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "a",
+          "text": "中和"
+        },
+        {
+          "id": "b",
+          "text": "オプソニン化"
+        },
+        {
+          "id": "c",
+          "text": "脱顆粒"
+        },
+        {
+          "id": "d",
+          "text": "ADCC"
+        }
+      ],
+      "answer": "a",
+      "explanation": "==中和==：微生物や毒素に結合して、細胞への吸着を防ぎます（IgG・IgA・IgM）。",
+      "sourcePage": "第2回課題 問12（第3回予習）"
+    },
+    {
+      "id": "q10",
+      "tags": [
+        "class-complement"
+      ],
+      "prompt": "補体の働きを2つ答えよ。→ [[blank]] と [[blank]]",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "オプソニン化"
+        },
+        {
+          "id": "1b",
+          "text": "中和"
+        },
+        {
+          "id": "1c",
+          "text": "エピトープ"
+        },
+        {
+          "id": "2a",
+          "text": "アナフィラトキシン活性"
+        },
+        {
+          "id": "2b",
+          "text": "ADCC"
+        },
+        {
+          "id": "2c",
+          "text": "中和"
+        }
+      ],
+      "answer": "1a|2a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "オプソニン化"
+            },
+            {
+              "id": "1b",
+              "text": "中和"
+            },
+            {
+              "id": "1c",
+              "text": "エピトープ"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "アナフィラトキシン活性"
+            },
+            {
+              "id": "2b",
+              "text": "ADCC"
+            },
+            {
+              "id": "2c",
+              "text": "中和"
+            }
+          ],
+          "answer": "2a"
+        }
+      ],
+      "explanation": "補体の働き＝==オプソニン化（C3b）== と ==アナフィラトキシン活性（C5a・C3a）==（ほかに白血球遊走・CDC・免疫複合体の排除）。選択肢の中和と ADCC は抗体の働き、エピトープは抗原の一部。",
+      "sourcePage": "第2回課題 問13（第3回予習）"
+    }
+  ]
+}

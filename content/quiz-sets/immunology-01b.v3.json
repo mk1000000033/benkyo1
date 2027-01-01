@@ -1,0 +1,216 @@
+{
+  "id": "immunology-01b",
+  "version": 3,
+  "subjectId": "immunology",
+  "title": "第1回② リンパ器官（一次・二次リンパ器官・脾臓）",
+  "lectureDate": null,
+  "group": "第1回",
+  "published": true,
+  "sourceMaterial": "免疫学 第1回 授業時間外課題（令和8年9月29日配信）",
+  "questions": [
+    {
+      "id": "q01",
+      "tags": [
+        "organs"
+      ],
+      "prompt": "一次リンパ器官を2つ選んだ組み合わせはどれか。",
+      "type": "choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "骨髄 と 胸腺"
+        },
+        {
+          "id": "b",
+          "text": "リンパ節 と 脾臓"
+        },
+        {
+          "id": "c",
+          "text": "扁桃 と パイエル板"
+        },
+        {
+          "id": "d",
+          "text": "肝臓 と 腎臓"
+        }
+      ],
+      "answer": "a",
+      "explanation": "一次リンパ器官＝==骨髄・胸腺==（リンパ球がつくられて育つ場所）。リンパ節・脾臓・粘膜関連リンパ組織は二次。",
+      "sourcePage": "課題 問7"
+    },
+    {
+      "id": "q02",
+      "tags": [
+        "organs"
+      ],
+      "prompt": "胸腺で成熟する細胞は [[blank]] である。",
+      "type": "fill",
+      "options": [
+        {
+          "id": "a",
+          "text": "T細胞"
+        },
+        {
+          "id": "b",
+          "text": "B細胞"
+        },
+        {
+          "id": "c",
+          "text": "NK細胞"
+        },
+        {
+          "id": "d",
+          "text": "マクロファージ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "**T**細胞は **T**hymus（胸腺）で成熟。B細胞は骨髄（**B**one marrow）。",
+      "sourcePage": "課題 問8"
+    },
+    {
+      "id": "q03",
+      "tags": [
+        "organs"
+      ],
+      "prompt": "粘膜関連リンパ組織に分類される組織を2つ答えよ。→ [[blank]] と [[blank]]",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "パイエル板"
+        },
+        {
+          "id": "1b",
+          "text": "胸腺"
+        },
+        {
+          "id": "1c",
+          "text": "骨髄"
+        },
+        {
+          "id": "2a",
+          "text": "扁桃"
+        },
+        {
+          "id": "2b",
+          "text": "脾臓"
+        },
+        {
+          "id": "2c",
+          "text": "リンパ節"
+        }
+      ],
+      "answer": "1a|2a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "パイエル板"
+            },
+            {
+              "id": "1b",
+              "text": "胸腺"
+            },
+            {
+              "id": "1c",
+              "text": "骨髄"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "扁桃"
+            },
+            {
+              "id": "2b",
+              "text": "脾臓"
+            },
+            {
+              "id": "2c",
+              "text": "リンパ節"
+            }
+          ],
+          "answer": "2a"
+        }
+      ],
+      "explanation": "粘膜関連リンパ組織（MALT）の代表は、小腸の ==パイエル板== とのどの ==扁桃==。",
+      "sourcePage": "課題 問9"
+    },
+    {
+      "id": "q04",
+      "tags": [
+        "organs"
+      ],
+      "prompt": "脾臓の役割を2つ答えよ。→ [[blank]] と [[blank]]",
+      "type": "fill",
+      "options": [
+        {
+          "id": "1a",
+          "text": "古くなった赤血球の破壊"
+        },
+        {
+          "id": "1b",
+          "text": "T細胞の成熟"
+        },
+        {
+          "id": "1c",
+          "text": "胆汁の産生"
+        },
+        {
+          "id": "2a",
+          "text": "血液中の抗原に対する免疫応答"
+        },
+        {
+          "id": "2b",
+          "text": "B細胞の成熟"
+        },
+        {
+          "id": "2c",
+          "text": "インスリンの分泌"
+        }
+      ],
+      "answer": "1a|2a",
+      "blanks": [
+        {
+          "options": [
+            {
+              "id": "1a",
+              "text": "古くなった赤血球の破壊"
+            },
+            {
+              "id": "1b",
+              "text": "T細胞の成熟"
+            },
+            {
+              "id": "1c",
+              "text": "胆汁の産生"
+            }
+          ],
+          "answer": "1a"
+        },
+        {
+          "options": [
+            {
+              "id": "2a",
+              "text": "血液中の抗原に対する免疫応答"
+            },
+            {
+              "id": "2b",
+              "text": "B細胞の成熟"
+            },
+            {
+              "id": "2c",
+              "text": "インスリンの分泌"
+            }
+          ],
+          "answer": "2a"
+        }
+      ],
+      "explanation": "==赤脾髄== で古い赤血球をこわし、==白脾髄== で血液中の抗原に免疫応答を起こします。",
+      "sourcePage": "課題 問10"
+    }
+  ]
+}
