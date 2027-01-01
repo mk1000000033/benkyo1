@@ -3,7 +3,7 @@
 //   この機能より前の分は、保存済みの挑戦から1回だけ補完します。
 import { SUBJECTS } from "@content/subjects";
 import { addToLog, dateKey, loadDailyLog, recordDailyAnswer, type DailyLog, type DayStat } from "./daily";
-import { PERFECT_GOAL, perfectsOf, RECORD_PREFIX, PROGRESS_PREFIX, type Progress, type SetRecord, type StoredAnswer } from "./records";
+import { PERFECT_GOAL, perfectsOf, pruneOldVersions, RECORD_PREFIX, PROGRESS_PREFIX, type Progress, type SetRecord, type StoredAnswer } from "./records";
 
 export interface SubjectLog {
   /** 日付がわからない古い分 */
@@ -239,6 +239,7 @@ const KEY = "yq:v1:subjects";
 const GOAL_KEY = "rk:goal";
 
 function readAll<T>(prefix: string): { setId: string; value: T }[] {
+  pruneOldVersions();
   const out: { setId: string; value: T }[] = [];
   try {
     for (let i = 0; i < localStorage.length; i++) {
@@ -285,6 +286,7 @@ export const EXAMS_EVENT = "rk:exams-change";
 
 /** 問題ごとの印を読む。まだなければ、これまでの挑戦から作って保存する */
 export function loadMarks(): Marks {
+  pruneOldVersions();
   try {
     const raw = localStorage.getItem(MARKS_KEY);
     if (raw) return JSON.parse(raw) as Marks;

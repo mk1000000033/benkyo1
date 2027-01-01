@@ -180,9 +180,73 @@ function write(key: string, value: unknown): boolean {
   }
 }
 
-export const loadRecord = (setId: string) => read<SetRecord>(recordKey(setId));
+// ---------------- 作り直したセットの古い版の記録を消す ----------------
+// 問題を作り直したセットは、ここに「この版より前の記録は消す」を書く。
+// 各端末で最初に記録を読むときに1回だけ実行される。
+export const PRUNE_BELOW: Record<string, number> = {
+  "immunology-01a": 3,
+  "immunology-01b": 3,
+  "immunology-02a": 3,
+  "immunology-02b": 3,
+  "immunology-03b": 2,
+};
+const PRUNE_DONE_KEY = "yq:v1:pruned:2027-01-immunology";
+const MARKS_STORAGE_KEY = "yq:v1:marks";
+
+/** 指定した版より前の挑戦を取り除き、累計・最高記録・満点回数を残った挑戦から数え直す（純粋関数） */
+export function pruneRecord(r: SetRecord, minVersion: number): SetRecord | null {
+  const kept = r.attempts.filter((a) => a.version >= minVersion);
+  if (kept.length === r.attempts.length && r.attempts.length === r.attemptsCount) return r;
+  if (kept.length === 0) return null;
+  let totals: Totals = { attemptsCount: 0, totalCorrect: 0, totalQuestions: 0 };
+  let best: Best | null = null;
+  let perfects = 0;
+  const attempts: AttemptRecord[] = [];
+  for (const a of kept) {
+    const prev = totals;
+    const prevBest: Best | null = best;
+    perfects += Number(isPerfect(a));
+    best = better(best, { score: a.score, questionCount: a.questionCount });
+    totals = { attemptsCount: prev.attemptsCount + 1, totalCorrect: prev.totalCorrect + a.score, totalQuestions: prev.totalQuestions + a.questionCount };
+    attempts.push({ ...a, prev, prevBest, perfects });
+  }
+  return { ...totals, lastCompletedAt: kept[kept.length - 1].completedAt, best: best ?? undefined, perfects, attempts };
+}
+
+let pruneChecked = false;
+/** 古い版の記録を消す（端末ごとに1回だけ） */
+export function pruneOldVersions() {
+  if (pruneChecked) return;
+  pruneChecked = true;
+  try {
+    if (localStorage.getItem(PRUNE_DONE_KEY)) return;
+    for (const [setId, min] of Object.entries(PRUNE_BELOW)) {
+      const r = read<SetRecord>(recordKey(setId));
+      if (r && Array.isArray(r.attempts)) {
+        const next = pruneRecord(r, min);
+        if (!next) localStorage.removeItem(recordKey(setId));
+        else if (next !== r) write(recordKey(setId), next);
+      }
+      const p = read<Progress>(progressKey(setId));
+      if (p && p.version < min) localStorage.removeItem(progressKey(setId));
+    }
+    const marks = read<Record<string, unknown>>(MARKS_STORAGE_KEY);
+    if (marks) {
+      for (const key of Object.keys(marks)) {
+        const [setId, v] = key.split("@");
+        if (setId in PRUNE_BELOW && Number(v) < PRUNE_BELOW[setId]) delete marks[key];
+      }
+      write(MARKS_STORAGE_KEY, marks);
+    }
+    localStorage.setItem(PRUNE_DONE_KEY, "1");
+  } catch {
+    /* 保存できない環境では何もしない */
+  }
+}
+
+export const loadRecord = (setId: string) => (pruneOldVersions(), read<SetRecord>(recordKey(setId)));
 export const saveRecord = (setId: string, r: SetRecord) => write(recordKey(setId), r);
-export const loadProgress = (setId: string) => read<Progress>(progressKey(setId));
+export const loadProgress = (setId: string) => (pruneOldVersions(), read<Progress>(progressKey(setId)));
 export const saveProgress = (p: Progress) => write(progressKey(p.setId), p);
 export function clearProgress(setId: string) {
   try {
